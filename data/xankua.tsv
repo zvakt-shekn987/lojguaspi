@@ -1,0 +1,1756 @@
+Word	Class	Rank	Thes	Engl	Phon	Chinese	Latin	Loglan	Xref	Definition	Comments
+000	t		0.0.0	Structure Words	-	-	-				
+010	t		0.1.0	Morphology, Cases and Organization	-	-	-				
+011	t		0.1.1	Grammar and Transformations	-	-	-				
+fa	S		0.1.1	cancel,that~is	-	-	-	-	-	The previous phrase at the same level as -fa is removed and replaced by what follows	Not for explanatory that~is, for which use |va.
+fe	S	30	0.1.1	and,or,conjunction	-	-	-	.e	fy,tla,stl	X1= and following arguments conjoin	As in the Cartesian expansion of a single argument.  Use -tla or -stl to make a set.
+fi	S	43	0.1.1	upjump	-	-	-			Grammatical level one to three	/fi gives 1, ^fi gives 2, !fi gives 3.
+fl	S		0.1.1	begin	-	-	-	-	-	Beginning of group	Not supported in present grammar.
+fn	S		0.1.1,0.2.1	foreign,metaphor	-	-	-		qo,fw	Event (vo) X1+ is represented by metaphor X2?	X2 is a sequence of foreign syllables to end of compounding tone.  -fn with X2 make a subordinate clause.
+fo	S		0.1.1	foreign	-	-	-		qo	X1 is in the referent set of a foreign word	The word follows to end of compound tone.
+fr	S		0.1.1	end	-	-	-			End of group	Not supported in present grammar.
+fu	S		0.1.1	jump	-	-	-	gu		Jump two to four grammatical levels up	!fu gives 2 up, ^fu gives 3 up, /fu gives 4 up.
+fy	S	13	0.1.1	and	-	-	-	.e	fe,tla,stl	Retroactive downjump: previous argument at same level as fy goes down one level and becomes the first case of the following predicate	Often used with -tla and -stl for afterthought group arguments.
+qo	S	33	0.1.1	foreign~name	-	-	-		qu,fo	X1 is what a foreign word names	The foreign name follows, to end of compound tone.
+012	t		0.1.2	Conversions	-	-	-				The specified case, wherever permuted to by prior conversions, is exchanged with the current first sequential case.  The conversion closer to the predicate occurs first.
+za	S	21	0.1.2	3rd~1st	-	-	-	fu		Conversion, 3rd case to 1st	
+ze	S		0.1.2	4th~1st	-	-	-	ju		Conversion, 4th case to 1st	
+zi	S		0.1.2	5th~1st	-	-	-	hu		Conversion, 5th case to 1st	
+zl	S		0.1.2	4th~2nd	-	-	-	-		Conversion, 4th case to 2nd	
+zm	S		0.1.2	1st~3rd	-	-	-	fu		Conversion, 1st case to 3rd	Resulting order is 2, 3, 1.
+zo	S		0.1.2	1st~1st	-	-	-			Conversion, 1st case to 1st	Suppresses any automatic conversion.
+zr	S		0.1.2	3rd~2nd	-	-	-	-		Conversion, 3rd case to 2nd	
+zu	S	89	0.1.2	2nd~1st	-	-	-	nu		Conversion, 2nd case to 1st	
+zy	S		0.1.2	5th~2nd	-	-	-	-		Conversion, 5th case to 2nd	
+013	t		0.1.3	Caselinks	-	-	-				The linked argument fills the specified case by number independent of any conversions.
+sa	S	35	0.1.3	3rd~link	-	-	-	pui		Caselink, 3rd case	
+se	S		0.1.3	4th~link	-	-	-	puo		Caselink, 4th case	
+si	S		0.1.3	5th~link	-	-	-	puu		Caselink, 5th case	
+so	S		0.1.3	1st~link	-	-	-	pua		Caselink, 1st case	
+sr	S		0.1.3	fence	-	-	-	-		Argument fence	In an infinitive compound the following infinitive will not eat arguments.
+su	S		0.1.3	2nd~link	-	-	-	pue		Caselink, 2nd case	
+020	t		0.2.0	Prefixes	-	-	-				Prefixes come first in a compound predicate.  Sub-phrases may follow any prefix or the complete predicate.
+021	t		0.2.1	Link Words for Clauses and Sentences	-	-	-				Sentence start prefixes are at the root grammatical level.
+:a	S	29	0.2.1	then	-	-	-	zia		Sentence start, next in sequence or time of occurrence	
+:e	S	26	0.2.1	and	-	-	-	.ice		Sentence start, another item similar to previous sentence	
+:i	S	259	0.2.1	start,period	-	-	-	.i		Main sentence start	
+:l	S		0.2.1	end	-	-	-			End of transmission	Signifies that the speaker will not speak any more.
+:o	S	24	0.2.1	conjunction	-	-	-	.i		Retroactive downjump of sentence	The previous sentence becomes an infinitive with !vo and becomes the first case of the sentence now beginning
+:u	S		0.2.1	follow-on	-	-	-	.i		Start of follow-on sentence with coordinated pronoun referents	Pronouns and :o respond as if the joined sentences were just one sentence.
+fw	S		0.2.1	metaphor	-	-	-		qo,fn	Event (vo) X1+ is represented by metaphor X2?	X1 is a \guaspi\  phrase, not foreign.  -fw with X2 makes a subordinate clause.
+va	S		0.2.1,1.5.5	which,subordinate,attitude	-	-	-	juo		subordinate assertion	An independent assertion about the restricted sentence or argument.  Missing argument defaults to -ji.  Use for attitudinals.
+ve	S		0.2.1	which,subordinate	-	-	-	juo		subordinate comment	A supplementary explanation.  Missing argument defaults to -xdro.
+vi	S	14	0.2.1,1.5.5	discursive,subordinate	-	-	-	juo		discursive comment	A subordinate assertion relating restricted phrase to previous discourse.  Missing argument defaults to -zgly.
+vo	S	23	0.2.1	to,infinitive	-	-	-	po	vn	Event X1: is a member of the referent set of sentence X2?	To restrict the infinitive rather than the phrase, use -xe |R /vo P 
+vu	S	11	0.2.1	which,subordinate	-	-	-	juo		restrictive subordinate clause	The restricted relation events must fit this sentence also.  Missing argument defaults to -xdro.
+022	t		0.2.2	Articles	-	-	-				Articles specify a subset of the full referent set of the argument.  The set may stay a set or may expand into its members.
+qu	S		0.2.2	phrase~name	-	-	-		qo	X1 is what the following phrase names	For \guaspi\ predicate names.
+vy	S		0.2.2	each	-	-	-			All members of argument's referent subset must fit in parent relation, or sentence is false.	
+vl	S		0.2.2	independent	-	-	-			Argument's referent is chosen independently of other instances	
+vr	S		0.2.2	inter~alia,each~other,reflexive	-	-	-			Argument's referent is chosen independently of other instances except may not be same as that of the other instances	Example: -:i !A ^fe -B /(word) !vr -zdmo
+vn	S		0.2.2	argument	-	-	-		vo	Despite default words this phrase is an argument, not an infinitive	
+xa	S	11	0.2.2	all	-	-	-	lea		Whole referent set in extension	
+xe	S		0.2.2	the	-	-	-	le		In-mind elements of referent set, in extension	
+xi	S	17	0.2.2	typical,mostly	-	-	-	loe		Typical elements of referent set, in extension	A few in-mind elements are excluded.  On sentence predicate, means ``for the most part''.
+xn	S		0.2.2	none,nothing,nobody	-	-	-			No members of referent set in extension	Makes negated statement about all referent set members.  There is only one null set so it is meaningless to make statements about its members.  !xn -jy means ``nothing''.
+xo	S	28	0.2.2	some,any,a	-	-	-	lo		Any elements of referent set, in extension	As in: give me a nail, any one will do.  Common with serving-portion words.
+xr	S		0.2.2	typical*	-	-	-			Typical elements of referent set, as set	A few in-mind elements are excluded.
+xu	S		0.2.2	all*	-	-	-	lua		Whole referent set, as set	
+xw	S		0.2.2	some*,any,a	-	-	-			Any elements of referent set, as set	Example: give me a pair of your dollars; it's not important which ones.
+xy	S		0.2.2	the*	-	-	-	lue		In-mind elements of referent set, as set	
+023	t		0.2.3	Quotations	-	-	-				
+ba	S		0.2.3	quote~endmark	-	-	-	lu		Endmark for quote starting with -be	
+be	S		0.2.3	quote	-	-	-	li		X1 is an instance of a string to endmark -ba	The stuffing is considered foreign.
+bi	S		0.2.3	quote	-	-	-			X1 is an instance of the following phrase X2? as language	Transforms as an infinitive similar to -vo.
+bn	S		0.2.3	reference	-	-	-	lae		The referent of the following argument is inserted here	The referent is supposed to be a text.
+bo	S		0.2.3	quote	-	-	-			Text X1 has the same referent as the following phrase X2?	The phrase is an inexact quote meaning about the same as the original.  Transforms as an infinitive like -vo.
+br	S		0.2.3	quote	-	-	-	lie		X1 is an instance of a delimited string	The next word is the delimiter; the stuffing, considered foreign, runs until the delimiter recurs.
+bu	S		0.2.3	quote	-	-	-	liu		X1 is an instance as language of the following words to end of compounding tone	-bu itself may be quoted; if so, it has no effect.
+024	t		0.2.4	Names and Modal Cases	-	-	-				The following predicate specifies the modal case.  Each has a stack on which values can be saved and later restored.
+qa	S	31	0.2.4	modal~pop	-	-	-			The modal argument stack for the following predicate is popped	
+qe	S	28	0.2.4	modal~save	-	-	-		qy,qi	X1 becomes the default modal argument for the following predicate	The prior default is saved on its stack.
+qi	S	14	0.2.4	modal~new	-	-	-		qe,qy	X1 is the default modal argument for the following predicate	The previous default is replaced by X1.  The previous default is lost.
+ql	S	55	0.2.4	dialogue	-	-	-		qr	The speaker and listener modal cases are exchanged	
+qr	S		0.2.4	modal~swap	-	-	-		ql	The modal argument stack for the following predicate has its top two elements interchanged	
+qy	S		0.2.4	modal~test	-	-	-		qe,qi	X1 is the default modal argument for the following predicate	The default is not changed; the sentence is simply true or false.
+025	t		0.2.5	Mood Markers	-	-	-				
+ga	S		0.2.5	performative	-	-	-		tri	By being uttered the phrase makes something happen	Example: ``I do'' in marriage.
+ge	S		0.2.5	affirm,factual,real,yes	-	-	-		go,qtr,qkr,po,dve	The phrase is asserted to be real or factual	
+gi	S		0.2.5	potential	-	-	-			The phrase is potentially true	Actual truth is irrelevant
+gu	S		0.2.5	hypothesis,subjunctive	-	-	-		poa	The phrase is hypothetical	Reality is irrelevant, and the listener should interpret the words as if the phrase were true (subjunctive mood).
+gl	S	17	0.2.5,1.5.4	non-,negative,not	-	-	-	bufpo	gr,ver	Central negation	Makes predicate vanish, e.g. red-gray, above-beside, happy-bored.  Also works on central property, e.g. -gl-xbr = slanted, not level.
+go	S		0.2.5,1.5.4	not,unreal,no	-	-	-		ge,tso,po	This phrase is unreal or counter to fact	Contradictory negation; the sentence is not true but doesn't say what is true.
+gr	S	18	0.2.5,1.5.4	un-,opposite,negative,not	-	-	-	bufpo	gl,ver	Scale negation	Makes predicate opposite, e.g. red-cyan, above-below, happy-sad.
+030	t		0.3.0	Pronouns	-	-	-				A pronoun or a modal default represents words, called its antecedent.  Remove the pronoun and substitute the antecedent for it.
+031	t		0.3.1	Same Phrase	-	-	-				
+zdma	P		0.3.1	3rd~same	-	-	-			Pronouns: Same Phrase 3rd case	
+zdme	P		0.3.1	4th~same	-	-	-			Pronouns: Same Phrase 4th case	
+zdmi	P		0.3.1	5th~same	-	-	-			Pronouns: Same Phrase 5th case	
+zdml	P		0.3.1	previous	-	-	-			Pronouns: Same Phrase, the sequentially previous subphrase	
+zdmo	P		0.3.1	1st~same	-	-	-			Pronouns: Same Phrase 1st case	
+zdmu	P		0.3.1	2nd~same	-	-	-			Pronouns: Same Phrase 2nd case	
+zdmy	P		0.3.1	sentence~same	-	-	-			Pronouns: Same Phrase whole sentence	
+032	t		0.3.2	Restricted Phrase	-	-	-				The restricted phrase is two levels up from the pronoun, which refers to its other sub-phrases.
+xdra	P		0.3.2	3rd~restricted	-	-	-			Pronouns: Restricted Phrase 3rd case	
+xdre	P		0.3.2	4th~restricted	-	-	-			Pronouns: Restricted Phrase 4th case	
+xdri	P		0.3.2	5th~restricted	-	-	-			Pronouns: Restricted Phrase 5th case	
+xdro	P		0.3.2	1st~restricted	-	-	-			Pronouns: Restricted Phrase 1st case	
+xdru	P		0.3.2	2nd~restricted	-	-	-			Pronouns: Restricted Phrase 2nd case	
+xdry	P		0.3.2	sentence~restricted	-	-	-			Pronouns: Restricted Phrase whole sentence	
+033	t		0.3.3	Enclosing Main-Level Sentence	-	-	-				
+xgna	P		0.3.3	3rd~main	-	-	-			Pronouns: Enclosing Main-Level Sentence, 3rd case	
+xgne	P		0.3.3	4th~main	-	-	-			Pronouns: Enclosing Main-Level Sentence, 4th case	
+xgni	P		0.3.3	5th~main	-	-	-			Pronouns: Enclosing Main-Level Sentence, 5th case	
+xgnl	P		0.3.3	discourse,sequel,title	-	-	-		xim	Pronouns: This and following discourse	For a title, put xgnl in X1 of xim.
+xgno	P		0.3.3	1st~main	-	-	-			Pronouns: Enclosing Main-Level Sentence, 1st case	
+xgnu	P		0.3.3	2nd~main	-	-	-			Pronouns: Enclosing Main-Level Sentence, 2nd case	
+xgny	P		0.3.3	sentence~main	-	-	-			Pronouns: Enclosing Main-Level Sentence, whole sentence	
+034	t		0.3.4	Previous Main-Level Sentence	-	-	-				
+zgla	P		0.3.4	3rd~previous	-	-	-			Pronouns: Previous Main-Level Sentence, 3rd case	
+zgle	P		0.3.4	4th~previous	-	-	-			Pronouns: Previous Main-Level Sentence, 4th case	
+zgli	P		0.3.4	5th~previous	-	-	-			Pronouns: Previous Main-Level Sentence, 5th case	
+zgln	P		0.3.4	discourse	-	-	-			Pronouns: Previous discourse in general	
+zglo	P		0.3.4	1st~previous	-	-	-			Pronouns: Previous Main-Level Sentence, 1st case	
+zglr	P		0.3.4	event	-	-	-			Pronouns: the event that just happened or that continues to happen now	
+zglu	P		0.3.4	2nd~previous	-	-	-			Pronouns: Previous Main-Level Sentence, 2nd case	
+zgly	P	24	0.3.4	sentence~previous	-	-	-			Pronouns: Previous Main-Level Sentence, whole sentence	
+035	t		0.3.5	Sentence to which Replies are Directed	-	-	-				
+vgra	P		0.3.5	3rd~reply	-	-	-			Pronouns: Sentence to which Replies are Directed, 3rd case	
+vgre	P		0.3.5	4th~reply	-	-	-			Pronouns: Sentence to which Replies are Directed, 4th case	
+vgri	P		0.3.5	5th~reply	-	-	-			Pronouns: Sentence to which Replies are Directed, 5th case	
+vgro	P		0.3.5	1st~reply	-	-	-			Pronouns: Sentence to which Replies are Directed, 1st case	
+vgru	P		0.3.5	2nd~reply	-	-	-			Pronouns: Sentence to which Replies are Directed, 2nd case	
+vgry	P	15	0.3.5	sentence~reply	-	-	-			Pronouns: Sentence to which Replies are Directed, whole sentence	
+036	t		0.3.6	Personal Pronouns	-	-	-				
+ja	S		0.3.6	imperative,lets	-	-	-			(xa) X1M2 we, imperative	The speaker and the commandee (listener) in an imperative sentence.
+je	S		0.3.6	we	-	-	-			(xa) X1M2 we	The speaker and the listener.
+ji	S	132	0.3.6	i,me,speaker	-	-	-			X1M2 I, the speaker	
+jl	S		0.3.6	something,somebody	-	-	-			Something	An anonymous variable as in Prolog.
+jm	S		0.3.6	that	-	-	-			An alternate object being shown	
+jn	S		0.3.6	now,present	-	-	-			X1M4 now	Default for time modal case or present time.
+jo	S	48	0.3.6	imperative,you	-	-	-			X1M3 you, imperative	The commandee, the listener in an imperative sentence.
+jr	S		0.3.6	place,here	-	-	-		jir	X1M5 here	Default for place modal case or present place.
+ju	S	77	0.3.6	you	-	-	-			X1M3 you, the listener	
+jw	S	20	0.3.6	this	-	-	-			An object being shown	
+jy	S	10	0.3.6	which,something	-	-	-			Something	The open case of an argument, occuring by default in the first case after conversion.
+037	t		0.3.7	Question Pronouns	-	-	-				The listener's reply is supposed to be the pronoun's antecedent.
+pu	S		0.3.7	what,who	-	-	-			Question Pronouns: who or what	Answer is an argument, the antecedent of the pronoun.  Use -py for events (vo).
+py	S		0.3.7	what	-	-	-			Question Pronouns: what is X1:	Answer is a predicate about the given arguments.  Use for events too (vo).
+pr	S		0.3.7,0.2.2	which	-	-	-	ha		Question Pronouns: which	Prefixed to an argument, it asks the listener to designate member(s) from the argument's referent subset.
+po	S	17	0.3.7,0.2.5	is~it	-	-	-		ge,go	Question Pronouns: mood marker	Answer is typically yes or no.
+pa	S		0.3.7,0.4.2	how~many	-	-	-	ho		Set X1s has how many members X2 in extension	Answer is a numeric predicate.  This is a question pronoun and a quasidigit.
+038	t		0.3.8	Assignable Variables	-	-	-				Assign as a name using -xim.  Also used as hexadecimal digits 10 to 15 (0.4.1).  A hex number must begin with a non-hex digit such as -cy (zero).
+da	S		0.3.8,0.4.1	variable~d	-	-	-	da		Assignable Variable 3 or digit 13	
+de	S		0.3.8,0.4.1	variable~e	-	-	-	de		Assignable Variable 4 or digit 14	
+di	S		0.3.8,0.4.1	variable~f	-	-	-			Assignable Variable 5 or digit 15	
+do	S	179	0.3.8,0.4.1	variable~b	-	-	-	do		Assignable Variable 1 or digit 11	
+du	S		0.3.8,0.4.1	variable~c	-	-	-	du		Assignable Variable 2 or digit 12	
+dy	S		0.3.8,0.4.1	variable~a	-	-	-	di		Assignable Variable 0 or digit 10	
+040	t		0.4.0	Structure Words with Meaning	-	-	-				
+041	t		0.4.1	Digits	-	-	-				Assignable variables (0.3.8) are used for hexadecimal digits 10 to 15.  A hex number must begin with a non-hex digit such as -cy (zero).
+ca	S		0.4.1	three	-	-	-	te		X1s is a set of 3 members X2, in extension	
+ce	S		0.4.1	four	-	-	-	fo		X1s is a set of 4 members X2, in extension	
+ci	S		0.4.1	five	-	-	-	fe		X1s is a set of 5 members X2, in extension	
+cn	S		0.4.1	E-	-	-	-			Negative power of ten follows	
+co	S	25	0.4.1	one	-	-	-	ne		X1s is a set of 1 member X2, in extension	
+cu	S		0.4.1	two	-	-	-	to		X1s is a set of 2 members X2, in extension	
+cw	S		0.4.1	decimal,point	-	-	-	pi	-	X1s IEC a decimal fraction X2, in extension	Digits: decimal point
+cy	S		0.4.1	zero	-	-	-	ni		X1s is a set of 0 members X2, in extension	
+ka	S		0.4.1	eight	-	-	-	vo		X1s is a set of 8 members X2, in extension	
+ke	S		0.4.1	nine	-	-	-	ve		X1s is a set of 9 members X2, in extension	
+kl	S		0.4.1	minus	-	-	-		vyn	X1s is an equivalence class with a negative number of members X2, in extension	Normally an unsigned number follows.
+kn	S		0.4.1	E+	-	-	-			Positive power of ten follows	
+ko	S		0.4.1	six	-	-	-	so		X1s is a set of 6 members X2, in extension	
+ku	S		0.4.1	seven	-	-	-	se		X1s is a set of 7 members X2, in extension	
+042	t		0.4.2	Quasi-Digits	-	-	-				These come first in a number.
+ta	S		0.4.2	less	-	-	-	si		X1s is a set with less than N members X2, in extension	The number follows.  Alone: less than one.
+te	S		0.4.2	less~equal	-	-	-	si		X1s is a set with less than or equal to N members X2, in extension	The number follows.  Alone: at most one.
+ti	S		0.4.2	about	-	-	-	sa		X1s is a set with approximately N members X2, in extension	The number follows.  Alone: about one.
+tm	S		0.4.2	few	-	-	-	ri	pql	X1s has few members X2, in extesion	Use -pql for small degree.
+to	S		0.4.2	more~equal	-	-	-	su		X1s is a set with greater than or equal to N members X2, in extension	The number follows.  Alone: at least one.
+tr	S		0.4.2	ordinal	-	-	-	ri		X1s is N'th in list (xy) X2s starting at origin X3	The number follows.
+tu	S		0.4.2	more	-	-	-	su		X1s is a set with more than N members X2, in extension	The number follows.  Alone: more than one.
+tw	S		0.4.2	many	-	-	-	ro	fto	X1s has many members X2, in extension	Use -fto for great degree.
+tl	S		0.4.2,1.5.5	ordinal,next	-	-	-	ria	bny	(vo) X1+ is N'th in some sequence	Number follows; it means next if there is no number.  Mainly a decoration.
+050	t		0.5.0	Letterals	-	-	-				A letteral means X1 is an instance of whatever letter.  To spell a word compound the letters; it means X1 is an instance of a word spelled thus.
+#vla	P		0.5.1	#	-	-	-			X1 is a Roman schwa	Written as \# sign.
+051	t		0.5.1	Roman Lower Case Alphabet	-	-	-				
+:zla	P		0.5.1	:	-	-	-			X1 is a Roman glottal stop	Written as colon.
+bxla	P		0.5.1	a	-	-	-			X1 is a Roman lower a	
+bxle	P		0.5.1	e	-	-	-			X1 is a Roman lower e	
+bxli	P		0.5.1	i	-	-	-			X1 is a Roman lower i	
+bxlm	P		0.5.1	m	-	-	-			X1 is a Roman lower m	
+bxln	P		0.5.1	n	-	-	-			X1 is a Roman lower n	
+bxlo	P		0.5.1	o	-	-	-			X1 is a Roman lower o	
+bxlr	P		0.5.1	r	-	-	-			X1 is a Roman lower r	
+bxlu	P		0.5.1	u	-	-	-			X1 is a Roman lower u	
+bxlw	P		0.5.1	w	-	-	-			X1 is a Roman lower w	
+bxly	P		0.5.1	y	-	-	-			X1 is a Roman lower y	
+bxrl	P		0.5.1	l	-	-	-			X1 is a Roman lower l	
+bzla	P		0.5.1	b	-	-	-			X1 is a Roman lower b	
+cfla	P		0.5.1	c	-	-	-			X1 is a Roman lower c	
+dvla	P		0.5.1	d	-	-	-			X1 is a Roman lower d	
+fkla	P		0.5.1	h	-	-	-			X1 is a Roman lower h	
+fsla	P		0.5.1	f	-	-	-			X1 is a Roman lower f	
+gvla	P		0.5.1	g	-	-	-			X1 is a Roman lower g	
+jvla	P		0.5.1	j	-	-	-			X1 is a Roman lower j	
+kfla	P		0.5.1	k	-	-	-			X1 is a Roman lower k	
+psla	P		0.5.1	p	-	-	-			X1 is a Roman lower p	
+qfla	P		0.5.1	q	-	-	-			X1 is a Roman lower q	
+sfla	P		0.5.1	s	-	-	-			X1 is a Roman lower s	
+tfla	P		0.5.1	t	-	-	-			X1 is a Roman lower t	
+vzla	P		0.5.1	v	-	-	-			X1 is a Roman lower v	
+xvla	P		0.5.1	x	-	-	-			X1 is a Roman lower x	
+zvla	P		0.5.1	z	-	-	-			X1 is a Roman lower z	
+052	t		0.5.2	Roman Upper Case Alphabet	-	-	-				
+bzle	P		0.5.2	B	-	-	-			X1 is a Roman upper B	
+cfle	P		0.5.2	C	-	-	-			X1 is a Roman upper C	
+dvle	P		0.5.2	D	-	-	-			X1 is a Roman upper D	
+fkle	P		0.5.2	H	-	-	-			X1 is a Roman upper H	
+fsle	P		0.5.2	F	-	-	-			X1 is a Roman upper F	
+gvle	P		0.5.2	G	-	-	-			X1 is a Roman upper G	
+jvle	P		0.5.2	J	-	-	-			X1 is a Roman upper J	
+kfle	P		0.5.2	K	-	-	-			X1 is a Roman upper K	
+psle	P		0.5.2	P	-	-	-			X1 is a Roman upper P	
+qfle	P		0.5.2	Q	-	-	-			X1 is a Roman upper Q	
+sfle	P		0.5.2	S	-	-	-			X1 is a Roman upper S	
+tfle	P		0.5.2	T	-	-	-			X1 is a Roman upper T	
+vzle	P		0.5.2	V	-	-	-			X1 is a Roman upper V	
+xbla	P		0.5.2	A	-	-	-			X1 is a Roman upper A	
+xble	P		0.5.2	E	-	-	-			X1 is a Roman upper E	
+xbli	P		0.5.2	I	-	-	-			X1 is a Roman upper I	
+xblm	P		0.5.2	M	-	-	-			X1 is a Roman upper M	
+xbln	P		0.5.2	N	-	-	-			X1 is a Roman upper N	
+xblo	P		0.5.2	O	-	-	-			X1 is a Roman upper O	
+xblr	P		0.5.2	R	-	-	-			X1 is a Roman upper R	
+xblu	P		0.5.2	U	-	-	-			X1 is a Roman upper U	
+xblw	P		0.5.2	W	-	-	-			X1 is a Roman upper W	
+xbly	P		0.5.2	Y	-	-	-			X1 is a Roman upper Y	
+xbrl	P		0.5.2	L	-	-	-			X1 is a Roman upper L	
+xvle	P		0.5.2	X	-	-	-			X1 is a Roman upper X	
+zvle	P		0.5.2	Z	-	-	-			X1 is a Roman upper Z	
+053	t		0.5.3	Greek Lower Case Alphabet	-	-	-				
+:zly	P		0.5.3	breath	-	-	-			X1 is a modern Greek breath mark	Written in Greek as apostrophe.
+bzly	P		0.5.3	beta	-	-	-			X1 is a Greek lower beta	
+cfly	P		0.5.3	psi	-	-	-			X1 is a Greek lower psi	
+dvly	P		0.5.3	delta	-	-	-			X1 is a Greek lower delta	
+fkly	P		0.5.3	chi	-	-	-			X1 is a Greek lower chi	
+fsly	P		0.5.3	phi	-	-	-			X1 is a Greek lower phi	
+gvly	P		0.5.3	gamma	-	-	-			X1 is a Greek lower gamma	
+kfly	P		0.5.3	kappa	-	-	-			X1 is a Greek lower kappa	
+psly	P		0.5.3	pi	-	-	-			X1 is a Greek lower pi	
+qfly	P		0.5.3	theta	-	-	-			X1 is a Greek lower theta	
+sfly	P		0.5.3	sigma	-	-	-			X1 is a Greek lower sigma	
+tfly	P		0.5.3	tau	-	-	-			X1 is a Greek lower tau	
+vxla	P		0.5.3	alpha	-	-	-			X1 is a Greek lower alpha	
+vxle	P		0.5.3	epsilon	-	-	-			X1 is a Greek lower epsilon	
+vxli	P		0.5.3	iota	-	-	-			X1 is a Greek lower iota	
+vxlm	P		0.5.3	mu	-	-	-			X1 is a Greek lower mu	
+vxln	P		0.5.3	nu	-	-	-			X1 is a Greek lower nu	
+vxlo	P		0.5.3	omicron	-	-	-			X1 is a Greek lower omicron	
+vxlr	P		0.5.3	rho	-	-	-			X1 is a Greek lower rho	
+vxlu	P		0.5.3	upsilon	-	-	-			X1 is a Greek lower upsilon	
+vxlw	P		0.5.3	omega	-	-	-			X1 is a Greek lower omega	
+vxly	P		0.5.3	eta	-	-	-			X1 is a Greek lower eta	
+vxrl	P		0.5.3	lambda	-	-	-			X1 is a Greek lower lambda	
+xvly	P		0.5.3	xi	-	-	-			X1 is a Greek lower xi	
+zvly	P		0.5.3	zeta	-	-	-			X1 is a Greek lower zeta	
+054	t		0.5.4	Greek Upper Case Alphabet	-	-	-				
+bzlo	P		0.5.4	Beta	-	-	-			X1 is a Greek upper Beta	
+cflo	P		0.5.4	Psi	-	-	-			X1 is a Greek upper Psi	
+dvlo	P		0.5.4	Delta	-	-	-			X1 is a Greek upper Delta	
+fklo	P		0.5.4	Chi	-	-	-			X1 is a Greek upper Chi	
+fslo	P		0.5.4	Phi	-	-	-			X1 is a Greek upper Phi	
+gvlo	P		0.5.4	Gamma	-	-	-			X1 is a Greek upper Gamma	
+kflo	P		0.5.4	Kappa	-	-	-			X1 is a Greek upper Kappa	
+pslo	P		0.5.4	Pi	-	-	-			X1 is a Greek upper Pi	
+qflo	P		0.5.4	Theta	-	-	-			X1 is a Greek upper Theta	
+sflo	P		0.5.4	Sigma	-	-	-			X1 is a Greek upper Sigma	
+tflo	P		0.5.4	Tau	-	-	-			X1 is a Greek upper Tau	
+xvlo	P		0.5.4	Xi	-	-	-			X1 is a Greek upper Xi	
+zbla	P		0.5.4	Alpha	-	-	-			X1 is a Greek upper Alpha	
+zble	P		0.5.4	Epsilon	-	-	-			X1 is a Greek upper Epsilon	
+zbli	P		0.5.4	Iota	-	-	-			X1 is a Greek upper Iota	
+zblm	P		0.5.4	Mu	-	-	-			X1 is a Greek upper Mu	
+zbln	P		0.5.4	Nu	-	-	-			X1 is a Greek upper Nu	
+zblo	P		0.5.4	Omicron	-	-	-			X1 is a Greek upper Omicron	
+zblr	P		0.5.4	Rho	-	-	-			X1 is a Greek upper Rho	
+zblu	P		0.5.4	Upsilon	-	-	-			X1 is a Greek upper Upsilon	
+zblw	P		0.5.4	Omega	-	-	-			X1 is a Greek upper Omega	
+zbly	P		0.5.4	Eta	-	-	-			X1 is a Greek upper Eta	
+zbrl	P		0.5.4	Lambda	-	-	-			X1 is a Greek upper Lambda	
+zvlo	P		0.5.4	Zeta	-	-	-			X1 is a Greek upper Zeta	
+100	t		1.0.0	Relations	-	-	-				All multi-place predicates are relations, but these are more ``relational'' than most.
+110	t		1.1.0	Abstract Relations	-	-	-				
+111	t		1.1.1	Abstract Comparison of Similar Items	-	-	-				
+bin	r		1.1.1	beyond	biiand	!dzai!na-bian	ultra	bancu*		X1: is beyond X2: in relation (vo) X3+1,2-4 with reference X4?	X1 compared to X4 is more than X2-X4.  Default X4 is the modal default for X3.
+cao	r		1.1.1	chaos,disorder	caos	!bu-guei!liu	caos	kalsa*		(xu) X1s is chaotic in property (vo) X2+S1	X1 is a process or set and its members have property X2.
+pia	r		1.1.1	copy,original,prototype	kapi	!iaw|ben	eksempl.um	kopca	sur	X1 is a copy of the original X2*	Use when the copy and the original can be distinguished.
+qaw	r		1.1.1	equal	iku#l	-qaw|duw	par	ciktu	dem,xim	In relation (vo) X1+2 all the arguments X2:= repeated as needed, fit equally	Use -dem to compare math expressions for equality.  Use -xim to assign a symbol's value.
+sur	r		1.1.1	repeat,recur,again,prototype	rik#r	/sun/huan	rurs.us	genza	pia,plm,qkm,tfr	X1 is a recurrent instance of prototype X2*	X1 automatically has many X2's.  Use for non-distinguishable particles in quantum mechanics.
+viy	r		1.1.1	substitute,replace	s#bstytut	!dai!iuw|pin	vikary.us	basti*		X1 is a substitute for original X2 in activity or function (vo) X3+1,2	
+gre	r	11	1.1.1,1.1.7	exceed,more,less	eksid	!guw/u	egredy	mordu		X1: exceeds X2: in quality (vo) X3+1,2	
+fay	r		1.1.1,1.5.4	reverse,opposite	ap#zyt	-siaw|fan	kontrary.us		vri,vry	Process (vo) X1@! occurs in the reverse order from process (vo) X2+	
+ver	r		1.1.1,1.5.4	opposite	opozyt	-siaw|fan	advers.us	bufpo	gr,sra	X1 is opposite X2* in dimension (xu-vo) X3+1,2	As in high--low.
+vri	r		1.1.1,1.5.4	reverse	rivrs	-siaw|fan	kontrari.um	fanve	fau,vry,fay	List (xy) X1s is in reverse order from list (xy) X2s*	
+bwy	r	16	1.1.1,1.5.5	differ	dyfr	!bu/tuw	aly.us	retca		X1: differs from X2: in dimension (vo) X3+1,2	
+smy	r		1.1.1,1.5.5	similar,like	laik	-siaw!sz	symyl.ys	clika	xor	X1: is similar to X2: in fitting predicate (vo) X3+1,2	
+par	r		1.1.1,2.3.7	compare	kumpar	|bi|jiau	kompar.are	kambi		Actor X1 compares X2: to X3: on dimension (vo) X4+2,3	
+slr	r		1.1.1,3.7.4	similar,scale,congruent	symylr	!lei!sz	par		smy	Object X1 is like prototype X2 multiplied IEC scale (xu) X3*	Geometrically similar; same shape but different size.  Use -slr =co for congruent.
+gna	r		1.1.1,4.4.6,1.5.6	relate,predicate	rilait	|jiaw	kognat.us	kunci	qin,skam	Relation (vo) X1+ has arguments X2= repeated as needed	X2, X3, etc. are in the same referent set member in unspecified cases.  No case merge for X1.
+112	t		1.1.2	Sets	-	-	-				
+bem	r		1.1.2	subset	s#bset	-				(xy) X1s is a subset of superset (xy) X2s with members (xa) X3*	Give the defining property in X3; X1 = X2 intersect X3.
+dem	r		1.1.2	same	saim	-i!iaw	ydem	samto	dom,qaw	The referents of X1: are the same as the referents of X2:	
+gvu	q		1.1.2	group,set	grup	/tuan	katerva	grupa	sto,diu	(xy) X1s is a group with members X2* in extension	A set of people
+vge	q		1.1.2	class,set	klas	-	gen.us	klesi	sto	(xy) X1s is a class with members X2*	A class may be a member of itself while a set may not.  See ``Russell's paradox''.  Use -diu -sui for learning team.
+sew	r		1.1.2	intersection	yntersekqn	/h#w-cie	sek.are		cra	X1: is a member of the intersection of set (xy) X2s= repeated as needed	
+sto	q		1.1.2	set	set	!tau	kongery.es	setci	vge,vdr,tla,sty,gvu	(xy) X1s is a set of members X2* in extension	Use -tla when each member is given in a separate argument.
+stl	q		1.1.2	list	lyst	|biau	tabula		sty,tla	(xy) X1s is a list with members (xu) X2= repeated as needed, in that order	An ordered set.  -xu default because -stl is used for vectors, dates, etc.
+sty	q		1.1.2	list,sort,order	lyst	|biau	tabula	lista	stl,sto	List (xy) X1s is a list of set (xy) X2s in order (vo) X3+PS2,1	
+tei	r		1.1.2	except	eksept	/cu-fei	praiter			X1: is a member of the intersection of (xu) X2:s and the complement of (xu) X3:s	
+tla	r		1.1.2	set	set	!tau	konlat.yo		sto,stl,fy	(xa) X1 is one of members X2=? repeated as needed	Use -xu to get the set.
+tsy	q		1.1.2	system	systm	!siy|tuw	rat.yo	sisto	cin,fwa,brm,gme	(xy) X1s is a system of parts X2 with function (xi-vo) X3+1	An organized set of parts.
+vae	r		1.1.2	equivalence	ikuyvalens	-qaw|duw-de				X1:s is an equivalence class of class (xy) X2s using equivalence relation (vo) X3+P2	
+vlu	r		1.1.2	exclusive~or,alternation	eksklusyv				xiw,zny	X1: is a member of the exclusive union of (xy) X2:s= repeated as needed	Exclusive or: X1 is in an odd number of argument sets.
+xiw	r		1.1.2	iff,if-only-if,equivalent	iff				vlu,sew	X1: is a member of the intersection of (xy) X2:s= repeated as needed, or of all their complements	
+xun	r		1.1.2	union,or	iuni#n	/lian/h#	yunkt.yo			X1: is a member of the union of (xy) X2:s= repeated as needed	
+zny	r		1.1.2	infer,imply	ymplai	/han!i	sygnyfyk.are		sny,klu	X1: is a member of the union of (xy) X2:s and the complement of (xy) X3:s	Use this for a setwise inference.
+vdr	q		1.1.2	member	membr	-duw!shr	sodal.ys	djori	sto,zdi	X1 is a member of set (xy) X2s*	Conversion of -sto.
+dom	r		1.1.2,1.5.4	none	n#n	-dou/mei	nemo	notbi	dem,ple	None of the referents of X1: are referents of X2:*	
+ple	r		1.1.2,1.5.4	complement	komplement	|bu/dzu	komplement.um		dom	X1: is a member of the complement set of (xy) X2:s* relative to universal set (xy) X3:s	
+kfa	q		1.1.2,4.6.2	family	famyli	-jia/ren	famylya	famji		(xy) X1s is a family with members X2* in extension	Includes nonhumans.
+xde	q		1.1.2,4.6.3	orchestra	orkestr#	!ue!duei		bendu		(xy) X1s is an orchestra, musical performance group	
+diu	r		1.1.2,4.6.4	team	tim	!duei	iug.um		gvu	(xy) X1s is a team for activity (vo) X2+1	X1 members do X2 collectively.  X1 is an organized group.
+kqy	q		1.1.2,4.7.4	committee	kamyti	|duw!qr!bu	konsily.um	kamti		(xy) X1s is a committee of organization (xy) X2s with job (vo) X3+1	X1 is a subset of X2.
+113	t		1.1.3	Parts and Members of Sets	-	-	-				
+bor	r		1.1.3	boundary,edge,border,end	border	-bian!jie	margo		fni,xyn	X1s is the boundary of region (xy) X2s* with topology (xy) X3s	Includes ends of a long object as a set.
+brm	r		1.1.3	part,system	part	!bu!f#n	membr.um	parti	gme,tsy	X1 is a part of system X2s*	X1 is in place or it can be put in and X2 will work.
+dmy	r		1.1.3	mixture	mykstiur	|dzu/h#!u	mykstura	miksa	zar	(xo) X1 is a mixture of component (xo) X2= repeated as needed	Like paint; use -sew for overlaps like blue-gray.
+gme	r		1.1.3	piece	pis	!bu!f#n	fragment.um	pisku	brm,tsy,qno	X1 is a piece of system X2s*	X1 is detached as if broken off.
+gon	r		1.1.3	local	lokl	/jiu!bu	regyon.ys	lokti		X1: occurs only in region X2s*	Typically X2 is a territory of land; or it can be a set.  X1 is typically a thing but can be an event.
+pey	r		1.1.3	special	speql	!t#/bie	praekypu.#s	spebi		X1 is special among set (xy) X2s in fitting event (vo) X3+1	
+pqu	q		1.1.3	few	fiu	!qau!qu	pauky	ri	vdu,pql	Set (xy) X1s has few members X2, in extension	
+sia	r		1.1.3	detail	ditail	/siaw!si	syngula	citlu		X1 is a detail of system (xy) X2s*	
+sli	r		1.1.3	slice	slais	!pian		panle*		X1 is a slice of object X2*	A (usually) flat piece removed by cutting.  X2 is typically food, e.g. a melon or a portion of meat.
+vdu	q		1.1.3	many	meni	-duo	multy	re	pqu,fto	Set (xy) X1s has many members X2, in extension	
+zar	r		1.1.3	mixture,medley	myksti#r	/dza!s#	farago	miksa	dmy	X1s has parts in set (xu) X2:= repeated as needed	For red, white and blue flag.
+sym	r		1.1.3,1.2.5	chief,highest,most,extreme	most	!dzuei	maksyme	cefli		X1: is most in set (xy) X2s on dimension (vo) X3+S2,1	Dimension typically is ``importance'' but there is no default.  Ties for X1 are possible.
+zer	r		1.1.3,1.3.3	rare,unusual	rer	-si|iou	rar.us	rirci*		X1: is rare among set (xy) X2s in property (vo) X3+1,S2	Few X2 members are X3, but X1 is one of them.
+bny	r		1.1.3,3.7.4	first,begin,next,least	bigyn	|ci	ynyty.um	satci	fne,tl,sym	X1: is next in list (xy) X2s* after origin X3	For lists, processes or oriented objects.  First or least member without X3.  |pa for N'th from X3 or |tepa for initial segment.
+fne	r		1.1.3,3.7.4	last,end,previous,most	end	/jie	fyn.ys	fando	bny,sym	X1 is previous in list (xy) X2s* before origin X3	For lists, processes or oriented objects.  Tail or largest member without X3.  |pa gives N'th from X3 or |tepa for end segment.
+fni	r		1.1.3,3.7.4	range	rainj	!fan/uei		ranjo	biar,bor	Process X1s ranges over set (xy) X2s*	Use -xu F for the range of a function.
+dor	r		1.1.3,4.1.6	decoration,adorn	adorn	-juaw!qr	orn.are	durna		X1 is a decoration or adornment on system X2*	
+plm	r		1.1.3,4.4.5,1.5.1	example,illustrate	eksampl	|baw!iaw	eksempl.um	mipli	sur,bya	X1 is an example member of set (xy) X2s*	A member of X2 which illustrates clearly what kind of thing is in it.
+114	t		1.1.4	Objective Relations of Persons	-	-	-				
+jiy	r		1.1.4	encounter,meet	mit	!iu!jian	obvy.us	jmite	twa,cra	X1: meets, encounters X2:*	
+qcy	q		1.1.4	affair	afer	!qr-cyw	res	ferci	twa,ftr	(vo) X1 is an affair involving persons (xy) X2s*	Meaning is close to -za -twa = interact.
+zey	r		1.1.4,1.5.1	relevant,possess,my,pertinent	p#zes	-de	posesyv.us	pe	bou,pry,kio	X1: is pertinent or relevant to thing X2:*	For ``possessive'' constructions like ``my hat'' where X1 = hat, X2 = me.  Ownership not required.
+bai	r		1.1.4,2.1.4	polite	polait	|iou|li/mau	urban.us	clite*		X1: is polite to X2: by action (vo) X3+1	No automatic replication of X2 into X3.
+per	r		1.1.4,2.1.6,4.7.1	power	paur	/cuan!biw	ymperi.um	porli	toa	X1: has power over person X2 in affair (vo) X3+2	Typically X3 is something X2 has to do.
+gly	r		1.1.4,2.3.5	analyse,conclusion	analayz	-fen|jie	eksplyc.are	lanli*		Thinker X1 analyses object X2 with the conclusion (vo) X3+2 from input data (vo) X4+2@	
+jym	r		1.1.4,4.6.2	spouse,marry	mari	/jie-hun	matrymon.yo	merji		X1 is married to spouse X2	
+bou	r		1.1.4,4.7.1	own	on	|iou	hab.ere	ponsu	zey,kio	Owner X1 owns property X2*	Use -zey for ordinary possessive.  |gul for the law or |tue for a culture.
+115	t		1.1.5	Subjective Relations of Persons	-	-	-				
+fre	r		1.1.5	friend	frend	/p#w-iou	amyk.us	fremi	cmi	X1 is a friend of X2:	
+jul	r		1.1.5	neutral,struggle	nutr#l	-juw!li	medy.us	nutra		X1 is neutral while participants (xy) X2s have struggle (vo) X3+S2	
+pin	r		1.1.5,1.2.1	peace	pis	/pin-gan	paks	pismi	cmi	X1: is at peace with X2:	
+cmi	r		1.1.5,2.1.7	enemy,struggle	enemi	/cou/di	ynymyk.us	nemdi	pin,fre	X1 is an enemy of X2: in affair or struggle (vo) X3+	
+tew	r		1.1.5,2.3.6	interest	yntrest	|hau-tiw	ten.ere	treci	kre	X1 is interested in subject X2 because it does (vo) X3+2	Not for rent on money.
+fri	r		1.1.5,2.5.1	rely,depend	rilai	!sin!ren	fyd.ere	lacri*		X1: relies on fiduciary X2 to do action (vo) X3+2	
+116	t		1.1.6	Relations of Activities	-	-	-				
+jrm	r		1.1.6	formal	forml	!jew!qr	rit.us	forma	fma,zia,gul,qre,tri	Activity (vo) X1+ is done formally	By standard or expected plans or rules.
+psm	q		1.1.6	random,accident	rand#m	/suei!bian	tem.ere	canse	kau,qun	Process (vo) X1 is accidental or random	Not necessarily bad.  Use -psm |stu for bad luck.  ``There is no such thing as bad luck.''
+qne	r		1.1.6	proxy,test,valid	test	!qr!ian		pruci	fta,pyn,sen,vju	Examinee X1 being/doing test (vo) X3+1@! is a proxy measure for having real quality (vo) X2+1	|sen for tester, |pyn for interpreter, and |fta for standard.  -za -qne means valid.
+spo	q		1.1.6	possible	posybl	|k#/n#w	pose	blicu	bal,pwo,zba	Event (vo) X1+ is possible	Has a low but nonzero probability.
+zba	q		1.1.6	likely,probable	laikli	|k#/n#w	probabyl.ys	blicu	bal,spo	Event (vo) X1+ is likely	Has a high probability.
+qlo	r		1.1.6,1.3.6,1.4.4	location,place	lokaqn	!di-faw	loky	sitfa	jir	X1M5 is the location of event (vo) X2+ relative to origin (vo) X3@	On X2 and X3 do not use -xe even for ``things''; let the default -vo turn things into events.
+fta	q		1.1.6,1.5.2	standard,rule	standrd	-biau|jun	regula		qre,gul,qne	X1s is a standard or set of rules by which (vo) X2:+ can be asserted	Normally X2 IS asserted (use -ge).
+zia	r		1.1.6,1.5.2,1.5.6	manner,way	uai	!iaw.-dz	mod.us	forma	fma,jrm	(vo) X1@ is the way or manner in which activity (vo) X2+ is done	Typically used as an argument; otherwise, just apply the X1 predicate to X2.
+bal	r		1.1.6,1.5.3	likely,probable,consequence	laikli	/ie|qu	probabyl.ys	dakli	spo,zba	If antecedent (vo) X1@ happens, it is likely that consequence (vo) X2+ also will	
+kau	r	11	1.1.6,1.5.3	cause,consequence	kauz	|qr	fak.ere	ckozu	qma,kmo,sny,psm	Antecedent (vo) X1@ causes consequence (vo) X2+	Cause is mechanical.  Use -kmo for motivation.
+kmo	r		1.1.6,1.5.3	motivation,motive	motiv	|li/iou	kausa	modvi	kau	Antecedent (vo) X1@ is a motivation for consequence (vo) X2+	Buried in X2 is an actor with free will, and X1 induces him to choose to act.
+syl	r		1.1.6,1.5.3	purpose,act	purp#s	!mu-di	konsyly.um	zukte*		(vo) X1@ is the purpose for which actor X2 does action (vo) X3+2	
+zni	r	8	1.1.6,1.5.3	reason,because	riz#n	/uan-in	kausa	raznu		Antecedent (vo) X1+ is done because of consequence (vo) X2@	X2 is a consequence of X1 that motivates someone to do X1 thereby causing X2.  Don't state X2 negatively.
+pse	q		1.1.6,2.4.8	process,stage	prases	-faw|fa	rat.yo	prase	sur	Process X1 proceeds through list of stages (xy) X2s	
+qin	r		1.1.6,3.4.3,1.5.6,4.4.6	event,argument	ivent	!qr!jian	fakt.um	vetci	gna,tua,dlmo	(vo) X1 is an event having argument X2 in some case	-zu -qin for argument; -zu -qin |pa for a numbered case.
+tso	q		1.1.6,3.7.4	error	er#r	!tsuo!u	eror	tsero	dve,sfa,go	(vo) X1 is an error	|fta for the standard.
+sar	r		1.1.6,3.7.4,1.5.3	necessary,condition	nesesari	!bi-siu	nekesary.us	nerbi	sno,bni,spo,xen	Antecedent (vo) X1@ is a necessary condition for consequence (vo) X2+ to occur	Use -bni for X1 needs to do X2.
+sno	r		1.1.6,3.7.4,1.5.3	sufficient,condition	s#fyqnt	/dzu!gou	sat.ys	tsufi	bni,sar,gou,zuy,guo	Antecedent (vo) X1@ is a sufficient condition for consequence (vo) X2+ to occur	
+qiw	r		1.1.6,1.5.3	condition,state,status	k#ndyqn	/ciw-qiw	stat.us		kaw	Activity (vo) X1+3@ is done under condition (vo) X2+3 by actor X3	
+sny	r		1.1.6,3.7.4,1.5.3	logic,imply,entail	ymplai	/han!iy	sygnyfyk.are	snola	zny,kau	Antecedent (vo) X1@ logically entails consequence (vo) X2+	For definitions and theorems; use -kau for causation.  |sya for axioms, |qre for rules of logic.
+117	t		1.1.7	Relations about a Quality	-	-	-				
+fto	q	14	1.1.7	very,more,such,particularly,fairly	suc	/ru|tz#	tot		vdu,pql	X1: is more than usual or expected in dimension (vo) X2+1,S3 for members of set (xy) X3s	|fta for the standard.  -gl -fto means fairly, i.e. at the high end of the usual range.
+guo	r		1.1.7	excess	ekses	!guo!du	nim.ys	tsufi	sno	X1:! is more than enough for consequence (vo) X2+1@ in dimension (vo) X3+1	Not necessarily a bad thing.
+gou	r		1.1.7	enough	in#f	/dzu!gou	sat.ys	tsufi	sno,zuy	X1:! is sufficient for consequence (vo) X2+1@ in dimension (vo) X3+1	
+jmo	r		1.1.7	almost,quite,barely	almost	-ji-#u	paene	cnire	gou	X1:! is not quite sufficient for consequence (vo) X2+1@? in dimension (vo) X3+1	Default X2 is ``to qualify as X3+1'', e.g. ``almost cooked''.  -gr-jmo means barely.
+pql	q	11	1.1.7	only,less,just,somewhat	les	|jr!qr	tant.us		pqu,fto	X1: is less than usual or expected in dimension (vo) X2+1,S3 for members of set (xy) X3s	|fta for the standard.  -gl -pql means somewhat, i.e. low end of usual range.
+vju	q		1.1.7	accurate,precise	akiur#t	-jiw!mi	verus			(vo) X1: is accurate	|pa for how accurate, same units as X1.  Use -vju |slr !sa -pa for precision in ratio units.  Use -za -qne for valid. 
+zua	r		1.1.7	lack	lak	!bu/dzu	kar.ere	clesi	kio,xno,fpw	X1: lacks, has no (xa) X2:*	Use for objects and servings.
+zuy	r		1.1.7	insufficient	ynsufyqnt	!bu/dzu	par.um	tsufi	sno,gou	X1:! is insufficient for consequence (vo) X2+1@ in dimension (vo) X3+1	
+gvr	q		1.1.7,1.3.2	regular,uniform,homogeneous	regiulr	|iou!jr-su	kert.us	vitci*	qkl,kym	Set (xy) X1s is regular or uniform in property (vo) X2+S1	Members of X1 fit X2 to about the same degree.  If X1 is not obviously a set, consider its parts.
+qkl	q		1.1.7,1.3.2	irregular,nonuniform	yrregular	!bu|jew/ci	ynaekual.ys	vitci*	gvr	Set (xy) X1s is irregular or nonuniform in property (vo) X2+S1	If X1 is not obviously a set, consider its parts.
+vdw	q		1.1.7,1.3.2	miscellaneous	myselani#s	|dza!qiaw	vary.us	vrici*		Set (xy) X1s is miscellaneous in property (vo) X2+S1	Does not fit in obvious groupings by that property.
+kun	r		1.1.7,1.5.6	degree,quantity,amount	#maunt	!liaw	alykuot	kanli	tme,ful	X1: IEC the amount, degree or quantity of (vo) X2:+	For a predicate V for which |pa specifies some amount, -kun -V can recover that amount.
+tua	r		1.1.7,1.5.6	quality	kualyti	-pin/jr	natura	katli	qin,gre,sym	(vo) X1+2 is a quality that X2: has	Use -sym or -gre for ``high quality''.  Note unusual case merge.
+118	t		1.1.8	Miscellaneous Relations	-	-	-				
+cun	r	11	1.1.8	connect	kunekt	!cuan	adlyg.are	djine	fen	Part X1 connects to part X2 of system X3	
+pry	r		1.1.8	relevant,pertinent	prtynent	|qu/u	pertyn.ere	perti	zey	X1: is pertinent or relevant to affair (vo) X2+	
+stm	q		1.1.8	problem	prablem	!uen/ti	kuaest.yo	nable	xue,pon	(bi) X1 is a problem on the subject (vo) X2!	A question for students to answer, thereby to learn.
+kaw	r		1.1.8,1.5.6	state,status,situation,condition	k#ndyqn	/ciw!kuaw	stat.us	tcini*	qiw	Object X1 has the status (vo) X2+1	X2 is a phrase about X1, typically showing its progress in some process or its readiness for operation.
+qno	r		1.1.8,1.5.6	serving,portion,piece	porqn	!fen	pars	canli	qka	X1 is a serving/portion of substance (xo) X2*	Use container word (4.1.1, 4.1.2) to express quantity, or put a unit predicate on the serving.
+znu	r		1.1.8,1.5.6	all,common	al	!uan!u	omn.ys	kumtu		All (xy) X1:s members fit the first case of property (vo) X2+S1	Emphasizing that X2 is a common property of X1 members.
+cfa	q		1.1.8,1.5.6,4.4.6	event,occur	ivent	-fa-qew	fakt.um	venci	qyn	(vo) X1 occurs	Or: X1 is an event.  
+stw	q		1.1.8,3.4.3,3.7.4	real,exist	eksyst	/tsun!dzai	ekst.are	dzabi	qkr,dve	X1 exists in reality	|sen for the experiencer.  It is very hard to authoritatively assert -stw.  Instead assert that you believe it (-cre or -xou) or that it is a fact (-qkr).
+xor	r		1.1.8,4.4.5	metaphor	metafor	|bi!u	translat.yo		smy	X1: its qualities are represented as a metaphor X2 in dimension (vo) X3+1,2	
+gne	r		1.1.8,4.4.6	compatible,fit	fyt	/he!shr	kongruens	mapti*		X1: fits with X2: in relation (vo) X3+1-2	X3 is a relation between X1 and X2.
+120	t		1.2.0	General Properties  	-	-	-				
+121	t		1.2.1	Noncomparative Properties	-	-	-				
+brn	r		1.2.1	broken	brokn	!nuw!puo	frang.us	broda	bro	X1 is broken	In pieces.  Use -gr -pwo -sao for ``cannot operate''. 
+dae	r		1.2.1	open	open	|da-kai.-de	apert.us	kapni	klo	X1 is open	Things can go in and out of interior.
+gve	q		1.2.1	poison	poiz#n	/du	venen.um	vendu		X1 is poisonous to potential victims (xi) X2*	
+klo	r		1.2.1	close	klos	-guan	klaudy	klogu	tao,dae	X1 is closed	Things cannot go in and out of the interior.
+pro	r		1.2.1	private	praiv#t	-sz/ren	propry.us	prizi	bly	X1 is private to person X2*	|tue for the culture.
+qum	r		1.3.5	wet	uet	-qr	umid.us	cetlo	ksy	X1 is wet with liquid (xo) X2*	Typically water.
+xen	r		1.2.1	clear	klir	-kon-jien	exped.yre	klina*	sar,sir	X1 is clear for event (vo) X2+ to happen	Makes no obstacle.  Necessary conditions for X2 about X1, typically being empty, are true.
+xym	r		1.2.1,2.1.3	immune,prevent,disease,fault,vaccine	ymiun	|mien!i	ymun.ys	vaksi	kme	X1: is immune to disease or fault (vo) X2+1 due to preventive action (vo) X3+1@!	For vaccine V, let X3 be -za ^taw -xyn !V (inject V).
+qtu	q		1.2.1,2.4.1	dead	ded	|sz	mortu.#s	morto		X1 is dead	
+122	t		1.2.2	Properties of Perfection	-	-	-				
+fpe	q		1.2.2	perfect	perfekt	/uan|mei	absolut.us	purfe	scu	X1 is perfect	Has no flaws, cannot be changed to match its standard better.  |fta for the standard.
+scu	q		1.2.2	complete	kumplit	/uan/ciuan	absolut.us	kapli	fpe	(vo) X1+ is complete	|fta for the standard.
+123	t		1.2.3	How an Activity is Done	-	-	-				
+fru	r		1.2.3	weak	uik	|ruan!ruo	ynfyrm.us	fibru	vaw	X1: is weak in activity (vo) X2+1	
+gla	r		1.2.3	lazy	laizi	|lan!duo	pyger	lazni*		X1: is lazy about activity (vo) X2+1	
+gli	r		1.2.3	care	kar	/liou-sin	dilygens		vra,kar	X1: does activity (vo) X2+1 carefully	
+ker	r		1.2.3	crazy,mad,insane	krazi	-few/kuaw	kerit.us	fenki*	ksa,tul,smi	X1: is crazy to do activity (vo) X2+1	|ciw for holder of opinion.
+klm	r		1.2.3	clumsy	klumsi	!ben	ynept.us	juxre*		X1: is clumsy doing activity (vo) X2+1	
+kly	r		1.2.3	difficult,hard	dyfyk#lt	!ku#/nan	vikx	nardu	kyl	Actor X1 does activity (vo) X2+1 with difficulty	
+kua	r		1.2.3	fast,quick	fast	!kuai	keler	kukra	slo	X1: is faster than usual in activity (vo) X2+1	
+kyl	r		1.2.3	easy	izi	/ruw-i	fakyl.ys	fasru	kly	X1: does activity (vo) X2+1 easily	
+slo	r		1.2.3	slow	slo	!man	tard.us	slano	kua	X1: is slower than usual in activity (vo) X2+1	
+smi	r		1.2.3	wise	uaiz	-tsuw-miw	sapyens	sadji	ker,pew,tul	X1: is wise about affair (vo) X2+1	
+tul	r		1.2.3	fool,dumb,stupid	ful	!u/ren	stult.us	bunbo	ker,smi	X1: is foolish to do activity (vo) X2+1	|ciw for holder of opinion.
+vaw	r		1.2.3	strong	strow	/ciaw!juaw	valyd.us	fotli	fru	X1: is strong in activity (vo) X2+1	
+vme	r		1.2.3	violent	vaiolnt	|m#w!lie	vehemens	valna	zen	X1: does activity (vo) X2+1 violently	
+vra	r		1.2.3	serious,care	siri#s	/ian!juw	grav.ys	srisu	gli	X1: does activity (vo) X2+1 seriously	Takes extra care, does not give it up.  For a serious affair, use -zu -vra.
+zen	r		1.2.3	gentle	jentl	/uen|ia	len.ys	mildo	vme	X1: does activity (vo) X2+1 gently	
+fmu	r		1.2.3,2.1.4	famous,fan	famus	/miw!u	praeklar.us	famva		X1: is famous for activity (vo) X2+1 among fans (xy) X3s	-zu -fmu for a famous event.
+saw	r		1.2.3,2.1.4	hide,secret	haid	/tsaw	abd.ere	smike	bzo	X1: hides secret (vo) X2+1 from X3:	To hide an object, be sure to use -vn to cancel -vo.
+fei	r		1.2.3,2.5.2	tired	taird	/pi/fa	fes.us	tarle		X1: is tired from activity (vo) X2+1	
+124	t		1.2.4	Opinions and Emotional Properties	-	-	-				
+bly	r		1.2.4	public	p#blyk	-guw!guw	komun.ys	publi	pro	X1 is public	Accessible to all people.  |tue for the culture.
+spe	q		1.2.4	precious	preq#s	|bau!guei	pretyos.us	dipri	val	X1 is precious	|gae for who feels emotion.  A subjective judgement.
+fpl	q		1.2.4	beautiful	biutyful	!piau-liaw	pulker	bilti		X1 is beautiful	|ciw for the experiencer.
+kfo	q		1.2.4	comfortable	komfortabl	-qu-fu	komod.us	komfu		X1 is comfortable	|ciw for experiencer.  Example: comfortable bed.
+kqn	q		1.2.4	funny	f#ni	-huan!le	rydykul.ys	kamki	qya,fry	(vo) X1 is funny	|gae for experiencer.
+ksa	q		1.2.4	sane	sain	|uen!jian	san.us	xrali*	ker	X1 is sane	|ciw for the one who thinks so.
+ksr	q		1.2.4	harmony	harm#ni	/i!jr	konkors	harmo		(vo) X1 is harmonious	|ciw for experiencer.
+ksu	q		1.2.4	delicious	dilyq#s	|mei!uei	suav.ys	dilko		X1 is delicious	|ciw for experiencer.  In the sense of food.
+psn	q		1.2.4	novel,new	nu	-sin	nov.us	cninu	psw,ksi	X1 is new, novel in aspect (vo) X2+1	|ciw for the experiencer.  Use -ksi for fresh or unused.
+psw	q		1.2.4	ordinary	ordynari	|pu-tuw	usytat.us	danri	psn,csn	X1 is ordinary in aspect (vo) X2+1	|ciw for experiencer.
+val	r		1.2.4	value	valiu	-gu!jia	aestym.are	vatli	spe,sri	X1: values X2:*	X1 has a static, quantitative opinion.  Use modal unit to say how much.
+cfi	q		1.2.4	neat	nit	|jew/ci		nitci		X1 is neat	Typically a system of neatly organized parts but can be a process.  |ciw for holder of opinion.  Use -vgn for clean.
+zgr	q		1.2.4	great	grait	|uei!da	grand.ys	grada		X1 is great, accomplished much in dimension (vo) X2+1	Being looked up to, accomplishment, not size.  |ciw for who holds the opinion, |fta for standard.
+fpo	q		1.2.4,1.5.5	unimportant,by~the~way	#nymportnt	/bu!juw!iau	lev.is		tfn	X1 is unimportant in dimension (vo) X2+1	|ciw for holder of opinion.  -vi -zo -fpo means ``by the way''.
+csn	q		1.2.4,1.5.5	strange	strainj	/ci!guai	ynsolyt.us	gutra	psw,zgn	X1 is strange	Not ordinary.  |ciw for experiencer.
+tfn	q		1.2.4,1.5.5	important	ymportnt	!iau|jin	moment.um	djipo	fpo	X1 is important in dimension (vo) X2+1	|ciw for holder of opinion.
+tsu	q		1.2.4,1.5.5	sudden	s#dn	-hu/ran	subyt.us	sudna		(vo) X1 is sudden	|sen for experiencer.
+zgn	q		1.2.4,4.7.1	alien	alien	!uay/guo	peregryn.us	fange*	spi,csn	X1 is alien, not a member of the local culture	|ciw for experiencer (feelings of alienation are not objective).
+125	t		1.2.5	Miscellaneous Properties	-	-	-				
+dvn	q		1.2.5	good	g#d	-iou|dian	bon.us	gudbi	stu,vdo	X1 is good for purpose (vo) X2+1	|ciw for holder of opinion.
+dvy	q		1.2.5	wealthy	uelti	/cian/tsai	dyv.es	fulri	spu	X1 is wealthy in kind of wealth (xo) X2*	
+bzi	q		1.2.5	tight	tait	|jin	strikt.us	djitu	ksw	X1: is tight on or around X2:*	Not for absence of leaks.
+psi	q		1.2.5	evil	ivyl	/sie!e	mal.us	palci*	stu,vdo,xai	X1 is evil	X1 does things that motivate people to hate it (q.v.)  |ciw for holder of opinion.
+spu	q		1.2.5	poor	pur	!pin/ciuw	pauper	purcu	dvy	X1 is poor in kind of wealth (xo) X2*	
+stu	q		1.2.5	unsuitable,bad	bad	!huai	turp.ys	zavlo	dvn,psi	X1 is bad, unsuitable for purpose (vo) X2+1	|ciw for holder of opinion.  Use |psi for evil.
+vdo	q		1.2.5	good	gud	!qa!ne	prob.us	gudbi	stu	X1 is good	Opposite of evil.  |ciw for holder of opinion.
+tfo	q		1.2.5,2.1.3	brave	brav	|iuw|gan	fort.ys	briga		X1 is brave in danger (vo) X2+1	
+qnr	r		1.2.5,3.6.1	concentrate,dense	kansentraqn	/ji-juw		-	spn	X1 is a concentrated occupant of territory X2*	Includes dense population and concentrated solutions.
+130	t		1.3.0	Objective Properties	-	-	-				
+131	t		1.3.1	Size and Shape	-	-	-				Use |vrl for a reference frame to interpret horizontal and vertical properties.
+bzy	q		1.3.1	thin	tyn	/buo	grakyl.ys	linco	kqo	X1 is thin	Smallest dimension is much smaller than other(s).
+fpn	q		1.3.1	deep	dip	-qen	profund.#s	condi		X1 is deep	Extends far down.  Not for ``far from entrance'' unless entrance is at the top.
+gvn	q		1.3.1	narrow	nero	|jai	angust.us	janro		X1 is narrow	Horizontal dimension is much less than the other(s).
+jin	r		1.3.1	point,vertex	point	-jien-duan	akumen	penta	qku,zdi	X1 is a point of shape X2*	``Pointed''.  An acute vertex, like the point of a knife.
+kqa	q		1.3.1	big	byg	!da	magn.us	groda	tfa	X1 is big	Neutral connotation.
+kqo	q		1.3.1	thick	tyk	!hou	kras.us	totnu	bzy	X1 is thick	Smallest dimension is large relative to the others.
+pqo	q		1.3.1	short	qort	|duan	brev.ys	corta		X1 is short	Longest dimension is not very big.
+spl	q		1.3.1	small	smal	|siau	parv.us	cmalo		X1 is small	
+bzu	q		1.3.1	broad	brad	-kuan	lat.us	kubra		X1 is broad	2nd largest dimension is almost as large as the biggest.
+vbn	q		1.3.1	bent	bent	-uan-ciu	kurv.us	betcu	psa,fle	X1 is bent	Implies usually straight, or was once straight.
+xdo	q		1.3.1	shallow	qalo	|cian	vados.us	caxno*		X1 is shallow	Extends short way down.
+xgl	q		1.3.1	long	law	/qaw	long.us	langa		X1 is long	Longest dimension is big.
+qku	q		1.3.1,1.3.5	sharp	qarp	!li	akut.us	kinku	jin	X1 is sharp	Vertex or dihedral has a small angle or is not rounded off.
+tfa	q		1.3.1,1.3.7	large,rotund,fat	fat	!paw	rotund.us	fotpa	kqa,deri	X1 is large	Larger than standard or useful.  Use -cul -deri to emphasize fat content.
+132	t		1.3.2	Other Static Dimensions	-	-	-				
+gvi	q		1.3.2	light	lait	-ciw	lev.ys	latci	vga,xgy,vaw,xgm	X1 is light	Has little mass.  Use -xgm for brilliant.
+cul	r		1.3.2	full,swollen	ful	-cuw|man	plen.us	folma	gai,vel,toum,fpw	Container X1 is full of content (xo) X2*	
+fpw	q		1.3.2	empty	empti	-kow	ynan.ys	kunti*	cul,zua	X1 is empty of content (xo) X2*	X1 is a container that could contain X2 but doesn't.
+gzy	q		1.3.2	taut,tense,strain	tat	|jin-jaw	poryg.ere	trati*	ten	X1: is taut over X2:	For between two points, X2 is a set.  Engineering strain is different.
+psy	q		1.3.2	simple	sympl	|jian-dan	sympleks	sapla	skm	X1 is simple	Has few parts or steps.
+fcu	q		1.3.2	pure	piur	/cu#n/jie	pur.us	punfo		X1 is pure	Meets a high standard (|fta) for impurities included.
+spn	q		1.3.2	dense	dens	/nuw!ho	dens.us		qnr	X1 is dense	For mass density and dense fur.  Use -qnr for concentrated.
+vga	q		1.3.2	heavy	hevi	!juw	grav.ys	tidjo	gvi,vaw,xgy	X1 is heavy	Has much mass.  Use -vaw for strength, -xgy for stiffness.
+vgn	q		1.3.2	clean	klin	-gan!jiw	pur.us	klini		X1 is clean	
+zgu	q		1.3.2	expensive	ekspensiv	!guei	sumptuos.us	kusti		X1 is expensive for purpose (vo) X2+1	
+skm	q		1.3.2	complicated	kamplykated	!fu/dza	multypleks	pluja*	psy	X1 is complicated	Has many parts or steps.
+zdr	q		1.3.2,1.3.5	hard	hard	-gaw!iw	dur.us	hardu	ftm,kly	X1 is hard	Resists scratching or cutting.  Use -kly for difficult.
+spr	q		1.3.2,1.4.1	steep	stip	/suan/iai	praekeps	slopu		X1 is steep	At a high angle to the horizontal.
+133	t		1.3.3	Dynamic Qualities	-	-	-				
+fpi	q		1.3.3	pressure	presiur	-ia!li	pres.us	danre*		X1 is under pressure	|pa for how much.  Physical; needs metaphor for emotional pressure.
+tfr	q		1.3.3	frequent	frikuent	/qaw/qaw	frekuens	pifno	sur,xer	(vo) X1 occurs frequently	
+kqe	q		1.3.3	loud	laud	!da-qew	klar.us	clado	vji	X1 is loud	Lots of sound.  
+qci	q		1.3.3	energy	enerji	!ci!li	vis	nerji		X1 is energetic	Applies to objects or events.
+qky	q		1.3.3	hot	hat	!r#	kalyd.us	hatro	zgy	X1 is hot	|pa for actual temperature.  Use -zao |qky for hot flavor.
+vji	q		1.3.3	quiet	kuaiet	-an!jiw	kuyet.us	santi	kqe	X1 is quiet	
+xer	r		1.3.3	periodic,daily,annual,hourly,monthly	periadyk	!dzai-san	yter.are	rilri	tfr,zai	Event (vo) X1 is periodic with period (xu) X2*	
+zgy	q		1.3.3	cold	kold	|l#w	frygyd.us	kleda	qky	X1 is cold	In temperature.  |pa for actual temperature.
+ksn	q		1.3.3,1.3.5	viscous	vysk#s	/nuw	tenaks	viknu*		X1 is viscous	
+sau	r		1.3.3,1.3.6	sound	saund	|hau!siaw			fsn,tia	X1 sounds like prototype (xi) X2*	Similar in sound.  Not for generalized similarity (-smy).
+134	t		1.3.4	Colors and Appearance	-	-	-				
+fsi	q		1.3.4	saturated,bright	satiurated	-sian!ian	splendyd.us		xgm,sfe	X1 is saturated in color	Use -qnr |tmy for chemical or solution saturation.
+dvr	q		1.3.4	red	red	/huw	ruber	redro		X1 is red	
+fci	q		1.3.4	violet	vaiolet	-ciw/lian			qta	X1 is violet	A color beyond blue.
+fkl	q		1.3.4	blue	blu	/lan	kaerule.us	blanu		X1 is blue	
+kfu	q		1.3.4	brown	braun	-ka-fei	fusk.us	brona		X1 is brown	
+kqi	q		1.3.4	clear,transparent	klir	!tou/miw	perlukid.us	kliri		X1 is clear or transparent	
+qki	q		1.3.4	gray	grai	-huei	kain.us	grisi		X1 is gray	
+qta	q		1.3.4	purple,magenta	majenta	|dz	purpura		fci	X1 is magenta	Also purple.  These are red plus blue.
+sca	q		1.3.4	cyan	sian	/lan				X1 is cyan	This is green plus blue.
+skr	q		1.3.4	dark	dark	-hei	obskur.us	draka	xgm,sfe	X1 is dark	Low intensity color or lacks light.  Use |sfe for pastel.
+sfe	q		1.3.4	pastel	pastel	|fen|bi			fsi,skr	X1 is pastel in color	The color is low in saturation.
+vba	q		1.3.4	white	uait	/bai	alb.us	blabi		X1 is white	A color, not a nationality.
+zbo	q		1.3.4	blond	blond	-	-	londa		X1 is blond	A color special to human hair.
+xdw	q		1.3.4	orange	or#nj	/dx/huaw		norji		X1 is orange	
+xge	q		1.3.4	black	blak	-hei	nyger	nigro		X1 is black	A color, not a nationality.
+xgi	q		1.3.4	green	grin	-ciw	vyryd.ys	vegri		X1 is green	
+xgm	q		1.3.4	brilliant,light,bright	brayt	-guaw/myw	spendid.us	brili	skr,fsi	X1 is bright	Brilliant, high intensity color or full of light.  Not for ``intelligent'' (-kua -swy or similar metaphor).
+zgl	q		1.3.4	yellow	ielo	/huaw	flav.us	pelto		X1 is yellow	
+kor	r		1.3.4,1.3.6	color	kolor	!ci!se	kolor	kolro		X1 has a color similar to the color of prototype (xi) X2	Use -xu -kor for ``the color of X2''.
+sie	r		1.3.4,1.3.6	look,appearance	l#k	!sian!siaw	spekies			X1 looks like prototype (xi) X2*	Similar in appearance.  For general similarity use -smy.
+135	t		1.3.5	Texture	-	-	-				
+ftm	q		1.3.5	soft	saft	|ruan	mol.ys	molro	zdr	X1 is soft	
+ksy	q		1.3.5	dry	drai	-gan	syk.us	drani	qum	X1 is dry	Lacks liquid.
+spy	q		1.3.5	smooth	smut	/pyw	lev.ys	smupi	tsr	X1 is smooth in texture	
+tsi	q		1.3.5	spring,elastic	ilastyk	/tan!siw		lasti	xgy,spwy	X1 is elastic or springy	
+tsr	q		1.3.5	rough	r#f	-tsu	asper	rofsu	spy,vme	X1 is rough in texture	Use -vme for violent.
+xgy	q		1.3.5	stiff	styf	!iyw	rygyd.us	stifa	tsi	X1 is stiff	Resists bending or deformation.
+zbl	q		1.3.5	soft,malleable	mali#bl	|ran	lent.us	ranta*		X1 is malleable	Shape is easily changed.
+jra	r		1.3.5,1.3.6	texture,feel	fil	/jr	tekstura		gae,ciw	X1 feels like prototype (xi) X2	Similar in texture.  Use -smy for general similarity.
+136	t		1.3.6	Physical Properties of Objects	-	-	-				
+xel	r		1.3.6,1.3.7	odor,smell	smel	!uei	odor	sutme		X1 smells like prototype (xi) X2*	
+zao	r		1.3.6,1.3.7	flavor,taste	flavor	-dz!uei	sapor	gusto		X1 tastes like prototype (xi) X2*	X2 is a food.  Use metaphor, not compound, for (e.g.) hot.
+jir	r		1.3.6,1.4.4,1.5.1	here,location	hir	!je|li	hyk	hijra	cnu,qlo,jr	X1: is here, is at the same place as, has location (jr) X2*M5	Typically objects but may be events.  
+swa	r		1.3.6,3.5.6,1.4.4	duration,last	last	/ien/tsaw	dur.are	ditcu*	gyn	X1 IEC the amount of time that process (vo) X2+ lasts	
+xnu	r		1.3.6,4.5.2,1.5.6	unit	iunyt	-dan!uei	mensura	skalu		X1:! IEC a unit of measure for quality (vo) X3+1 times amount (xu) X2	For foreign units, modify -xnu by metaphor with the foreign name.
+137	t		1.3.7	Biological Properties	-	-	-				
+cfe	q		1.3.7	fertile	fertyl	/fei!uo	fekund.us	ferti		Field X1 is fertile for crop (xo) X2*	
+fpa	q		1.3.7	young	i#w	/nian-ciw	parv.us	junti	xda	X1 is young	
+fpu	q		1.3.7	rotten,infest,scavenger	ratn	|fu!lan	putryd.us	ranta	ksi,zbi	X1 is rotten, infested with scavengers (xo) X2*	X2 are bacterial or metazoan scavengers (maggots).
+fti	q		1.3.7	healthy	helti	!jian-kaw	san.us	djela	zbi	X1 is healthy	
+ksi	q		1.3.7	fresh,undamaged,unused	freq	-sin-sian	rekens	frese	fpu,psn,ste	X1 is fresh	Undamaged by age or use.
+ksw	q		1.3.7	relax	rilaks	-faw-suw	laks.ere	surla*	sil,bzi	X1 is relaxed	
+qke	q		1.3.7	sour	saur	-suan	akerb.us	sarni		X1 is sour	Tastes like acid.
+zby	q		1.3.7	bitter	bytr	|ku	amar.us	kutra		X1 is bitter in flavor	
+xda	q		1.3.7	old	old	|lau	grand.ys	laldo	fpa,bir,ste	X1 is old	Been alive a long time; use -bir for ancient.  |pa for how old, low numbers permitted.
+xdu	q		1.3.7	sweet	suit	/tian	dulk.ys	sliti		X1 is sweet	
+dvi	q		1.3.7,4.6.4	wild,tame	uild	|ie	fer.us	cilce*		X1 is wild	Not domesticated.  Use -gr -dvi for tame.
+140	t		1.4.0	Directional Properties	-	-	-				Often compounded with motion words.  Frequently they seem backward to an English speaker, e.g. ``from above'' rather than ``downward''.
+141	t		1.4.1	Vertical	-	-	-				Use |vrl for a reference frame.
+bil	r		1.4.1	below,up	bilo	!dzai!sia	ynfra	nilca	qmy	X1 is below X2:*	Lower and on a vertical line.  Motion from below.
+for	r		1.4.1	arch	arc	-guw-qiw	fornyks	farka	bryo	X1 arches over X2:*	
+gal	r		1.4.1	high	hai	-gau	alt.us	ganta	xyl	X1 is higher than X2:*	Geometrically.
+qmy	r		1.4.1	above,down	#b#v	!qaw!myan	supra	tovru	bil	X1 is above X2:*	Higher and on a vertical line.  Movement from above.
+vjr	q		1.4.1	vertical	vrtyk#l	/jr!li	rekt.us	vreti		X1 is vertical	
+xyl	r		1.4.1	low	lou	-di	humyl.ys	damni	gal	X1 is lower than X2:*	Geometrically.
+142	t		1.4.2	Horizontal	-	-	-				Use |vrl for a reference frame.
+ber	r		1.4.2	north	nort	|bei	septentr.yo	nordi	tau	X1 is north of X2:*	
+bie	r		1.4.2	beside	bisaid	/ge!bi	iuksta		tao	X1 is beside X2:*	Next in a spatial sequence, usually horizontal and perpendicular to line of sight.
+fro	r		1.4.2	front	fr#nt	/qian!mian	pro	frena	zon	X1 is in front of X2:*	
+juw	r		1.4.2	center,middle	sentr	-juw-jian	medi.us	midju	cunu,xne,dyn	X1 is in the center of X2s:*	A central subset (of a set or territory).  Use -dyn for center point, -cunu for nucleus.
+zon	r		1.4.2	back	bak	!dzay!hou	pone	prire	fro	X1 is in back of X2:*	
+sye	r		1.4.2	west,deasil	uest	-si	oksydens	lusta	xye	X1 is west of X2:*	Use -jur -sye for turning deasil.
+tau	r		1.4.2	south	saut	/nan	austral.ys	surdi	ber	X1 is south of X2:*	
+tio	r		1.4.2	right	rait	!iou	dekster	ritco	vle	X1 is to the right of X2:*	
+vle	r		1.4.2	left	left	|dzuo	laev.us	ledzo	tio	X1 is to the left of X2:*	
+xbr	q		1.4.2	horizontal,level	levl	|quei/piw	lybr.are	lelpi	fsr	X1 is horizontal or level	Use -fsr for flat.
+xye	r		1.4.2	east,widdershins	ist	-d#w	oryens	lesta	sye	X1 is east of X2:*	-jur -xye for turning widdershins.
+143	t		1.4.3	Adjacency	-	-	-				
+cra	r		1.4.3	cross,intersect	kras	/h#w-cie	trans.yre		sew	X1: crosses, intersects X2:	Emphasizes the geometry or fact of intersection.  |jir for the intersection point or line.
+far	r		1.4.3	far	far	|uan	prokul	darli	vny	X1 is far away from X2:*	
+gai	r		1.4.3	cover	k#vr	!fu!gai	teg.ere	kuvga	cul	(xo) X2* covers X1:	X2 can be a specific object (needs -xe) or a serving/portion, i.e. blood.
+jui	r		1.4.3	surround	sraund	/uei!ju	kyng.ere	krudi*	canu	X2* surrounds X1:	
+pae	r		1.4.3	separate	sep#r#t	-fen-kai	separat.us	narti	tao	X1: is separate from X2:*?	Not attached, not part of, though potentially part of X2.  With motion words, X2 merges with the start point (3rd case).
+pne	r		1.4.3	penetrate	penetrait	!jin!ru	penetr.are	tceru		X1 penetrates X2:*	Statically.  -can -pne or -kri -pne for dynamic penetration.
+tao	r		1.4.3	neighbor,contact,touch,close	kontakt	-jie!cu	takt.us	nedza	pae,tmu,klo,bie	X1 is in contact with neighbor X2*	Geometrically.  -pwo -kuo for X1 can talk to X2 (in touch).
+vny	r		1.4.3	neighbor,near	nir	!jin	vykyn.us	snire	far	X1 is near to neighbor X2*	
+xne	r		1.4.3	between	bituin	-x/jien	ynter	bitsa	vdr,juw	X1 is between X2: and X3:	No case merge.  Use -juw or -vdr for among.
+144	t		1.4.4	Time and Miscellaneous	-	-	-				
+sra	r		1.4.4	across	#kras	/hew!guo	trans	karsa		X1 is across X2: from X3:	X2 is a separating zone and X1 is the closest point to X3 on the opposite side.
+tai	r	12	1.4.4	outside,out	autsaid	!uai!mian	ekster	zvoto	xyn	X1 is outside of X2:*?	With motion words, X2 merges with the start point (3rd case).
+xyn	r	8	1.4.4,1.1.3	inside,interior,in	ynsaid	|li!mian	yntra	nenri	tai,bor	X1 is inside of X2:*	-xu -xyn for the interior of a boundary.
+cnu	r	13	1.4.4,1.3.6,1.5.1	present,now,time	nou	!mi/cian	nunk	nadzo	jir,bir,jro	(vo) X1@! occurs at the same time as, at time (vo-jn) X2+M4	Present tense.  
+bir	r	23	1.4.4,1.5.1	past,early,before	bifor	!guo!ciu!qr	pri.us	pasko	jro,cnu,xda	(vo) X1@! is before time (vo-jn) X2+M4	Past tense.  
+jro	r	21	1.4.4,1.5.1	future,after,late,then	aftr	-jr!hou	post	futci	bir,cnu	(vo) X1@! is later than time (vo-jn) X2+M4	Future tense.  
+fau	r		1.4.4,1.5.4	reverse,backwards	bakuardz	|fan|juan	retro		vri	X1 is oriented in the reverse direction from X2:*	
+qyr	r		1.4.4,2.2.7	direction,vector	dyrekqn	-faw!siaw	kurs.us	dirco	qkur	X1 is the direction to destination X2* from origin X3	The tangent at 0 to a geodesic C(t) such that C(0) = X3, C(1) = X2.  X1 is typically a list of components.
+150	t		1.5.0	Words for Organizing the Discourse  	-	-	-				
+151	t		1.5.1	Modal Cases, Most Frequently Used	-	-	-				See also 0.2.4 for modal default stack controls.
+152	t		1.5.2	Modal Cases, Less Frequently Used	-	-	-				
+153	t		1.5.3	Sentence Connectives	-	-	-				If you do not like to use two explicit infinitives, use -:o.
+154	t		1.5.4	Negation	-	-	-				
+vry	r		1.5.4	reverse,backwards	rivrs	|fan|juan	ynvert.ere		vri,fay	Process (vo) X1 occurs in the reverse of its usual order	
+155	t		1.5.5	Decorations	-	-	-				Linked with -vi.  Some of these words show the speaker's attitude; others show the role of the sentence in the discourse.
+gza	q	18	1.5.5	paragraph	paragraf	!duan	kaput	nau		(vo) X1 is a paragraph	Actually the 1st sentence of a paragraph.
+qti	q		1.5.5	thesis	tisys	!j#w!mien				(vo) X1 is a thesis	A statement which subsequent discourse will support.
+sku	q		1.5.5	conclusion	kunkluzin	/jiel!u#n	kunklusio	ranpe		(vo) X1 is a conclusion	The statement which prior discourse has demonstrated.
+156	t		1.5.6	Identity Transformations	-	-	-				
+200	t		2.0.0	Activities	-	-	-				Virtually all activities have an actor in the first case.
+210	t		2.1.0	Abstract Behaviors and Multi-Actor Activities	-	-	-				In an abstract behavior the activity is given by a separate predicate in an infinitive, usually compounded.
+211	t		2.1.1	Abstract Behaviors for Compounds	-	-	-			Actor X1 does action (vo) X2+1	
+bni	r		2.1.1	need	nid	!bi-su	eg.are	cnida	daw,sar,sno	X1 needs to do (vo) X2:+1 so it will have result (vo) X3+1@	Example: !X1 /bni -byw -kqua = X1 needs to drink water, not needs water.
+can	r	25	2.1.1	change,become	canj	!bian!hua	mut.ary	cenja	tar,siw	X1 changes so property (vo) X2+1 becomes true	Most of the time use -can, but use -tar to emphasize starting.
+dwl	r		2.1.1	order,command	ordr	!miw!liw	yus.um	korji	pli,kmi,zno	X1 is ordered to do (vo) X2+1 by commander X3	
+fwu	r		2.1.1	custom,habit	kustm	-few/su	us.us	kusmo	tue,tiu	X1 habitually or customarily does (vo) X2:+1	Use -tue for customs of a culture.
+por	r		2.1.1	temporary,transient	temporari	!jan/qr		zasni*	tiu,zai	X1 temporarily is or does (vo) X2:+1	
+pwo	r		2.1.1	capable	kapabl	/new-gou	pose	kanmo	juy,spo	X1 is capable of doing (vo) X2:+1	
+qai	r		2.1.1	fail	fail	-qr!bai	konkyd.ere	falba	flr	X1 fails to do (vo) X2:+1	Implies that the actor tried to do it.  Use -gr -poy -gl -qyn for irresponsible negligence.
+qma	r	45	2.1.1	make,transitive	maik	|qr	fak.ere	madzo	kau,dma	Actor X1 makes (vo) X2:+ happen	Makes transitive meanings.  No case merge.  Not for building things.
+tar	r		2.1.1	start	start	-kai|qr	ynkyp.ere		tiw,can	X1 starts being or doing (vo) X2:+1	To emphasize the starting; use -can for most changes.
+til	r		2.1.1	revert	ritrn	/huei/lai	reverti	genza	can	X1 reverts to have property (vo) X2+1 after a lapse	
+tiu	r		2.1.1	continuous	kuntyniu#s	!ji!siu	kontinu.#s	stolo	por,fwu,zai	X1 continuously is or does (vo) X2:+1	
+tiw	r		2.1.1	stop	stap	/tiw	desyn.ere	stise	tar,can,siw	X1 stops being or doing (vo) X2:+1	To emphasize the stopping; use -can or -siw for most changes.
+zai	r		2.1.1	repeat	ripit	!dzai-san	yter.are	genza*	tiu,por,xer	X1 repeatedly is or does (vo) X2:+1	Separated by times when it doesn't do it.
+kri	r		2.1.1,1.1.8	increase,decrease	ynkris	-jia!da	kresk.yre	tenri		The amount, degree or quantity of property (vo) X1 increases	Use -gr -kri for decrease.
+siw	r		2.1.1,1.5.4	stop,cease	sis	/tiw|jr	desyn.ere		tiw,can	X1 ceases to be (vo) X2:+1	Normal form for a negated change.  Use -tiw to emphasize the stopping.
+cur	r		2.1.1,2.4.2	produce	produs	-cu|can	kre.are	proju	smu	X1 makes product (xo) X2* by process (vo) X3+1	
+212	t		2.1.2	Other Abstract Behaviors	-	-	-			Actor X1 does action (vo) X2+1	
+ban	r		2.1.2	do	du	!ban	fak.ere	durzo		X1 performs the behavior associated with thing X2*	This word is out of favor.  Find a predicate and make a metaphor with X2, e.g. -zou -fw -guna rather than -ban -guna for ``slither''.
+bei	r		2.1.2	ready	redi	!u!bei|hau	parat.us	bredi		X1 is ready to do (vo) X2:+1	
+biy	r		2.1.2	free	fri	/sui!bian	lyber	frezi	sir	X1 is free to do (vo) X2:+1	
+flr	r		2.1.2	succeed	s#ksid	/cew-guw	flor.ere	suksi	qai	X1 succeeds in doing (vo) X2:+1	
+qem	r		2.1.2	attempt,try	atempt	!qr	kon.ary	trati		X1 attempts to do (vo) X2:+1	No connotation of success or failure.
+ser	r		2.1.2	exercise	eksrsaiz	!iun!duw	ekserk.ere			X1 does exercise (vo) X2+1 to improve capability or body part X3-1*  	
+swi	r		2.1.2	respond,stimulus	rispand	|siaw!iw		ponda		X1 responds with behavior (vo) X2+1 to stimulus (vo) X3@	
+ziu	r		2.1.2,1.5.1	use,means,end,by~means~of	iuz	!iuw	uty	plizo	tum	X1 uses means X2 for purpose (vo) X3+1	Typically X2 is an object and X3 is done by means of X2.  In a subordinate clause autoconversion leaves X2 as the 2nd case.
+voi	r		2.1.2,1.5.4	avoid,evade,shun,refrain,doesnt,dont	avoid	!bi|mian	vyt.are	rivbi*		X1 avoids having (vo) X2:+1 happen	Example: avoid meeting a person.
+qyn	r		2.1.2,1.5.6	action	akqn	/qyng/uey	ag.ere	kakto	cfa	X1 does (vo) X2:+1	Emphasizes the actor.
+qyw	r		2.1.2,1.5.6	behave	bihav	/qyw|wei	ger.ere	bivdu		X1 behaves in manner (vo) X2+1 in situation (vo) X3+1@	
+213	t		2.1.3	Abstract Passive Events	-	-	-			Victim X1 has event (vo) X2+1 happen to it	
+cua	r		2.1.3	peril,safe	saif	-an/cuan	tut.us	curca	dan	X1 is safe from peril (vo) X2:+1	
+dan	r		2.1.3	danger,peril	danjr	/uei|sian	perykul.um	denro	cua	X1 is in danger of having (vo) X2:+1 happen to it	X2 is the peril.
+dwo	r		2.1.3	wait	uait	|d#w	oper.yry	pazda		X1 waits for (vo) X2:+ before doing action (vo) X3+1@	X2 compounds, X3 doesn't.  X2 lacks case merge, X3 has one.
+sre	r		2.1.3	survive,endure	srvaiv	-qew/tsu#n	superese	renvi*		X1 survives (vo) X2:+1	
+tre	r		2.1.3	tragedy,disaster	trajedi	/tsan!qr	klad.es	betri*		X1 tragically has (vo) X2:+1 happen to it	
+qun	r		2.1.3	luck,fortunate	l#k	-qyw!iun	fortuna	funca*	psm	It is lucky that X1: has (vo) X2:+1 happen to it	X2 is not necessarily an accident.
+vou	r		2.1.3	revenge	rivenj	!bau/cou	ulkysky	venfu*		X1 gets revenge for (vo) X2:+1 by taking action (vo) X3+1@	X2 often will have to be converted due to case merge.
+xum	r		2.1.3	doom,destiny,fate	dum	!miw!iun	sors	dimna*		X1 is doomed to be or do (vo) X2:+1	What fate determines.  -xum -can -xtu for doomed to die, the usual English meaning. 
+214	t		2.1.4	Relation of Actor to Behavior	-	-	-			Actor X1 has a certain relation to his action (vo) X2+1	
+daw	r		2.1.4	desire,want	disair	!u!uaw	apet.ere	danza	bni	X1 desires to do (vo) X2:+1	
+gen	r		2.1.4	talent	talnt	-tian/tsai	yngeny.um	stati*		X1 has a talent for (vo) X2:+1	
+gye	r		2.1.4	intend	yntend	!ci/tu	kogyt.are			X1 intends to do (vo) X2:+1	Not necessarily actually done.
+pew	r		2.1.4	competent	kampetent	|new!gan	posse	spuro	toa,smi	X1 is competent in doing (vo) X2:+1	
+poy	r		2.1.4	responsible,authority	responsybl	!fu/dz	praest.are	daspa	toa	X1 is responsible for (vo) X2:+1 to authority X3	
+swo	r		2.1.4	hope	hop	-si!uaw	sp.es	spopa		X1 hopes for (vo) X2:+1 to happen	
+toa	r		2.1.4	authority	autoryti	/cuan!li	auktor	tcori	per,poy,pew	X1 is an authority in/on/over (vo) X2:+1	Use -per for power, -pew for skill.  Authority implies power to act or compel.
+215	t		2.1.5	Categories of Abstract Behaviors	-	-	-			Actor X1 performs action (vo) X2+1 in a certain way	
+bro	r		2.1.5	broken,inoperable	brokn	!huai-le		spofu*	sao,brn	X1 doesn't do (vo) X2:+1 because it is broken	Use causal connective to say what it does do.  -brn for broken in pieces.
+cou	r		2.1.5	clown,levity	kloun	|siau|cou	rustyk.us	xalbo*		X1 is clowning by doing (vo) X2:+1	
+gma	r		2.1.5	manual	maniual	|so-gow	manu	macnu	zom	X1 performs (vo) X2:+1 manually	Requiring close human supervision or operation.
+kon	r		2.1.5	behave,conduct	kondukt	|pin!qyw	ger.ere	tarti*		X1 behaves characteristically for a member of set (xu) X2* by doing action (vo) X3+1	Does not imply that every member of X2 does X3, nor that X1 is in X2.
+zno	r		2.1.5	obey,follow	obei	-dzun|qou	par.ere	tinbe*	dwl,gul,kmi	X1 does (vo) X2:+1 in obedience to the order or rule (vo) X3+1@ given by authority X4	
+zom	r		2.1.5	automatic,initiative	atomatyk	!dz!dong		tomki	sao,gma	X1 performs (vo) X2:+1 automatically	Without the intervention of another controller or actor.  Usually a machine but can be a person.
+dau	r		2.1.5,1.2.3	audacity,chutzpah	audasyti	!da|dan/u|c#	audaks	darsi*		X1 audaciously does (vo) X2:+1	X1 relies on a victim's surprise or outrage to get away with X2.
+tyn	r		2.1.5,1.2.3	stubborn	stubrn	/uan!gu	pertynaks	xarnu*		X1 stubbornly continues to do (vo) X2:+1	
+plu	r		2.1.5,2.1.7	play,game	plai	/uan	lud.ere	pleci		X1 plays game (vo) X2:+1	Use -plu -ziu for playing with an object.
+qya	r		2.1.5,2.5.2	amuse,fun,enjoy	amiuz	-qyau|cien	delect.are	cmiza	vyu,kqn	X1 has fun, is amused by doing (vo) X2:+1	If amused by an object, X2 is a phrase about what it is/does.
+bwo	r		2.1.5,4.7.2	job,work	jab	-guw!dzuo	op.us	turka		X1 works on job (vo) X2:+1	
+216	t		2.1.6	Double Actor Transitive Activities	-	-	-			Main~actor X1 makes actor X2 do action (vo) X3+2	See also 2.3.3 Influencing Other People
+beo	r		2.1.6	obstacle,obstruct	obstakl	!jan!gai	obeks	bladu*	drm	X1 is an obstacle keeping X2: from doing (vo) X3:+2	An obstacle is passive.  Hinders but not necessarily prevents.
+bwu	r		2.1.6	help	help	-baw!ju	yuv.are	helba	juou	X1 helps X2: to do (vo) X3:+2	
+drm	r		2.1.6	interfere,hinder	hyndr	|dzu|jr	ymped.yre	minzu*	sir,beo	X1 hinders X2: from doing (vo) X3:+2	Not necessarily prevents it.  X1 acts actively.
+due	r		2.1.6	induce	yndus	!suei/fu	ynduk.ere		fow	X1 induces X2: to do (vo) X3:+2	
+fow	r		2.1.6	force	fors	/qiaw-bi	kog.ere	fosli	due	X1 forces X2: to do (vo) X3:+2	
+juy	r		2.1.6	allow	alau	|ju#n	syn.ere	letci	tuw	X1 allows X2: to do (vo) X3:+2	
+jyn	r		2.1.6	interrupt,disturb	ynter#pt	-juw!duan	ynterf.ary	draba		X1 interrupts X2: from doing (vo) X3:+2	Forces temporary stop.
+kmi	r		2.1.6	command	komand	!miw!liw	yub.ere	korji	gul,dwl,zno,pli	X1 commands X2: to do (vo) X3:+2	
+sir	r		2.1.6	restrain	ristrain	!sian!jr	koerk.ere	litnu	biy,drm	X1 restrains X2: from doing (vo) X3:+2	X1 is active and does prevent X3.
+kro	r		2.1.6,2.4.4	control	kntrol	|guan/sia	koerk.ere	troli	sao	X1 controls X2: in activity (vo) X3:+2	X2 can be a person or an object.
+cim	r		2.1.6,4.7.1	demand,right	dimand	-iau/ciou	poskere		gul,dmo,fai	X1 demands that X2: do (vo) X3:+2	Often X1 is the 2nd case of X3, but no automatic merge for this.  X3 should be X2 of -gul (rule).  X3 is X1's right.
+217	t		2.1.7	Activities by a Pair or Group of Actors	-	-	-			Competitor X1 and competitor X2 do activity (vo) X3+1,2	
+bim	r		2.1.7	compete,prize	kompit	|bi!sai	kert.are	kanpi	vyw	X1 competes with X2: in activity (vo) X3+1,2 for prize X4	In team sports X1 and X2 are teams.  In typical races X2 is all the other competitors in extension.
+cor	r		2.1.7	soccer,football	sakr	/dzu/co		futbo		Team (xy) X1s plays football with team (xy) X2s	Typically soccer.  Use -cor |fw -vanl (olive ball) for American football, per Chinese.
+cwi	r		2.1.7	billiards	byliards	!cuaw/cio		bilra		X1 plays billiards with X2:	
+dai	r		2.1.7	fight	fait	|da!jia	pugn.are	kamda	dar	X1 fights with X2: about affair (vo) X3+	No case merge for X3.
+dar	r		2.1.7	war	uar	|da!jaw	bel.um	dorja	dai	X1 is at war with X2: about affair (vo) X3+	War is a serious, prolonged and bitter fight.
+fla	r		2.1.7	court,flirt	flrt	!mai!now-fow/cyw	subland.yry	sekci	koi	X1 flirts with, courts X2:	Not symmetrical.
+koi	r		2.1.7	copulate	kopiulat	-siw!jiau	koit.us	kitsa	fla	X1 copulates with X2:	Use -vr (q.v.) to produce a symmetrical meaning.
+kul	r		2.1.7	kiss	kys	-jie|wen	oskul.ary	skesa		X1 kisses X2:	
+sal	r		2.1.7	dance	dans	!tiau|u	salt.are	danse		Dancers (xy) X1s dance X2*	X1 is a set of dancers.  X2 is the name or type of the dance.
+tun	r		2.1.7	together,all	tugetr	!iy/tuw	kunkt.us	kinci		All the members of set (xy) X1s do activity (vo) X2+S1 together	
+vyw	r		2.1.7	win,prize,lose,compete	uyn	/iyw	vynk.ere	gancu	bim	X1 wins prize X2 for doing feat (vo) X3+1+4; losers X4	
+poe	r		2.1.7,1.1.4	oppose	opoz	|fan!duei	opon.ere	pozfa		X1 opposes X2: in issue (vo) X3+	
+twa	r		2.1.7,1.1.4	interact	yntrakt	-jiau-tuw		socli	qcy,jiy	X1 interacts with X2: in affair (vo) X3+	X1 and X2 are typically people.
+biu	r		2.1.7,2.3.1	argue	argiu	!bian!lun	dysput.are	targo		X1 argues with X2: about affair (vo) X3+	No case merge for X3.
+dyw	r		2.1.7,2.3.1	discuss	dysk#s	-qaw-liaw	dyskept.are	dislu	kuo	The members of set (xy) X1s discuss affair (vo) X2+	No case merge.
+kuo	r		2.1.7,2.3.1	talk	talk	-quo!hua	lokuy	takna	dyw	X1 talks to listener X2 about affair (vo) X3+	Let -vo turn objects into events.  -kuo is unsymmetrical; -dyw is symmetric.
+220	t		2.2.0	Motion Words	-	-	-				Often combined with directional properties (1.4.0).  They compound with cases X1 and X2.  Note the very regular arguments.
+221	t		2.2.1	Motions that Humans Do	-	-	-			Mover X1 moves to destination X2 from origin X3 via route X4	
+cam	r		2.2.1	climb	klaim	/pa	scand.ere	cpare*		X1 climbs to X2: from X3: via X4:*	Climb a tree: the tree is X4.  One can climb down too.
+cir	r		2.2.1	return	ritrn	/huei!ciu	red.ere	xutre*		X1 returns to X2: from X3: via X4:	Implies X1 went from X2 to X3.
+cyr	r	13	2.2.1	go	go	!cu	yre	godzo	duw	X1 goes to X2: from X3: via X4:	Emphasizes the change of location.
+duw	r		2.2.1	move	muv	/siw!duw	mov.ery	muvdo	cyr,qkm	X1 moves to X2: from X3: via X4:	Emphasizes the process of moving rather than the location change or the manner of movement.  Use -qkm for ``it moves its legs''.
+kal	r		2.2.1	fall	fal	!luo!sia	kad.ere	felda		X1 falls to X2: from X3: via X4:	
+suy	r		2.2.1	swim	suym	/iou|iuw	nare	sucmi		X1 swims to X2: from X3: via X4:	
+tal	r		2.2.1	jump	j#mp	!tiau	sal.yre	volti		X1 jumps to X2: from X3: via X4:	
+vlw	r		2.2.1	travel	travl	!liu/siw	yter	traci		X1 travels to X2: from X3: via X4:	Going outside of X1's usual territory.
+vnl	r		2.2.1	come	kum	/lai	ven.yre	kamla		X1 comes to X2: from X3: via X4:	Gets nearer the speaker.
+xau	r		2.2.1	roundtrip	raundtryp	/lai/huei			cyr	X1 makes a round trip to X2: from X3: and back, via X4:	X1 ends up at X3.
+pur	r		2.2.1,2.2.2	run,gallop	r#n	|pau	kur.ere	prano		X1 runs to X2: from X3: via X4:	Includes gallop for quadrupeds.
+xra	r		2.2.1,2.2.2	trot,jog	trat	/qiau|pau	grad.us	jetru*		X1 trots to X2: from X3: via X4:	Includes the bipedal slow run called jogging.
+zou	r		2.2.1,2.2.2	walk	ualk	|dzou	ambul.are	dzoru		X1 walks to X2: from X3: via X4:	For both bipeds and quadrupeds.
+222	t		2.2.2	Motions of Animals and Objects  	-	-	-			Mover X1 moves to destination X2 from origin X3 via route X4	
+cma	r		2.2.2	canter	kantr	!man|pao		jetru*		X1 canters to X2: from X3: via X4:	
+day	r		2.2.2	dive,swoop	dayv	!tu/ran!sia/jue	uryn.ary	sfubu*		X1 swoops to X2: from X3: via X4:	Use -tal for diving into a pool.  Swooper stays airborne.
+fli	r		2.2.2	fly	flai	-fei	vol.are	fleti		X1 flies to X2: from X3: via X4:	Use -dri -fli for pilot.
+flo	r		2.2.2	float	flot	/fu	yn.are	flofu		X1 floats to X2: from X3: via X4:*	
+flu	r		2.2.2	flow	flo	/lio!duw	flu.ere	kroli	pai	X1 flows to X2: from X3: via X4:	Rivers don't flow; the water in them does.  Use -zna to get motion word arguments for a river.
+gue	r		2.2.2	hang	haw	!gua	pend.ere	pendi		X1 hangs to X2: from support X3*: via X4:	
+jio	r		2.2.2	soak,absorb	sok	!jin	byb.ere	cokcu*		X1* soaks into X2: from X3 via X4	X2 is often considered the actor.
+jur	r	10	2.2.2	turn,axis,angle,rotate	turn	|juan	konvers.yo	trana	xye,sye	X1 turns to angle X2 from X3: around axis X4	Alternatively, |syo for axis.  See -xye, -sye for rotation directions.
+kol	r		2.2.2	collide,crash	kolid	-siaw!juaw	konflyg.ere	janli*	fey	X1 crashes into target X2 from X3: via X4:	
+pai	r		2.2.2	drain,empty	drain	/pai|quei	syk.are	godru	flu	X1 drains into X2: from X3: via X4:	X3 becomes empty, usually by gravity flow.
+pue	r		2.2.2	spread	spred	-pu	pand.ere	kuspo	ten	X1 spreads over or into X2: from X3: via X4:	Dynamic, moving.
+sla	r		2.2.2	slide,slip	slaid	/hua	laby	clidu		X1 slips, slides to X2: from X3: via X4:	
+vol	r		2.2.2	roll	rol	-gun	volvy	gunro*		X1 rolls to X2: from X3: via X4:	Moves on wheels, including turning the whole X1.
+223	t		2.2.3	Transitive Motions	-	-	-			Actor X1 makes cargo X2 move to destination X3 from origin X4 via route X5	Directional properties compound with cases X2 and X3 (mostly).
+dio	r		2.2.3	excrete,throw~away,dump	ekskrit	-diou!diau	abyk.ere	sirmi*	dou	X1 excretes excreta X2* into X3: from X4: via X5:	Also for throwing away trash.
+dou	r		2.2.3	throw	trou	-diou	yak.ere	renro	dio	X1 throws missile X2* to X3: from X4: via X5:	X1 can be a machine or launcher.
+dri	r		2.2.3	drive,ride,vehicle	draiv	!jia|qr	vehy	krani		Driver X1 drives vehicle X2* to X3: from X4: via X5:	For vehicles and riding animals.
+dui	r		2.2.3	guide	gaid	!dai!lu	duk.ere	glida		Guide X1 guides follower X2* to X3: from X4: via X5:	
+fer	r		2.2.3	carry	kari	-tiau	fere	berti		X1 carries cargo X2* to X3: from X4: via X5:	
+pei	r		2.2.3	push	p#q	-tuei	pel.ere	pucto		X1 pushes X2* to X3: from X4: via X5:	
+suw	r		2.2.3	send,messenger	send	!suw	myt.ere	sundi	qly	X1 sends X2* to X3: from X4: via carrier X5	
+swu	r		2.2.3	suck,suction,vacuum	s#k	-si	sug.ere	sakci*	jeum	X1 sucks substance X2* into X3: from X4: via X5:	
+taw	r		2.2.3	set,place,put	p#t	!faw	statu.ere	setfa		X1 sets, places X2* at or on X3: from X4: via X5:	
+tol	r		2.2.3	lift,lower	lyft	|jiu	tol.ere	lufta		X1 lifts X2* to X3: from X4: via X5:	Use -vry -tol for lowering or un-lifting.
+trl	r		2.2.3	pull,drag	p#l	-la	trah.ere	cpula		X1 pulls X2* to X3: from X4: via X5:	
+qly	r		2.2.3,2.3.2	mail,post	mail	/iou!ji	lyterae	mrilu*	suw	X1 mails letter X2* to X3: from X4: via X5:	X5 is typically the carrier.
+224	t		2.2.4	Transitive Quasi-motions	-	-	-			Actor X1 makes cargo X2 move to destination X3 from origin X4 via route X5	
+gle	r		2.2.4	gather	gatr	/qr|ci	leg.ere	jmaji*	gew	X1 gathers (xo) X2:* from source X3	X2 is multi-repeated.
+gew	r		2.2.4	get	get	/de	kap.ere	getsi	gey,kio	X1 gets X2:* from custodian X3	X3 can be a non-active reserve.  X1 comes to possess X2 (-kio).  Not for begetting.
+gey	r		2.2.4	give	gyv	|gei	d.are	donsu	kio,gew	X1 gives gift X2* to recipient X3	
+jua	r		2.2.4	seek,search,look	src	/siun|jau	kuaer.ere	sisku*		X1 searches for goal X2* in or at territory X3	
+jun	r		2.2.4	pursue,quarry,hunt	h#nt	/siun!jau	ven.ary	janto		X1 hunts, pursues quarry X2*	Strictly speaking, if X1 is not yet after a specific prey item you should say -xo -gu -X2.
+qoe	r		2.2.4	harvest,reap	harvest	-qou-ge	met.ere	crepu*		X1 harvests or reaps crop (xo) X2* from field X3	X2 is multi-repeated.
+san	r		2.2.4	sow,plant	plant	|sa|juw	ser.ere	sombo*		X1 plants X2* at or in field X3	Putting a plant or seed into soil.
+225	t		2.2.5	Static Quasi-motions	-	-	-				
+peo	r		2.2.5	balance	balans	/piw/hew	kompenso	balpi		X1 balances	Use -tuo or -qmy for the support.
+fle	r		2.2.5	load,deflect,bend	diflekt	-uan-ciu	deflekt.ere		vbn	X1 deflects under load X2*	
+fwi	r		2.2.5	lay,lie,recline	lai	!faw!sia	pon.ere	vreta*	sio,duo,jan	X1 lays on or in bed X2	Includes inanimate X1, horizontally oriented.  Use -can -fwi for lays down.
+jan	r		2.2.5	stand	stand	!jan	st.are	stali	fwi	X1 stands on or in X2:	For animate X1 on its feet, or vertical inanimate X1.  Use -can -jan for stands up.
+sio	r		2.2.5	rest,repose	rest	-siou-si	pon.ere	resto	fwi	X1 rests or reposes on bed X2	For animate X1 that is resting.  Use -fwi for recline.
+duo	r		2.2.5	sit	syt	!dzuo	sed.ere	skitu	fwi	X1 sits on or in seat X2	For animate X1 with its thorax vertical.  Use -can -duo for sits down.
+ten	r		2.2.5	stretch	strec	-la/caw	tend.ere	tetcu	pue,gzy	X1 stretches to destination X2 from origin X3 via route X4	Static, not moving over.
+tye	r	16	2.2.5	stick,adhere	styk	-tie	fyg.ere	gomni	glue,fen	X1 sticks, adheres to substrate X2 by means of glue (xo) X3*	Insects and seeds also use spines and hooks for X3.
+tou	r		2.2.5	load,twist	tuyst	|niou	torku.ere	torni		X1 twists under load X2	
+226	t		2.2.6	Dynamic Quasi-motions and Falling Weather	-	-	-				
+dym	r		2.2.6	explode	eksplod	!bau!ja	dyrumpy	zbuma		X1 explodes into pieces X2	
+tim	r		2.2.6	gymnast	jimnast	|ti-tsau	gimnyk.us	gimna		Gymnast X1 does gymnastic feat (vo) X2+1	
+zoy	r		2.2.6	step	step	|dzou	grady	buste		X1 steps on or in X2	
+din	r		2.2.6,1.5.5	exchange,trade,back	ekscainj	!diau!huan	permut.are		dia	X1 trades places with X2: via route X3	As decoration, means ``back'' as in ``hit him back''.
+227	t		2.2.7	Routes	-	-	-			Route X1 leads to destination X2 from origin X3 via route X4	The arguments are the same as for ordinary motion words.
+vya	r		2.2.7	road,street	rod	!lu	vya	rodlu	vyie	X1 is a road to X2: from X3: via X4:	
+zna	r		2.2.7	canal,river	kanal	!iun/he	fosa	kanla		X1 is a canal to X2: from X3: via X4:	Includes natural rivers as routes.
+zur	r		2.2.7	route	rut	!lu	kurs.us	rutma		X1 is a route to X2: from X3: via X4:	Compounding example: -zur -ze -zou for trail or walkway.
+230	t		2.3.0	Communication and Mental Activity	-	-	-				
+231	t		2.3.1	Outgoing Communication Like Speech	-	-	-			Speaker X1 says message (bi) X2 to listener X3	
+gea	r		2.3.1	show,exhibit,display	qo	|gei!kan	ekshybyt	jarco*		X1 shows object X2 to viewer X3	
+glu	r		2.3.1	greet,hail,hello,goodbye	grit	!uen!hou	salut.are	rinsa*	qnu	(ji) X1:M2 greets or hails listener (ju) X3M3 with signal (bi) X2	^glu alone means hello, while ^gr -glu means goodbye.  ^gl -glu is a nice insult.
+kuw	r		2.3.1	quote	kuot	|iw!iuw	adf.ere			(ji) X1M2 quotes (bi) X2:+ to (ju) X3:M3, author X4	Saying a text exactly as written.  When -kuw is the main predicate of a sentence you may need !vn -X2 to suppress default -bi.
+pie	r		2.3.1	explain	eksplain	|jie!qr	ekspon.ere	spaci*		(ji) X1M2 explains event (vo) X2+ to (ju) X3:M3	
+srn	r		2.3.1	respond,answer	ansr	/huei/da	respond.ere	dapli	xue,pon	(ji) X1M2 gives answer (bi) X2+ to question (bi) X3@ speaking to (ju) X4:M2	
+xue	r		2.3.1	ask,question	ask	!uen	rog.are	kenti	srn,pon,stm	(ji) X1M2 asks question (bi) X2+ of (ju) X3:M3	
+jai	r	56	2.3.1,1.5.1	say	sai	|jiaw	dyk.ere	cutse	qnu,sai	(ji) X1M2 says (bi) X2:+ to (ju) X3:M3	Modal case for speaker, and listener in dialog.
+kam	r		2.3.1,1.5.2	cry	krai	!jiau	klamor	kraku	faw,kli	(ji) X1M2 cries (bi) X2:+ to listener (ju) X3M3	Emotional upset, often but not necessarily loud.  Use -jai |kqe for shout.
+faw	r	12	2.3.1,1.5.5	emphatic	emfatyk	/ciaw!diau	vihemens	basna*	kam	(ji) X1M2 says (bi) X2: emphatically to (ju) X3:M3	The written equivalent of loud or otherwise forceful speech.
+quo	r		2.3.1,4.4.6	say,utter,language	utr	-quo	ef.ary	bacru*	gua	X1 utters (bi) X2:+ in language X3	Focus on linguistic aspect.
+232	t		2.3.2	Other Outgoing Communication	-	-	-			Performer X1 performs art X2	
+caw	r		2.3.2	song,sing	syw	!caw	kan.ere	gritu		X1M2 sings song X2 for audience (xy) X3sM3	
+fom	r		2.3.2	perform	prform	!si	fungy	tigni*		X1 performs work of art X2 for audience (xy) X3s	
+kry	r		2.3.2	write	rait	|sie	skryb.ere	srite	pym	X1 writes message (bi) X2+ on media X3	
+pym	r		2.3.2	print	prynt	!in	ymprym.ere	prina*	fpr,kry	X1 prints message (bi) X2+ on media X3	Using a machine rather than handwriting.
+sly	r		2.3.2	music,whistle	huysl	-cuei|kou!qau	sybyl.are	caslo		X1 whistles music X2	
+koy	r		2.3.2,1.5.2	think	tynk	|siaw	kogyt.are	penso	swy	(ji) X1M2 thinks thought (bi) X2+ to listener (zdmo) X3M3	Alternative modal case for speaker.  Except for psychic X1, X3 always defaults to copy X1.
+233	t		2.3.3	Influencing Other People	-	-	-			Speaker X1 tells listener X2 about event (vo) X3+	No case merge for X3.
+byl	r		2.3.3	publicize	publysyz	-gow-kai.-de#	kelebrytas	blako		X1 publicizes (vo) X3:+ to audience X2	No case merge in case of self-promotion.  Note different case order from English.
+kue	r		2.3.3	request,ask	rikuest	|ciw/ciou	prek.ary	begco	ciu	X1 requests to get thing X2 from custodian X3	Use -ciu to ask that X2 do something.
+cuy	r		2.3.3	suggest	sugjest	/ti-cu	subyk.ere	sange		X1M2 suggests to (ju) X2:M3 that it do (vo) X3:+2	
+fal	r		2.3.3	deceive	disiv	!u|in	fal.ere	dupma		X1 deceives X2: about (vo) X3:+1	
+gau	r		2.3.3	warn	uarn	|jiw!gau	mon.ere	kurni		X1M2 warns (ju) X2:M3 about (vo) X3:+2	!xe X3 for an object, but a phrase is preferred for X3, e.g. -zu -crw !kqeo ``being eaten by the lion'' rather than just ``the lion''.
+pom	r		2.3.3	promise	promys	-da!iw	promyt.ere	nupre*		X1M2 promises to (ju) X2:M3 that it will do (vo) X3:+1	X1 may or may not actually do it.  No case merge for X2.
+qlr	r		2.3.3	honest	anest	|lau/qr	prob.us	nesta		X1 is honest with X2: about (vo) X3:+1	
+sai	r		2.3.3	say,assert	sai	-quo	adfirm.are	cutse	jai	X1 says that relation (vo) X2+ is true	
+teu	r		2.3.3	protest	protest	|ju-jaw	rekus.are	prutu		X1M2 protests to (ju) X2:M3 about (vo) X3:+2	
+tuw	r		2.3.3	consent	knsent	/tuw!i	vele		juy	X1 consents to do action (vo) X2+1 per requester X3	-tuw -juy if someone other than X1 will do it.
+ciu	r		2.3.3	request,ask	rikuest	|ciw/ciou	prek.ary		kue	X1M2 requests that (ju) X2:M3 do (vo) X3:+2	
+twi	r		2.3.3,1.1.5	agree	agri	/tuw-i	konkyn.ere	togri		X1 agrees with X2: that fact (vo) X3+ is true	No case merge.  X2 is the primary holder of the opinion.
+jim	r		2.3.3,2.1.6	teach	tic	-jiau	dok.ere	ditca	sui	X1 teaches student X2 to do skill (vo) X3+2	
+xur	r		2.3.3,2.4.6	curse,damn	kurs	!jou|dzu	eksekr.ary	dapma*		X1 curses victim X2 to have (vo) X3:+2 happen by words or ritual (bi) X4@	Explicit !vo required for ritual.  A curse is usually bad for X2.
+234	t		2.3.4	Expressing How One Feels	-	-	-			Experiencer X1 has a feeling about actor X2 doing event (vo) X3+2	
+cau	r		2.3.4	ridicule,mock,scoff	skaf	/cau!siau	deryd.ere	ckasu*		X1 ridicules X2: for doing (vo) X3:+2	Use -cau =smi -qyw (ridicule wise behavior) for mock.
+fry	r		2.3.4	laugh	laf	!siau	ryd.ere	clafo	kqn	X1 laughs at event (vo) X2+	Laugh at a person: let -vo turn objects into events.
+jou	r		2.3.4	frown	fraun	!jou/mei/tou		frumu*		X1 frowns at event (vo) X2+	Frown at a person: let -vo turn objects into events.
+sma	r		2.3.4	smile	smail	!siau	ryd.ere	crano		X1 smiles at event (vo) X2+	Smile at a person: let -vo turn objects into events.
+tan	r		2.3.4	annoy	anoi	|tau!ian	veks.are	groci	gri	X1 is annoyed that X2: does (vo) X3:+2	No automatic merge for X1.
+pli	r	13	2.3.4,2.4.5,1.5.5,2.1.1	please	pliz	|ciw	sis	pluci	dwl,kmi,gny	(ji) X1 feels pleased that X2: does (vo) X3:+2	For English decoration "please" on imperatives.
+235	t		2.3.5	Mental Activity	-	-	-			Thinker X1 thinks that object X2* has property (vo) X3+2 because of input data (vo) X4+2@	
+dil	r		2.3.5	deduce	didus	-tuei!lu#n	konlyg.ere	didni*	klu	X1 deduces that X2: is (vo) X3:+2 from input data (vo) X4+2@	There exists a logic (-sny, q.v.) from X4 to X3, which X1 discovers.
+diw	r		2.3.5	decide	disaid	/jue!diw	statu.ere	disri		X1 decides that X2: is (vo) X3:+2 from input data (vo) X4+2@	
+dme	r		2.3.5	remember,remind	rimembr	!ji-de	memynyse	driki		X1 remembers that X2: is (vo) X3:+2 prompted by input data (vo) X4+2@	
+dyu	r		2.3.5	judge	j#j	|qen!pan	yudyk.are	djudi		X1 judges that X2: is (vo) X3:+2 from input data (vo) X4+2@	Authoritative determination, not estimation, but not necessarily in court.
+klu	r		2.3.5	infer	ynfr	-tuei!lun	konklud.ere	nusna*	zny,dil	X1 infers that X2: is (vo) X3:+2 from fact (vo) X4+2@	Compared to the logic (-sny, q.v.) of a deduction, inferential reasoning is based more on experience and probability.
+pwi	r		2.3.5	estimate	estymait	/piw!jia	kens.ere			X1 estimates that X2: is (vo) X3:+2 from input data (vo) X4+2@	Generally X3 is quantitative.
+qny	r		2.3.5	intuition	yntuyqn	!duw/ca	kognyt.yo	jijnu*		X1 intuits that X2: is (vo) X3:+2 from input data (vo) X4+2@	Intuition.  The logic (-sny, q.v.), if any, from X4 to X3 is found only afterwards, if at all.
+sui	r		2.3.5	learn	lrn	/sue/si	dysk.ere	cirna	jim	X1 learns to do skill (xo-vo) X2+1 from teacher X3	
+swy	r		2.3.5	think	tynk	|siaw	kogyt.are	penso	koy,cre	X1 thinks about affair (vo) X2+	
+zyn	r		2.3.5	discover	dysk#vr	-fa!sian	ynven.yre	duvri		X1 discovers that X2: is (vo) X3:+2 from input data (vo) X4+2@	
+236	t		2.3.6	States of Knowledge	-	-	-			Thinker X1 knows that object X2* has property (vo) X3+2	
+cre	r		2.3.6	believe	biliv	-siaw!sin	cred.ere	krido	swy	X1 believes that X2: is (vo) X3:+2    	
+dua	r		2.3.6	doubt	daut	/huai/i	dubyt.are	dutci		X1 doubts that X2: is (vo) X3:+2	
+dwe	r		2.3.6	certain	srten	/i!diw	kert.us	sirna		X1 is certain that X2: is (vo) X3:+2	
+fun	r		2.3.6	confuse	kunfiuz	|hu#n!luan	konfus.us	cfipu*		X1 is confused about X2: its property (vo) X3+2	
+kui	r		2.3.6	curious	kuri#s	!hau/ci-sin	kuryos.us	kucli*		X1 is curious about X2: its property (vo) X3+2	
+pyn	r		2.3.6	opinion	opyni#n	!i!jian	opyn.yo	jupni	ciw	X1 holds the opinion that X2: is (vo) X3:+2	
+sim	r		2.3.6	seem	sim	|hau!siaw	vyd.ery	simci		It seems to X1: that X2: is (vo) X3:+2	X1's information says so, but may or may not be true.
+tel	r		2.3.6	understand	undrstand	/miw-bai	yntelyg.ere	jimpe*		X1 understands that X2: is (vo) X3:+2	
+xou	r		2.3.6	know	nou	-jr-dau	sk.ire	djano		X1 knows that X2: is (vo) X3:+2	
+xny	r		2.3.6	guess,conjecture	ges	-tsai	konyk.ere	smadi*		X1 guesses that X2: is (vo) X3:+2	An English guess is an answer; in \guaspi\  it is an opinion: static.  There is not enough information to be sure of it.
+ciw	r		2.3.6,2.5.1,1.5.2	opinion,subjective,feel	fil	/gan|ciw	kap.ere	filmo	gae,sen,pyn	X1 feels that subjective opinion (vo) X2+ is true	Modal case for the holder of a subjective opinion.
+237	t		2.3.7	Incoming Communication and Sensing	-	-	-			Experiencer X1 perceives event (vo) X2+	
+den	r		2.3.7,1.5.2	spectator,audience	audiens	-guan!dzow	audyent.es		qou,knl	X1M3 is a spectator or member of the audience at event (vo) X2+3 performer X3M2	
+dim	r		2.3.7	dream	drim	!m#w	somni.um	revri		X1M3 dreams event (vo) X2+3 done by (zdmo) X3:M2	
+jue	r		2.3.7	aware,conscious	auar	/jue!u	sk.ire	kance		X1 is conscious or aware of (vo) X2:+	
+kan	r		2.3.7	read,book	rid	!kan	leg.ere	ridle		X1 reads text X2	The referent of X2 should be a text.  If the text has a title, that may appear (as a name) in X2.
+knl	r		2.3.7	look	l#k	!kan		bleka	qnu,kur,den,qou	X1 looks at object X2	By eyeball.  Use -qnu, -kur, -den for various kinds of paying attention.
+kur	r		2.3.7	attention	atenqn	/lio/qin	kur.are	tedji	qnu,knl	X1 pays attention to event (vo) X2+	Use -qnu for data attended to.
+pen	r		2.3.7	perceive	persiv	-fa/jue	sent.yre	simci		X1 perceives event (vo) X2+1	
+qou	r		2.3.7	watch	uac	-kan|qou	tu.ery	katca	den,knl	X1 watches actor X2 do event (vo) X3+2	
+tia	r		2.3.7	hear,sound,background	hiar	-tiw	aud.ire	hirti	sau,fsn	X1 hears sound (vo) X2+ against background (vo) X3@	
+vyi	r		2.3.7	see,background	si	!kan	vyd.ere	vizka		X1 sees object X2 against background X3	
+qnu	r	13	2.3.7,1.5.1	attention	atenqn	!ju!i	kur.are		kur,knl,glu,jai	X1M3 attends to information (bi) X2+ from source or speaker X3M2	Modal case for listener.  -qnu is said by speaker; in dialog the narrator uses |jai !sa X instead.
+sen	r		2.3.7,1.5.2	experience,sense,stimulus	sens	|gan/jue	sens.us	speni	gae,ciw	X1 senses stimulus (vo) X2+	Modal case for experiencer of more-or-less objective sensations.  X2 includes mental states like -psw (ordinary).
+240	t		2.4.0	Transitive Activities	-	-	-				Transitive means an actor does something to an object.  Most predicates are not transitive.  Use -qma to make them so.
+241	t		2.4.1	Life Activities	-	-	-			Actor X1 does some life activity	
+bri	r		2.4.1	breath	brit	-hu-si	spyr.are	brute		X1 breathes air (xo) X2	X2 can be another breathing gas, or water in drowning.
+gva	q		2.4.1	awake	auak	|qiw	vygylans	cidja		X1 is awake	
+jey	r		2.4.1	digest	dyjest	-siau!hua	konkok.ere	djesi		X1 digests food X2*	
+jie	r		2.4.1	hunger,thirst	hungr	!jie	avyd.us	kanji*	pel	X1 hungers to do activity (vo) X2+1	Feels a strong physiological drive.  Needs -jie -crw for hungers to eat.
+pqi	q		2.4.1	sleep	slip	!quei	dorm.yre	sonli		X1 sleeps	
+sil	r		2.4.1	relax	rilaks	-siou-si	languysk.ere	surla*	ksw	X1 relaxes itself by doing activity (vo) X2+1	X1 is usually a person.
+sou	r		2.4.1	cough	kaf	/k#!sou	tuss.yre	kafso		X1 coughs up sputum (xo) X2	
+ste	q		2.4.1	wear~out	uer-aut	!puo|suen	ter.ere		ksi,xda	X1 wears out by itself	
+tsn	q		2.4.1	sneeze	sniz	|da!ti-p#n	sternu.ere	tsani		X1 sneezes	
+vde	q		2.4.1	alive	#layv	/huo-de	vyv.us	clivi		X1 is alive	
+vom	r		2.4.1,2.2.3	vomit	vamyt	|ou	vom.ere	vamtu		X1 vomits substance (xo) X2* on target X3 from origin X4 via route X5	
+kli	r		2.4.1,2.3.4	weep,cry,tear	uip	/liou!lei	lakrym.are	klaku*	kam	X1 weeps tears (xo) X2 because event (vo) X3+1 happens	
+242	t		2.4.2	Making Objects	-	-	-			Producer X1 makes product X2	
+brw	r		2.4.2	birth	brt	-q#w	par.ere	brana		X1 gives birth to baby X2	
+fwo	r		2.4.2	sew	so	/f#w	su.ere	djoso		X1 sews part X2 onto clothes X3	Attaches X2 by sewing, or joins similar-sized X2 and X3.
+jre	r		2.4.2	weave	uiv	-jr	teks.ere	jivna*		X1 weaves cloth X2 from thread (xo) X3	X3 is the type of thread used, e.g. wool.
+vey	r		2.4.2	invent	ynvent	-fa/miw	ynven.yre	vetfa		X1 invents apparatus X2 that performs function (vo) X3+2	
+zor	r		2.4.2	organize,system	org#naiz	|dzu/jr	ordyn.are	ganli	smu	X1 organizes parts (xy) X2s into system X3s	
+dma	r		2.4.2	make,material	maik	!dzuo	fak.ere	makso	smu,qma	X1 makes X2:* out of material (xo) X3	X2 should be a unitary object, not a system, for which use -smu.  -qma for transitive make.
+smu	r		2.4.2,2.1.1	assemble,system,build	asembl	-qou/ji	stru.ere	balci	dma,zor,cur	X1 builds or assembles system X2s by adding parts X3	Use -dma for a unitary object.
+kow	r		2.4.2,4.3.5	cook,eat	k#k	|ju!fan	kok.ere	kokfa		X1 cooks food X2* for eater X3	Usually involves heat but includes preparing wholly cold food.
+zde	q		2.4.2,4.6.3	designer,architect,engineer	dizain	!qe!ji	desygn.are	tekto		X1 is an architect or designer of (xi) X2:*	Explicit !xe needed to say X1 designed a specific X2.
+243	t		2.4.3	Using Up or Destroying Objects	-	-	-			Actor X1 uses up object X2* making pieces X3	
+byw	r		2.4.3	drink	drywk	-h#	byb.ere	hompi		X1 drinks beverage (xo) X2* out of vessel X3	
+cie	r		2.4.3	cut	k#t	-cie	sek.are	kutla		X1 cuts X2: into pieces (xo) X3	
+fua	r		2.4.3	waste	uast	!law!fei	efus.yo	festi	siu	X1 wastes (xo) X2:* on activity (vo) X3+1	
+gmo	r		2.4.3	grind	graind	/muo	mol.ere	zalvi*		X1 grinds X2: into powder (xo) X3	
+koe	r		2.4.3	squish,squash,pulp,smash	skuaq	-ia!lan	konter.ere	kraco	sue	X1 smashes, squishes X2:* into a pulp (xo) X3	
+poi	r		2.4.3	destroy	destroi	!puo!huai	perd.ere	hutri		X1 destroys X2:*	
+siu	r		2.4.3	consume,use,deplete	iuz	-siau!hau	konsum.ere	xaksu*	fua	X1 uses up (xo) X2:* on activity (vo) X3+1	Not implying waste.
+sue	r		2.4.3	crunch,crush	kruq	-ia!suei	oprym.ere	zakra	koe	X1 crushes, crunches X2:* into pieces (xo) X3	
+ter	r		2.4.3	tear,rip	ter	-sz!puo	skind.ere			X1 tears X2: into shreds (xo) X3	
+zra	r		2.4.3	scrape	skraip	-siau	rad.ere	guska*		X1 scrapes X2:* dislodging shavings (xo) X3	
+crw	r	13	2.4.3,4.3.5	eat	it	-cr	ed.are	titci	kqu	X1 eats food X2*	
+244	t		2.4.4	Using Objects	-	-	-			Actor X1 uses object X2* in relation to object X3	
+dry	r		2.4.4	distribute	dystrybiut	-fen|gei	dystrybu.ere	petri	xre	X1 distributes goods (xo) X2 to or among the members of set (xy) X3s	X2 is often servings but can be a set whose members are distributed.
+fyl	r		2.4.4	fill,inflate	fyl	-cuw|man	ympl.ere	flati		X1 fills vessel X2 with content (xo) X3*	
+qia	r		2.4.4	bath	bat	|qi|dzau	lav.ary	banci	vla	X1 bathes in liquid (xo) X2*	X2 is the bathwater; use -xyn or -vel for a bathtub.
+suo	r		2.4.4	rub	r#b	-tsuo	ter.ere	satro		X1 rubs X2: with X3:	
+tmu	r		2.4.4	touch	t#c	-muo	tang.ere	totco	tao	X1 touches X2: with X3:	
+vla	r		2.4.4	wash	uaq	|si	lav.are	vlaci	qia	X1 washes X2: in liquid (xo) X3	X3 is the bathwater; use |xyn or |vel for a bathtub.
+xna	r		2.4.4	hold	hold	/na	ten.ere	jugra		X1 holds X2: with its body part X3-1	Not for the hold of a ship.
+xre	r		2.4.4	share	qer	!fen	pars		dry	Share X1 pertains to recipient X2 of goods (xo) X3* being distributed among set (xy) X4s	
+sle	r		2.4.4,1.1.8	select,choose	selekt	-tiau|suan	leg.ere	tisra		X1 selects member X2* from set (xy) X3s	
+tme	r		2.4.4,1.3.6	measure	mexr	/liaw	met.yry	merli	kun	X1 measures object X2 in quality (vo) X3+2	Use |pa or |kun for the result.
+ven	r		2.4.4,4.7.2,4.7.3	sell,buy,price	sel	!mai	vend.ere	vedma	dia	X1 sells X2:* to buyer X3 for price X4	Use -dia for non-money trade.  Use -za -ven for buy.
+245	t		2.4.5	Helping or Transforming Objects	-	-	-			Actor X1 makes object X2* be or do event (vo) X3+2	
+few	r		2.4.5	protect,defend	protekt	/faw!bei	defend.ere	bandu*		X1 protects X2: from (vo) X3:+2	X1 can be an actor or an artifact e.g. paint.
+fol	r		2.4.5	fold	fold	/je	plyk.are	foldi	vjou	X1 folds X2:*	|pa for how many times.  Not for a corral.
+fyo	r		2.4.5	repair,fix	fyks	|siou|li	refyk.ere	nakso	kme	X1 fixes, repairs X2: its fault (vo) X3+2	
+jew	r		2.4.5	adjust	aj#st	|jew|ly	ordyn.are	stuli		X1 adjusts X2: in its function (vo) X3+2	
+kar	r		2.4.5	care,custodian	kar	!dzao!gu	kur.are	kerju		Custodian X1 takes care of X2:	
+sru	r		2.4.5	serve	srv	/fu!u	serv.yre	surva		X1 serves client X2 by doing (vo) X3:+1	Use -gey or -gey -fw -sru for serving food.
+trm	r		2.4.5	stir	str	|jiau	mov.ere	jicla*		X1 stirs X2:*	|tum for the tool.
+xia	r		2.4.5,2.1.6	reward	riuard	|jiaw|qaw	remuner.ary	barda	pny	X1 rewards actor X2 for doing (vo) X3:+2 with reward X4	
+gny	r		2.4.5,2.1.5,1.5.5	kind	kaind	/ren-tsz	benygn.us	ckano	pli	X1 is kind to beneficiary X2 by doing (vo) X3:+1	No automatic X2 merge.
+qel	r		2.4.5,3.5.2,4.2.9	shelter	qeltr	|bau!hu	teg.ere	harko		X1 shelters (xo) X2:* from (vo) X3:+2	X1 can be an actor or an artifact e.g. a house; xo is there for compounds like -qel -fkar = garage.
+tuo	r		2.4.5,4.2.4	support	s#port	-tuo!ju	sustyn.ere	djupo		X1 supports X2:	Primary meaning is mechanical; make good metaphors for secondary meanings.
+van	r		2.4.5,4.4.6	translate	translait	-fan!i	vert.ere	fanva*		X1 translates text X2 to language X3 from language X4	X2 may be ``someone's speech''.
+kme	r		2.4.5,4.6.3	doctor,disease,treat,medicine	daktor	-i-qew	medyk.us	kicmu	xym,zbi,fyo	X1 treats patient X2 for disease (vo) X3+2 with medicine X4	Not for Ph.D.
+246	t		2.4.6	Hurting Persons or Objects	-	-	-			Actor X1 harms victim X2* by doing event (vo) X3+1	
+bao	r		2.4.6	bite	bait	|iao	mord.ere	ditka		X1 bites X2: on its body part X3-2	
+fey	r		2.4.6	hit	hyt	|da	fer.ire	bloda	kol	X1 hits X2: with weapon X3* on its body part X4-2	X3 can also be a body part of X1.
+fon	r		2.4.6	stab,poke,jab	stab	!tsz	konfod.ere	tunta*		X1 stabs X2: with knife X3* in body part X4-2	
+guw	r		2.4.6	attack	attak	-guw/ji	opugn.are	takma		X1 attacks X2: to get goal (vo) X3+	No case merge.
+jar	r		2.4.6	harsh,severe	harq	-juaw/ian	asper	jursa*		X1 is harsh to X2: by doing (vo) X3:+1	No case merge for X2.
+kai	r		2.4.6,2.2.4	take	taik	/na	kap.ere	tokna		X1 takes object X2 away from former owner X3	
+kru	r		2.4.6	cruel	kruel	/tsan!ku	krudel.ys	kruli		X1 is cruel to X2: by doing (vo) X3:+1	No merge of X2 into X3.
+kyr	r		2.4.6	kick	kyk	-ti	kalkytr.are	kekti		X1 kicks X2: on its body part X3-2	
+pny	r		2.4.6	punish	p#nyq	/fa	pun.yre	kasfa	xia	X1 punishes X2: for doing (vo) X3:+2@! with punishment (vo) X4+2	X4 must often be converted due to case merge.
+qae	r		2.4.6	hurt	hrt	-qaw	laed.ere	surna		X1 hurts X2: by doing (vo) X3:+1	No automatic merge for X2.
+vem	r	14	2.4.6	trouble	tr#bl	/ma/fan	veks.are	fatru		X1 makes trouble for X2: by doing (vo) X3:+1	
+znr	r		2.4.6	prisoner	pryz#nr	!fan/ren	kapt.ere	preni	kio	X1 holds prisoner X2 in prison X3	
+247	t		2.4.7	Activities of Objects   	-	-	-			Active~object X1 performs some activity	
+bra	r		2.4.7	break	brak	!nuw!puo	frang.ere	broko		X1 breaks by itself into pieces X2	
+bvi	q		2.4.7	vibrate	vaibrait	!jen!duw	vibr.are	canvi*	sur,bvi	X1 vibrates	So fast you can't see.
+qau	r		2.4.7	radiate,shine,emit	qain	!jau	fulg.ere	dirce*		X1 radiates rays (xo) X2*	Many emitted substances (light, sound, smoke) have a case for the source.
+qkm	q		2.4.7	oscillate,shake,move	qaik	/iau	vibr.are	siltu	sur,duw	X1 shakes or oscillates	Use -sur for repetitive events.
+sao	r		2.4.7	operate,function,perform	operait	-tsau!dzuo		bapra	zom,kro,bro	X1 operates performing function (vo) X2+1	
+vbo	q		2.4.7	boil	boil	|ju	ferv.ere	bulju		X1 boils	Turns to vapor.
+xby	q		2.4.7	hiss	hys	-	sybyl.are	hesce		X1 makes a hissing sound	
+zbr	q		2.4.7	burn	brn	-qau	ard.ere	cabro	xgn,cfl	X1 burns	
+248	t		2.4.8	Miscellaneous Transitive Activities	-	-	-			Actor X1 does some activity	
+del	r		2.4.8	develop,mature	divel#p	-fa/da	kresk.ere	valda	jaw	X1 develops or matures to become adult (vo) X2+1	Use -jaw for getting bigger.
+dye	r		2.4.8	dig	dyg	/jue	efod.ere	pafko		X1 digs up object X2 out of soil X3	
+jaw	r		2.4.8	grow	gro	-qew|jaw	kresk.ere	rodja	del	X1 grows to become (vo) X2+1	Gets bigger.
+bnl	r		2.4.8	manage	man#j	!ban|li	trakt.are	mande		X1 manages function (vo) X2+ in organization X3	
+kel	r		2.4.8	celebrate	selebrat	!ciw!ju	kelebr.are	salci*		X1 celebrates event (vo) X2+ by activity (vo) X3+1@!	X1 is often but not always happy about X2.  Includes funerals.
+kio	r		2.4.8	keep,possess	kip	|iou	posyd.ere	klipu	zua,qlu,znr,bou,zey	X1 keeps object X2 in his possession	
+pan	r		2.4.8	panic,crisis	panik	|kuw!bu	pav.ere	pakno		X1 panics, doing activity (vo) X2+1@!, in crisis (vo) X3+1	
+pre	r		2.4.8	represent	reprizent	!dai|li	prokurator	dilri		X1 represents client X2 in affair (vo) X3+	As actor; use -sni for symbols.
+qlu	r		2.4.8	lose	luz	/i-shr	amyt.ere	dirlu	kio,vyw	X1 loses object X2	Loses possession.  Use -vyw for contests.
+vrn	r		2.4.8,4.7.4	govern	g#vrn	!jr|li	gubern.are	garni		X1 governs set of people (xy) X2s	
+250	t		2.5.0	Emotions	-	-	-				
+251	t		2.5.1	Emotions about Other People	-	-	-			Experiencer X1 has an emotion because actor X2 does event (vo) X3+2	You may repeat X1 in X2 if X1 feels the emotion about itself.
+cmy	r		2.5.1	pity,regret,sorry	pyti	-k#/lian	myser.ery	kecti		X1 pities X2: because it is (vo) X3:+2	
+fan	r		2.5.1	like,fond,care	fand	/lian!nai	amans	likci*	vam	X1 likes, is fond of X2: because it is (vo) X3:+2	
+gan	r		2.5.1	distress,anguish	dystres	|ku!nan	ang.ere	dunku*		X1 feels anguish because X2: is (vo) X3:+2	
+gno	r		2.5.1	forgive	forgyv	/uan!liaw	ygnosk.ere	parce*		X1 forgives X2: for doing/being (vo) X3:+2	
+gra	r		2.5.1	grateful	graitfl	|gan!sie	grat.us	garti		X1 is grateful to X2: for doing (vo) X3:+2	No automatic X1 merge.
+gri	r		2.5.1	angry	angri	-qew!ci	yraski	groci	tan	X1 is angry because X2: does (vo) X3:+2	No automatic X1 merge.  X2 may be the same as X1.  Distinguish anger at X2 from anger at event X3.
+jiw	r		2.5.1,1.5.5	surprise	surpraiz	-jiw/ci	myr.ary	stari		X1 is surprised that X2: does (vo) X3:+2	Not necessarily harming X1.
+pru	r		2.5.1	approve	apruv	-pi|ju#n	prob.are	prusa		X1 approves of X2: doing (vo) X3:+2	
+sri	r		2.5.1	respect	rispekt	-dzun!jiw	observ.are	rispe	val	X1 respects X2: for doing/being (vo) X3:+2	
+vam	r		2.5.1	love	l#v	!ay	am.are	cluva	fan	X1 loves X2:	Use -fan for ``he loves her for her money''.
+vli	r		2.5.1	jealous,envy	jel#s	/ji!du	livyd.us	jilra*		X1 is jealous of X2: for doing/being (vo) X3:+2	
+xai	r		2.5.1	hate	hait	!ian!u	odyse	tsodi	psi	X1 hates X2: for doing/being (vo) X3:+2	X1 is sufficiently motivated to try to destroy X2 even at personal risk.  No automatic X1 merge in X3.
+252	t		2.5.2	Emotions about an Activity	-	-	-			Experiencer has an emotion about activity (vo) X2+	
+bnr	r		2.5.2	nervous	nrv#s	!bu/faw-sin	tymyd.us	narvo		X1 is nervous about doing (vo) X2:+1	
+dyi	r		2.5.2	disgust	dysg#st	|tau!ian	fastidy.um	tasgu		X1 feels disgust at (vo) X2:+	Let -vo turn a disgusting object into an event.
+jeu	r		2.5.2	shock	qak	!jen!duw	perturb.are	tcaku		X1 feels shocked by (vo) X2:+	
+jiu	r		2.5.2	fear	fir	|k#w!jiu	metu.ere	firpa		X1 fears doing or experiencing (vo) X2:+1	
+jyr	r		2.5.2	wonder,awe	u#ndr	/ci-ji	myr.ary	manci*		X1 feels awe about (vo) X2:+	
+pel	r		2.5.2	impel	ympel	!bi-qu	ympel.are	pulso	jie	X1 is impelled to do (vo) X2:+1	Feels a strong emotional or intellectual drive.
+gyl	r		2.5.2	guilt,remorse	gylt	!dzuei	vyty.um	zungi*		X1 feels guilty about (vo) X2:+1	
+vyu	r		2.5.2,2.1.4	like,enjoy	laik	|si-huan	yuv.are	fundi	qya	X1 likes to do (vo) X2:+1	Not an object; likes to eat apples, not likes apples.  Needs -tiu (continuous) or -fwu (habit) for usual English meaning.
+253	t		2.5.3	Miscellaneous Emotional States	-	-	-			Experiencer X1 has an emotion about property (vo) X2+1	For many words X2 can equally be an activity.
+bum	r		2.5.3	humble,modest	humbl	-cian-bei	humyl.ys	cumla*		X1 is humble about (vo) X2:+1	
+coy	r		2.5.3	sad,regret	sad	-iou/cou	tryst.ys	kecri		X1 is sad about (vo) X2:+1	For regret, past tense |bir would normally go in the infinitive.
+dol	r		2.5.3	pain	pain	!tuw	dolor	puntu		X1 feels pain in body part X2-1*	
+fel	r		2.5.3	happy	hapi	!siw/fu	felyx	hapci		X1 is happy about (vo) X2:+1	
+pau	r		2.5.3	proud	praud	-jiau!au	superb.us	jardu*		X1 is proud of (vo) X2:+1	
+qim	r		2.5.3	shame	qaim	-sio|cr	dedek.us	comtu		X1 is ashamed of (vo) X2:+1	
+tra	r		2.5.3	attract,emotion	#trakt	-qi|in	atrah.ere	trili		X1 attracts person X2 emotionally by behavior (vo) X3+1	
+zuo	r		2.5.3	frustrate	fr#strait	!dzuo!fei		steba*	sir	X1 feels frustrated by (vo) X2:+1	Let vo turn a frustrating object into an event.  Use -sir for restrain.
+gae	r		2.5.3,1.5.2	feel,emotion	imoqn	|gan/jue	kap.ere	sanse	ciw,sen	X1 feels emotion (vo) X2+	Modal case for experiencer of subjective emotions.
+300	t		3.0.0	Worldly Objects	-	-	-				The referent set of a one-argument predicate is not a set of objects but a set of one-member sets with one object each.
+310	t		3.1.0	Animals and Plants	-	-	-				Almost all of these have only one argument: X1 is a (creature).
+311	t		3.1.1	Animals, Domestic	-	-	-				
+kmor	p		3.1.1	horse	hors	|ma	eku.#s	horma		X1 is a horse	
+jiuo	p		3.1.1	turkey	trki	|huo-ji		xruki*		X1 is a turkey	
+gowo	p		3.1.1	goat	got	-san/iaw	kaper	gotca		X1 is a goat	
+kmel	p		3.1.1	camel	kamel	!luo/tuo	kamel.us	kamlo		X1 is a camel	
+dayn	p		3.1.1	donkey,jackass,ass	danki	/liu.-dz	asyn.us	xasli*		X1 is a donkey	
+pqiw	p		3.1.1	sheep	qip	/iaw	ov.ys	berci		X1 is a sheep	
+pory	p		3.1.1	pig	pyg	-ju	pork.us	porju		X1 is a pig	
+pser	p		3.1.1	goose	gus	/e	anser	gunse		X1 is a goose	
+kmau	p		3.1.1	cat	kat	-mau	fel.ys	katma		X1 is a cat	
+cyen	p		3.1.1	chicken	cyken	-ji	pul.us	jipci*		X1 is a chicken	Edible bird.
+tara	p		3.1.1	rat,mouse	rat	|lau|qu	rat.us	ratcu		X1 is a rat	Mouse is a small rat.
+kani	p		3.1.1	cow	kau	/nio	vaka	kasni		X1 is a cow	Includes bulls.
+xgom	p		3.1.1	dog	dag	|go	kan.ys	kangu		X1 is a dog	
+spym	p		3.1.1,4.6.1,4.6.4	spirit,ghost	spyryt	|guei!guai	anyma	spicu		X1 is a spirit or ghost believed in by people (xy) X2s	
+312	t		3.1.2	Animals, Wild, Vertebrate	-	-	-				
+brni	p		3.1.2	bird	b#rd	|niau	av.ys	nirda		X1 is a bird	
+dian	p		3.1.2	duck	d#k	-ia	anas	datka*		X1 is a duck	
+fcyw	p		3.1.2	amphibian	amfibyan	-cyw-ua		banfi*		X1 is an amphibian	
+dwym	p		3.1.2	mammal	maml	/pu|ru!duw!u	anymal	mabru*		X1 is a mammal	
+fpym	p		3.1.2	fish	fyq	/u	pysk.ys	ficli		X1 is a fish	Any kind, not just teleosts.
+qleo	p		3.1.2	lion	lai#n	-qr.-dz	leo	simba		X1 is a lion	
+berw	p		3.1.2	bear	ber	|qow	urs.us	conbe+		X1 is a bear	
+guna	p		3.1.2	snake	snaik	/q#	angu.ys	marpi		X1 is a snake	
+smym	p		3.1.2	monkey	m#nki	/hou.-dz	symya	murki		X1 is a monkey	
+sper	p		3.1.2	reptile	reptail	/pa/tsow	serpens	respa*		X1 is a reptile	
+flel	p		3.1.2	elephant	el#f#nt	!siaw	elefas	dumbo		X1 is an elephant	
+tiri	p	10	3.1.2	tiger	taigr	|lau|hu	tigr.ys	tigra		X1 is a tiger	
+dwu	r		3.1.2,4.6.1	animal	anim#l	!duw!u	bestya	nimla		X1 is an animal	Use -dwu -zu -jier for vertebrate.
+313	t		3.1.3	Animals, Invertebrate	-	-	-				
+foma	p		3.1.3	ant	ant	|ma|i	formika	manti		X1 is an ant	
+jawl	p		3.1.3	cockroach	kakroc	-jaw/law		jalra*		X1 is a cockroach	
+curm	p		3.1.3	worm	urm	/cuw	verm.ys	kurma	guna	X1 is a worm	A snake is not a worm.  Use -curm |fsr for flatworm, -curm |klyl for roundworm and -curm |xer (not |canu) for annelid.
+bawa	p		3.1.3	mollusc,clam,snail	klam	!baw/k#				X1 is a mollusc	Normally bivalve.  Use -bawa -ksel for univalve (snail).
+jrar	p		3.1.3	spider,arachnid	spaidr	-jr-ju	aranea	jukni*	ksyl	X1 is a spider	
+tsai	p		3.1.3	fly	flai	-tsaw-iw	muska	flaki		X1 is a fly	An insect, order diptera.
+sowy	p		3.1.3	insect	ynsekt	-kun/tsow	bestyola	sekta		X1 is an insect	-sowy -zu -jiau !zu -kr for millipede (myriapod).  -sowy -zu -kqel for crustacean.
+bimi	p		3.1.3	bee	bi	!mi-f#w	ap.ys	bifci		X1 is a bee	
+peul	p		3.1.3	louse	laus	-shr.-dz	pedykul.us	ladzo		X1 is a louse	
+diui	p		3.1.3	butterfly,moth	butrflai	/hu/die	papyl.yo	toldi*		X1 is a butterfly or moth	-diui -fw -diai (day) for butterfly, -diui -fw -qana (night) for moth.
+spon	p		3.1.3,4.1.3	sponge	sp#nj	|hai/mian	spongya	penja		X1 is a sponge	
+jiow	p		3.1.3,4.6.4	parasite	parasait	!ji-q#w/tsow	adsekula	parji*		X1 is a parasite on host X2	Includes worms, germs, fungus, humans.
+314	t		3.1.4	Non-Edible Plants and Non-Animals	-	-	-				
+cfrn	p		3.1.4	fern	frn	/iaw|cr	filyks			X1 is a fern	
+duiw	p		3.1.4	virus	vairus	!biw/du		vidru*		X1 is a virus	
+caiw	p		3.1.4	lichen	laiken	-ciw/tai		clika*		X1 is a lichen	A symbiotic mixture of fungus and alga
+fumo	p		3.1.4	fungus,mold,mushroom	mold	/mei	fung.us	mledi*		X1 is a fungus	Use -ftu =fumo (fruit) or -tama -fw -fumo (hat) for mushroom.
+zoro	p		3.1.4	protozoa	protozo#	-				X1 is a protozoan	
+gara	p		3.1.4	grass	gras	|tsau	gramen	grasa		X1 is a grass plant	
+zaol	p		3.1.4	alga,algae	alga	|dzao!lei				X1 is an alga	Plural ``algae'' usually used in English.
+guro	p		3.1.4	rose	roz	/mei!guai-hua	rosa	rozme		X1 is a rose	
+jeru	p		3.1.4	plant	plant	/jr!u	herba	herba		X1 is a plant	Use -jeru -zu -flua for angiosperm, -jeru -zu -fqui |co for monocot (|cu for dicot), -jeru -zu -fqui -fw -jeni for gymnosperm.
+qkue	p		3.1.4	oak	ok	!siaw!qu	kuerk.us	sokcu		X1 is an oak	
+ciwi	p		3.1.4	moss	mas	-ciw-tai	musk.us	clika*		X1 is a moss	
+glol	p		3.1.4	lotus	lot#s	/lian		latna*		X1 is a lotus plant	
+germ	p		3.1.4	germ,bacteria	jrm	/uei-qew!u	germen	jurme*		X1 is a bacterium	
+bror	p		3.1.4	tree	tri	!qu	arbor	tricu		X1 is a tree	
+kman	p		3.1.4,4.1.7	cotton	katn	/mian		katna		X1 is a cotton plant	-xbu -kman for cotton cloth.
+315	t		3.1.5	Domesticated Fruits and Vegetables	-	-	-				
+glyn	p		3.1.5,4.1.7	flax,linen	lyn#n	/ma!bu	lynte.um	linbu		X1 is a flax plant	-xbu -glyn for linen cloth.
+fcie	p		3.1.5,4.3.2	tomato	t#mato	-fan/cie		tomto		X1 is a tomato plant	-ftu -fcie for tomato fruit.
+peir	p		3.1.5,4.3.2	pear	per	/li	pir.um	perli		X1 is a pear tree	-ftu -peir for pear fruit.
+bawo	p		3.1.5,4.3.2	banana	banana	-qiaw-jio		banla		X1 is a banana tree	-ftu -bawo for banana fruit.
+plyw	p		3.1.5,4.3.2	apple	apl	-pyw|guo	mal.um	pligo		X1 is an apple tree	-ftu -plyw for apple fruit.
+guau	p		3.1.5,4.3.2	squash	skuaq	-gua				X1 is a squash plant	-ftu -guau for squash fruit.  Misclassified in English as a vegetable.
+vanl	p		3.1.5,4.3.2	olive	al#v	|gan|lan	olyva	livbu		X1 is an olive tree	-ftu -vanl for olive fruit.
+tuou	p		3.1.5,4.3.3	cassava,taro	kasava	!u/tou				X1 is a cassava plant	Japanese: taro.  -dryr -tuou for the edible root.
+piwu	p		3.1.5,4.3.3	potato	p#taito	|ma/liw|qu		palto		X1 is a potato plant	-dryr -piwu for the edible root.
+cawi	p		3.1.5,4.3.4	tea	ti	/ca		tcati		X1 is a tea plant	-fqui -cawi for tea leaf, -psuw -cawi for tea beverage.
+kana	p		3.1.5,4.3.4	marijuana	maryhuana	/ma	kanab.ys	ganja		X1 is a marijuana plant	-fqui -kana for marijuana leaf, -psye -kana for reefer.
+tsan	p		3.1.5,4.3.4	tobacco	t#bako	-ian|tsau		bakco		X1 is a tobacco plant	-fqui -tsan for tobacco leaf, -psye -tsan for tobacco cigarette.
+pawi	p		3.1.5,4.3.5	parsley	parsli	-qiaw!tsai	apy.um	parsi		X1 is a parsley plant	-fqui -pawi for parsley leaf.
+psun	p		3.1.5,4.3.5	asparagus	asperagus	/lu|su#n		spera		X1 is an asparagus plant	-stem -psun for asparagus stalk.
+tsuw	p		3.1.5,4.3.5	onion	#ni#n	-tsuw	kaepa	sluni*		X1 is an onion plant	Includes scallions.  -jwuw -tsuw for the edible root.
+sual	p		3.1.5,4.3.5	garlic	garlyk	!suan	ali.um	sunga*		X1 is a garlic plant	-jwuw -sual for the edible bulb.
+316	t		3.1.6	Domesticated Grains and Beans	-	-	-				
+siai	p		3.1.6,4.3.3	rye	rai	|siau!mai		mraji*		X1 is a rye plant	-xgu -siai for rye grain.
+bzn	q		3.1.6,4.3.3	bean	bin	!dou	faba	dembi*		X1 is a bean plant	-smem -bzn for bean seed (what you eat).
+cmyl	p		3.1.6,4.3.3	millet	mylet	-	myly.um	cunmi*		X1 is a millet plant	-xgu -cmyl for millet grain.
+vena	p		3.1.6,4.3.3	oats	ot	!mai	avena	mavji*		X1 is an oat plant	-xgu -vena for oat grain.
+quma	p		3.1.6,4.3.3	maize,corn	maiz	!u|qu|qu	far	mismi		X1 is a maize plant	-ftu -quma for the ear (seed assembly) or -xgu -quma for the edible grains.  In USA, corn means maize.
+guri	p		3.1.6,4.3.3	rice	rais	|gu		rismi		X1 is a rice plant	-xgu -guri for rice grain.
+dwoi	p		3.1.6,4.3.3	soya	soi#	/huaw!dou		sobde*		X1 is a soya plant	-smem -dwoi for soybean.
+tymi	p		3.1.6,4.3.3	wheat	uit	!mai.-dz	trytyk.um	ritma		X1 is a wheat plant	-xgu -tymi for wheat grain.
+vdi	q		3.1.6,4.3.3	barley	barli	!da!mai	horda.um	bavmi*		X1 is a barley plant	-xgu -vdi for barley grain.
+fiei	p		3.1.6,4.3.4	coffee	kofi	-ka-fei		skafi		X1 is a coffee plant	-smem -fiei for coffee bean, -psuw -fiei for coffee beverage. 
+320	t		3.2.0	Body Parts	-	-	-				Generally X2 is the owner, e.g. claw of creature X2, but it can also be a superset, e.g. claw of paw X2.
+321	t		3.2.1	Exterior of Head	-	-	-			Body part X1: belongs to creature X2*	
+cfro	p		3.2.1	brow,forehead	brou	/cia!ne	frons	mebri*		X1 is the brow or forehead of X2:*	
+puou	p		3.2.1	head	hed	kaput	/tou	hedto		X1 is the head of X2:*	Not for the business end of a machine.
+faia	p		3.2.1	face	fais	|lian	facy.es	fasli		X1 is the face of X2:*	
+zono	p		3.2.1	nose	noz	/bi.-dz	nas.us	nazbi		X1 is the nose of X2:*	
+cnyn	p		3.2.1	chin	cyn	!qia-ba	ment.um	tcina		X1 is the chin of X2:*	
+qkol	p		3.2.1	neck	nek	|jiw	kol.um	sneku		X1 is the neck of X2:*	
+komu	p		3.2.1	mouth	maut	|kou	os	manko		X1 is the mouth of X2:*	
+drur	p		3.2.1	ear	ir	|er-duo	aur.ys	sorgu		X1 is an ear of X2:*	
+cuei	p		3.2.1	lip	lyp	|dzuei/cun	labr.um	zlupi		X1 is a lip of X2:*	
+jaiw	p	13	3.2.1	eye	ai	|ian-jiw	okul.us	menki		X1 is an eye of X2:*	
+322	t		3.2.2	Inside of Head	-	-	-			Body part X1: belongs to creature X2*	
+brna	p		3.2.2	brain	brain	|nau	kerebr.um	berna		X1 is the brain of X2:*	
+qtou	p		3.2.2	tongue	t#ng	/qe-tou	lingua	tongu		X1 is the tongue of X2:*	
+toui	p		3.2.2	skull	sk#l	/tou!gai|gu	kaput	tosku		X1 is the skull of X2:*	
+vden	p		3.2.2	tooth	tut	/ia	dens	dante		X1 is a tooth of X2:*	
+toul	p		3.2.2	throat,gullet	trot	/hou-luw	gula	goltu		X1 is the throat or gullet of X2:*	
+323	t		3.2.3	Arms and Legs	-	-	-			Body part X1: belongs to creature X2*	
+jiau	p		3.2.3	leg	leg	|jiau	kr.us	tugle		X1 is a leg of X2:*	Includes front legs of non-primates.
+junu	p		3.2.3	claw,nail,talon	kla	|jua	ungu.ys	jgalu*		X1 is a claw of X2:*	Includes primates' fingernails.
+qnou	p		3.2.3	hand,paw	hand	|qou	man.us	hanco		X1 is a hand of X2:*	
+pomu	p		3.2.3	thumb	t#m	|mu|jr	poleks	pudja		X1 is a thumb of X2:*	
+drme	p		3.2.3	shoulder,hip	qoldr	-jiaw|baw	humer.us	janco*		X1 is a shoulder of X2:*	Use -drme -zon or -drme -fw -jiau for hip.
+pewe	p		3.2.3	foot,paw	f#t	|jiau	ped.es	fitpi		X1 is a foot of X2:*	Includes front feet of non-primates.  Not a substitute for \gua{-jiaw} (leg).
+brai	p		3.2.3	arm	arm	|baw!bi	braki.um	barma		X1 is an arm of X2:*	
+xgyw	p		3.2.3	finger,toe	fywgr	|qou|jr	dygyt.us	dedjo		X1 is a finger or toe of X2:*	Use -xgyw -fw -pewe or -xgyw -fw -qnou to distinguish. 
+324	t		3.2.4	Exterior of Body	-	-	-			Body part X1: belongs to creature X2*	
+ceuw	p		3.2.4	chest,thorax	cest	-siuw!bu	pekt.us	tceti		X1 is the chest of X2:*	Thorax, where lungs are.
+taun	p		3.2.4	vulva	kunt	-in!tau	vulva	konbi		X1 is the vulva of X2:*	
+pnen	p		3.2.4	penis	penys	/iaw|jin	pen.ys	pingu		X1 is the penis of X2:*	
+gunu	p		3.2.4	buttock	butak	-pi|gu	klun.ys	rirgu	gnan	X1 is a buttock of X2:*	
+qeni	p		3.2.4	body	bodi	-qen|ti	korp.us	korti		X1 is the body of X2:*	
+skyn	p		3.2.4	skin	skyn	/pi	kut.ys	skapi	kory	X1 is the skin of X2:*	Outer covering, also for nonliving X2.
+vene	p		3.2.4	belly,abdomen	beli	!fu!bu	venter	beldu	stma	X1 is the belly of X2:*	The body section housing the digestive organs.
+gnan	p		3.2.4	anus	anus	-gaw|men	an.us	gasno	gunu	X1 is the anus of X2:*	
+beru	p		3.2.4	teat,milk	tit	|ru/faw	uber	titfa		X1 is a teat or milk gland of X2:*	
+kqel	p		3.2.4,4.2.8,3.1.3	shell	qel	/k#	testa	calku*		X1 is a shell of X2:*	Also for nonliving X2.  A hard, rigid skin.
+325	t		3.2.5	Inside Body	-	-	-			Body part X1: belongs to creature X2*	
+stma	p		3.2.5	stomach	st#m#k	!uei	stomac.us	beldu	vene	X1 is the stomach of X2:*	Digestive organ.
+guou	p		3.2.5	bone	bon	|gu/tou	os	bongu		X1 is a bone of X2:*	
+jier	p		3.2.5	vertebra,backbone	bakbon	|ji!ju	vertebra			X1 is a vertebra of X2:*	
+glyr	p		3.2.5	liver	lyvr	-gan	yekur	vrano		X1 is the liver of X2:*	
+jini	p		3.2.5	nerve	nrv	/s#n-jin		nervi		X1 is a nerve of X2:*	
+slmu	p		3.2.5	muscle	musl	-ji!rou	muskul.us	muslo		X1 is a muscle of X2:*	
+vyer	p		3.2.5	intestine,gut	yntestn	/caw	vyskera	visra		X1 is the intestine of X2:*	
+xgon	p		3.2.5	gonad	gonad	-q#w/x#!ci-guan		testi		X1 is a gonad of X2:*	
+kror	p		3.2.5	heart	hart	-sin	kor	karci		X1 is the heart of X2:*	
+zgum	p		3.2.5	uterus,womb	um	|dz-guw	uter.us	gutra*		X1 is the uterus of X2:	
+guie	p		3.2.5,3.3.3	blood,sap,juice	blud	|sie	sangu.ys	bludi		(xo) X1 is some blood of X2:*	Includes plant sap.  -guie -ftu means fruit juice.
+326	t		3.2.6	Body Parts of Nonhumans	-	-	-			Body part X1: belongs to creature X2*	
+flua	p		3.2.6	flower	flaur	-hua	flos	flora		X1 is a flower of X2:*	
+glaw	p		3.2.6	wing	uiw	!cr|baw	ala	tcela		X1 is a wing of X2:*	Includes mechanical X1.
+fqui	p		3.2.6	leaf	lif	!qu!ie	foly.um	clife		X1 is a leaf of X2:*	
+daue	p		3.2.6	tail	tail	|uei	kauda	tilba		X1 is a tail of X2:*	
+stem	p		3.2.6	stem	stem	!qu!gan	kaul.ys	staga		X1 is a stem of X2:*	
+tfen	p		3.2.6	feather	fetr	|u!mau	pena	pluma		X1 is a feather of X2:*	
+dryr	p		3.2.6	root	rut	-g#n	radyks	ginru		X1 is a root of X2:*	
+qkor	p		3.2.6	horn	horn	|jiao	kornu	horno		X1 is a horn of X2:*	
+qura	p		3.2.6	branch	branc	!qu-jr	ram.us	badjo		X1 is a branch of X2:*	
+327	t		3.2.7	Miscellaneous and Detachable Body Parts	-	-	-			Body part X1: belongs to creature X2*	
+fpyl	p		3.2.7	hair	hair	/mau	pyl.us	herfa	kory	X1 is a hair of X2:*	
+ftu	q		3.2.7,4.3.5	fruit,vegetable	frut	|guo.-dz	frukt.us	fruta	tsa	X1 is a fruit of X2:*	Many English vegetables are actually fruits.
+gnor	p		3.2.7	organ,viscus,gut	orgn	!ci-guan	vysk.us	visra		X1 is an organ of X2: for function (vo) X3+1	-gnor -xyn means viscus or guts.
+dmin	p		3.2.7	mind	maind	-qin	mens	smina		X1 is the mind of X2:*	
+cunu	p		3.2.7,4.3.5	nut,nucleus,central	nut	/hu	nuks	krinu	juw	X1 is a nut of X2:*	Also used metaphorically for central parts like atomic nucleus.
+psel	p		3.2.7	self	self	!dz|ji	ypsy	selji		X1 is the self of X2:*	
+smem	p		3.2.7	seed	sid	|juw.-dz	semen	sidza	xgu	X1 is a seed of X2:*	
+toum	p		3.2.7	swelling,tumor	suelyw	/liou	tumor	sulba	jwuw,cul	X1 is a tumor of/on/in body part X2-3* of creature X3	Not necessarily cancerous.  Use -cul if the whole part is swollen.
+vdan	p		3.2.7,4.3.1	egg,sperm	eg	!dan	ov.um	negda		X1 is an egg of X2:*	Use -vdan |vyl for sperm.
+330	t		3.3.0	Materials	-	-	-				Most materials have the form (xo) X1 is a serving or portion of (material).
+331	t		3.3.1	Common Chemical Elements	-	-	-				Use -kmy -fn -X, where X is the Latin name of the element, for elements not in this category.
+jynu	p		3.3.1	aluminum	alumynum	|lu		lalmi		(xo) X1 is some aluminum	
+klor	p		3.3.1	chlorine	klorin	!lu		clori		(xo) X1 is some chlorine	
+plum	p		3.3.1	lead	led	-cian	plumb.um	pubmu		(xo) X1 is some lead	
+fern	p		3.3.1	iron	yrn	|tie	fer.um	fernu		(xo) X1 is some iron	
+gnim	p		3.3.1	magnesium	magnizi#m	/mei		magne		(xo) X1 is some magnesium	
+kqyw	p		3.3.1	hydrogen	haidrojen	-qyw	-	hidro		(xo) X1 is some hydrogen	
+jiaw	p		3.3.1	oxygen	aksyjn	|iaw		loksi		(xo) X1 is some oxygen	
+forw	p		3.3.1	phosphorus	fasfor#s	/liw		loksi		(xo) X1 is some phosphorus	
+gnyr	p		3.3.1	silver	sylvr	/in	argent.um	sagla		(xo) X1 is some silver	
+gaim	p		3.3.1	calcium	kalsi#m	!gai		calsi		(xo) X1 is some calcium	
+syny	p		3.3.1	silicon	sylykn	-qi		silco		(xo) X1 is some silicon	
+slul	p		3.3.1	sulfur	s#lfr	/liou/huaw	sulfur	sulfa		(xo) X1 is some sulfur	
+twuw	p		3.3.1	copper	kapr	/tuw	aes	cupri		(xo) X1 is some copper	
+styn	p		3.3.1	tin	tyn	-si	stan.um	snatu		(xo) X1 is some tin	
+somo	p		3.3.1	sodium	sodi#m	!na		nadri		(xo) X1 is some sodium	
+psim	p		3.3.1	potassium	patasi#m	|jia		kalium		(xo) X1 is some potassium	
+jnan	p		3.3.1	nitrogen	naitrojen	!dan		nitro		(xo) X1 is some nitrogen	
+tiai	p		3.3.1	titanium	taitanyum	!tai		titna		(xo) X1 is some titanium	
+karo	p		3.3.1	carbon	karbon	!tan	karbo	carbo		(xo) X1 is some carbon	
+jiol	p		3.3.1	gold	gold	-jin	aur.um	galru		(xo) X1 is some gold	
+kmy	r		3.3.1,3.4.3,3.6.1,1.5.6	chemical,pure	kemykl	/tsu#n!du		kemdi		(xo) X1 is a chemically pure instance of substance (xo) X2*	Add by metaphor the scientific Latin name of an element or compound with no \guaspi\  word.
+332	t		3.3.2	Inorganic Compounds and Mixtures	-	-	-				
+cfen	p		3.3.2	chalk	calk	|fen|bi	kreta	tokri		(xo) X1 is some chalk	-stil -cfen for chalk writing stick.
+cail	p		3.3.2	steel	stil	-gaw	calibs	gasti		(xo) X1 is some steel with major element for alloy (xo) X2*	
+kqua	p		3.3.2	water	uatr	|quei	akua	cutri		(xo) X1 is some water	
+tami	p		3.3.2	ceramic	seramik	/tau!ci		staku*		(xo) X1 is some ceramic	
+fcir	p		3.3.2	air	er	-kuw!ci	air	kerti		(xo) X1 is some air	
+kqou	p		3.3.2	rock,stone	rak	/qr-tou	saks.um	troku		(xo) X1 is some stone, rock	
+glai	p		3.3.2	clay	klai	/ni|tu	argila	kliti*		(xo) X1 is some clay	
+tlme	p	12	3.3.2	metal	metl	|u-jin	metal.um	metli		(xo) X1 is some metal	
+tuol	p		3.3.2	soil,dirt	drt	|tu!di	sol.um	dertu	jrer	(xo) X1 is some soil or dirt	
+vyol	p		3.3.2	glass	glas	-buo-li	vytr.um	gliso		(xo) X1 is some glass	Use -qkul |vyol for a glass drinking cup.
+tora	p		3.3.2	brass	bras	/huaw/tow	orycalk.um	rasto		(xo) X1 is some brass	Copper-zinc alloy.
+cywu	p		3.3.2	bronze	bronz	-cyw/tuw	ahene.us	ransu*		(xo) X1 is some bronze	Copper-tin alloy.
+snan	p		3.3.2	sand	sand	-qa	harena	sanca		(xo) X1 is some sand	
+cani	p		3.3.2,3.6.1	ammonia	amonia	-an				(xo) X1 is some ammonia	
+psal	p		3.3.2,4.3.5	salt	salt	/ian	sal	solte		(xo) X1 is some salt, NaCl	-zao -psal for tastes salty.
+333	t		3.3.3	Organic Compounds and Mixtures	-	-	-				
+joil	p		3.3.3	oil,grease,mucus,lubricate	oil	-ji/iou	lubryk.o		deri,trou	(xo) X1 is some lubricant for making surface X2* slippery	In animals often a polysaccharide solution (mucus), also used to flush out or immobilize predators or vermin.
+trou	p		3.3.3	oil,petroleum	petrole#m	!ci/iou		ctile*	joil	(xo) X1 is some petroleum	
+pyuo	p		3.3.3	tar	tar	/buo/iou	pyks	tarla*		(xo) X1 is some tar	
+qniu	p		3.3.3	urine	iuryn	!niau		pinca		(xo) X1 is some urine of creature X2*	
+krol	p		3.3.3	coal	kol	/mei	karbo	kolme		(xo) X1 is some coal	
+veue	p		3.3.3	sputum,spit	spyt	|kou|quei	veru	spetu		(xo) X1 is some spit, sputum from creature X2*	Use -dou !kque for expectorate.
+skor	p		3.3.3	cork	kork	-sai.-dz	korteks	korka		(xo) X1 is some cork	
+qker	p		3.3.3	wax,olefin	uaks	!la	kera	lakse		(xo) X1 is some wax	Includes propane, butane, etc.  -qker -kem !zbon |pa for specific chain length.
+qko	q		3.3.3	alcohol	alkohol	|jio-jiw		xalka*		(xo) X1 is a portion of alcohol	-qko -kem !zbon |pa for specific chain length (propanol, etc.)
+ster	p		3.3.3	feces,shit	qyt	|s#	sterk.us	ctuda		(xo) X1 is some shit, feces of creature X2*	
+gliu	p		3.3.3	wood	u#d	!mu!liau	lign.um	mubre		(xo) X1 is some wood of tree (xo) X2*	
+334	t		3.3.4	Artificial Materials	-	-	-				
+bria	p		3.3.4	rubber	r#br	!qu-jiau		ckabu	tsi	(xo) X1 is some rubber	
+crar	p		3.3.4	paper	paipr	|jr	carta	papre		(xo) X1 is some paper	
+glue	p		3.3.4	paste,glue	paist	!jiaw-hu	gluten	pasti	tye	(xo) X1 is some glue or paste	
+pnyn	p		3.3.4	paint	paint	/iou-ci	pyng.ere	pinti		(xo) X1 is some paint	Color example: -pnyn |vba = white paint.
+plau	p		3.3.4	plastic	plastyk	!su-jiau		slasi*		(xo) X1 is some plastic	
+qeme	p		3.3.4	ink	ynk	!m#|quei	atrament.um	tinmo		(xo) X1 is some ink	
+spom	p		3.3.4	soap	sop	/fei!dzau	sapo	dzaso		(xo) X1 is some soap	
+spol	p		3.3.4	polish	palyq	-tsa	pol.yre	palci		(xo) X1 is some polish	For making things clean and shiny.
+baor	p		3.3.4	cardboard	kardbord	!iw|j|ban		karto		(xo) X1 is a piece of cardboard	
+fliu	p		3.3.4	fuel	fiuel	/ran!liau	lygna	livla*		(xo) X1 is some fuel for powering engine (xi) X2*	
+kory	p		3.3.4,4.1.7	pelt,hide,leather	pelt	/pi	kory.um	pelpi	fpyl,skyn	X1 is a pelt, cured hide or piece of leather from animal X2*	
+xbu	q		3.3.4,4.1.7	cloth	klot	!bu	tekst.um	klabu		(xo) X1 is some cloth of material (xo) X2*	
+deri	p		3.3.4,4.3.5	grease,fat	gris	/iou	adeps	gresa	tfa,joil	(xo) X1 is some grease	Liquid or solid, eaten or used to prepare food.  Use -joil for lubrication.
+335	t		3.3.5	Forms of Materials	-	-	-				
+smom	p		3.3.5	smoke	smok	-ian	fum.us	smano		(xo) X1 is some smoke from emitter (vo) X2+	
+cene	p		3.3.5	dust	d#st	/cen	pulv.ys	dustu	pul	(xo) X1 is some dust	
+jeum	p		3.3.5	vacuum	vakium	-jen-kuw	vaku#m	sakci*	swu	(xo) X1 is a portion of vacuum	Specifically free of air.
+kmen	p		3.3.5	ore,mineral	men#r#l	!kuaw!u	aes	minku		(xo) X1 is some mineral or ore of product (xo) X2*	E.g. -kmen -gnyr = silver ore.
+pul	r		3.3.5	powder	paudr	|fen	pulv.ys	pudru	cene	(xo) X1 is some powder of substance (xo) X2*	
+pum	r		3.3.5	foam,froth	fom	!pau!muo	spuma	fonmo*		(xo) X1 is a foam or froth of substance (xo) X2* inflated with gas (xo) X3	
+gaiw	p		3.3.5	ice	ais	-biw	glaki.es	bisli		(xo) X1 is some ice, frozen liquid (xo-kqua) X2*	For materials that are normally liquid or gas.
+slu	r		3.3.5	solution	s#luqn	/ruw!ie	solut.yo	runta*		(xo) X1 is a solution in solvent (xo-kqua) X2 of solute (xo) X3*= repeated as needed	But only X3 compounds.  
+teie	p		3.3.5	precipitate	presypytait	/ts#n!dien		sicpi*		(xo) X1 is a precipitate from solution (xo) X2	
+tli	r		3.3.5,1.5.1	material	matiri#l	/tsai!liau	matery.es	ctifu		X1 is made of material (xo) X2	
+kql	q		3.3.5,3.4.2	liquid	lykuyd	!i|ti	lykuor	flidu		(xo) X1 is some liquid which freezes at temperature (xu) X2 and boils at temperature (xu) X3	
+psl	q		3.3.5,3.4.2	solid	salyd	!gu|ti	solyd.us	saldi		(xo) X1 is a serving of solid below temperature (xu) X2	
+xga	q		3.3.5,3.4.2	gas,vapor	gas	!ci	vapor	vapro		(xo) X1 is a serving of gas, vapor above temperature (xu) X2	
+340	t		3.4.0	Physics and Meteorology	-	-	-				
+341	t		3.4.1	Static Phenomena and Shapes	-	-	-				
+dra	r		3.4.1	drop	drap	-di	guta	drida		X1 is a drop of liquid (xo) X2*	
+kra	r		3.4.1	scratch	skratc	-gua	skab.ere	kraju		X1 is a scratch in surface X2*	
+ksl	q		3.4.1	crystal	krystl	!tou/miw	krystal.us	krili*		X1 is a crystal of chemical (xo) X2*	
+pil	r		3.4.1	pile,mountain	pail	-duei	stru.es	monca		X1 is a pile of stuff (xo) X2*	Use -pil -kqou for mountain.
+qka	q		3.4.1	hole,depress	hol	!duw	kav.um	holdu		X1 is a hole or depression in surface X2*	-qka -pne is required for a penetrating hole.
+spa	q		3.4.1	space	spais	-kuw-jian		spasi	cme,tera,jomu	(xo) X1 is a region of space	That which stars and planets are in.
+kuai	p		3.4.1	block	blok	|kuai	styp.es	blaku*	bryr	X1 is a block made of material (xo) X2	Generally rectangular solid piece.
+tmo	r		3.4.1	rhythm	rytm	/suan!liu	mod.us	rinta		X1 is a rhythm of process X2*	
+tor	r		3.4.1	store,reserve,deposit	stor	/tsun	kopya	sordi		(xe) X1 is a store, reserve, deposit of goods (xo) X2*	May be natural (of minerals) or artificial (of goods or money).
+tyil	p		3.4.1	electricity	ilektryk	!dian		lenki		(xo) X1 is some electricity in conductor X2*	
+biwi	p		3.4.1	bead,pebble	bid	/qr.-dz	baka	bidju*		X1 is a bead made of material (xo) X2	Includes natural pebbles.  Small, roundish, may have a hole.
+zge	q		3.4.1	crack	krak	!lie/uen	ryma	karku		X1 is a crack in surface X2*	
+342	t		3.4.2	Energetic Phenomena	-	-	-				
+bza	q		3.4.2	ray	rai	-guaw!sian	rady.us	kreni		X1 is a ray from emitter X2*	Mainly for subatomic particles but including null particles like photons.
+cfl	q		3.4.2	flame,fire	flaim	|huo/ian	flama	flami	zbr	X1 is a flame from apparatus or fire X2*	
+fsn	q		3.4.2	sound	saund	-qew-in	son.us	sonda	sau,tia	(xo) X1 is sound from emitter (vo) X2+	Bell ringing: ^fsn !qkm !tfel, not csn =tynl.
+dvu	q		3.4.2	wave	uav	!law	unda	valpu		X1 is a wave in medium X2*	
+pqe	q		3.4.2	jet	jet	-p#n!qe	gagat.es	jetce*		X1 is a jet of material (xo) X2*	X2 is flowing through space in a narrow stream.
+qao	r		3.4.2	shade,light,shadow	qado	|iw.-dz	umbra	cedzu		X1 is shade, the shadow of object X2* from light X3	
+qca	q		3.4.2	tide	taid	/cau|quei	aest.us	ctaru*		X1 is a tide in sea X2 raised by planet X3	X2 is typically the sea; X3 then is the sun or moon.
+skl	q		3.4.2	light,lamp	lait	-guaw	luks	litla	xgm	(xo) X1 is light from source or lamp X2* on surface X3	
+tma	r		3.4.2	magnet	magnet	-qi|tie	magn.es	maksi*		Object X1 interacts with object X2 by magnetism	
+xgn	q		3.4.2	fire,fuel	fair	|huo	ygn.ys	fagro	zbr	X1 is a fire in fuel X2*	X2 may be an object like a house.  Use -cfl for lanterns, etc.
+343	t		3.4.3	Physical Abstractions	-	-	-				
+ftr	q		3.4.3	matter	matr	!u/ji	korp.us	ctifu	qcy	(xo) X1 is matter	Use -qcy for ``what's the matter''.
+kfi	q		3.4.3	physical	fyzikal	!dz/ran!jie	fisyka	fizdi		(vo) X1 is a physical phenomenon	As opposed to mental or spiritual.
+psr	q		3.4.3	object,thing	tyw	!u/jr	res	bekti		X1 is a thing or object	
+qcr	q		3.4.3	phenomenon,nature	naitcr	!di!qr	natural.ys	natra	fkr	(vo) X1 is a natural phenomenon	As opposed to magic.
+psu	q		3.4.3,1.1.3	atom,molecule,cell	atom	/uen.-dz	korpuskul.um	ratni*		X1 is an atom of substance (xo) X2	Any indivisible building block; includes living cells.  X2 is the material or species.
+gyn	r		3.4.3,3.5.6,1.4.4	interval,time	yntrvl	-jian/g#	ynterval.um	ckemo	swa	X1 is the time interval from event (vo) X2@ to event (vo) X3@	Neither one merges.
+fkr	q		3.4.3,4.4.5	artifact	artyfakt	/ren-guw	arte	ritna*	qcr	X1+ is made, done or caused by people	
+ske	q		3.4.3,4.4.5	fact,science	saiens	-k#/que	skyentya	sensi		(vo) X1 is a scientific fact	
+344	t		3.4.4	Weather Phenomena	-	-	-				
+tony	p		3.4.4	thunder	tundr	/lei	tonytr.us	ledri		X1 is thunder	
+tfe	q		3.4.4	weather	uetr	-tian!ci	kael.um	tetri		X1 is a weather phenomenon	
+diny	p		3.4.4	lightning	laitnyw	|qan!dian	fulmen	bolti		X1 is lightning	
+vnyn	p		3.4.4	wind	uynd	-f#w	vent.us	brize		X1 is a wind from direction (xi) X2*	Blows from X2 (north, etc., also can be a place) to its opposite.
+kunu	p		3.4.4	cloud	klaud	/iun	nub.es	klada		X1 is a cloud of substance (xo-kqua) X2	
+bau	r		3.4.4,2.2.6	hail	hail	/bau	grando	bratu*		(xo) X1 falls like hail on surface X2 from cloud X3 via route X4	Hail is solid rain.
+ply	r		3.4.4,2.2.6	rain	rain	|u	pluvya	crina		X1 falls as rain on surface X2 from cloud X3 via route X4	Use -dra -ply = raindrop.
+ksny	p		3.4.4,3.3.2,2.2.6	snow	sno	|sue	nyks	snice		X1 falls as snow on surface X2 from cloud X3 via route X4	Snow is fluffy ice crystals.
+vbu	q		3.4.4,3.3.5	fog	fag	!u	nebula	fragu		X1 is a fog of material (xo) X2*	Typically water.
+350	t		3.5.0	Places and Seasons	-	-	-				X2 of a place is usually either a larger structure containing it or a more general place where it is located.
+351	t		3.5.1	Natural Places on a Planet	-	-	-				
+gvry	p		3.5.1	river,basin,drain	ryvr	/h#	flumen	vrici		X1 is a river draining basin X2	
+tera	p		3.5.1	land,region	land	|tu!di	tera	landi		X1 is a piece of land in region X2	
+diar	p		3.5.1	field,farm	fild	/tian!di	ager	fildi		X1 is a field of farm X2	
+kqla	p		3.5.1	lake	laik	/hu	lak.us	vlako		X1 is a lake in region X2	
+biai	p		3.5.1	bay,coast	bai	|hai-uan	sayn.us	banbe		X1 is a bay on coast X2	
+dlau	p		3.5.1	island	ailand	|dau	ynsula	cilda		X1 is an island in sea X2	
+sima	p		3.5.1	sea	si	|hai	mare	mursi		X1 is a sea of planet X2	
+skai	p		3.5.1,3.4.4	sky	skai	-tian	kael.um	skati		X1 is the sky of planet X2	
+qkae	p		3.5.1,4.2.8	cave	kav	!duw	kaverna	kuvla		X1 is a cave in region X2	
+352	t		3.5.2	Celestial and Miscellaneous Places	-	-	-				
+qyun	p		3.5.2	satellite,moon	mun	!uei-qyw	luna	lunra		X1 is a satellite of primary body X2	Typically Earth's Moon.  -qo -:luna is the formal name of Earth's moon.
+jomu	p		3.5.2	universe,cosmos	kosm#s	|iu!jou	mund.us	munje*	spa	X1 is the universe	
+jrer	p		3.5.2	homeworld,earth	rt	!qr!jie	tera	terla	tuol	X1 is the homeworld of person (ji) X2	Typically Earth.  -qo -tera is the formal name for Earth.
+star	p		3.5.2	star,galaxy	star	-qiw	stela	tarci		X1 is a star in galaxy X2	
+stel	p		3.5.2	planet,star,sun	planet	-siw	stela	solra		X1 is a planet orbiting star X2	Typically Earth's Sun.  -qo -sol is the formal name for the Sun.
+vni	r		3.5.2	environment	environment	/huan!jiw		vanbi*		X1 is the environment of event (vo) X2+	
+tein	p		3.5.2,3.6.2	territory	terytori	|tu!di	fin.es	tutra*	jiwe	X1 is a place in the territory of creature X2*	Use -xy to get the whole territory.
+juo	r		3.5.2,3.6.2	habitat	habytat	-ju/lio!di				X1 is a place in the habitat of species (xr) X2s*	Use -xy to get whole habitat.
+353	t		3.5.3	Human Work Places	-	-	-			X1: is a place of significance X2 at locality X3	
+barn	p		3.5.3	office,station	afys	!ban-guw!qr	taberna	fusto		X1 is the office or duty station of worker X2	Use -zu -toa for office in the sense of a government position.
+fary	p		3.5.3	factory,mill	faktori	-guw|caw	fabryka	molci		X1 is a mill, factory where product (xo) X2* is made, at X3:	
+taio	p		3.5.3	post~office	post-afys	/iou!jew/ju	tabelarii	posta		X1 is a post office of locality X2	
+bana	p		3.5.3	bank,financial	bank	/in/haw	argentarya	banko		X1 is a financial institution of locality X2	Not for river banks.
+kmaw	p	15	3.5.3	market,store,shop	mark#t	!qr|caw	makel.um	marto		X1 is a market, trade site where product (xo) X2* is sold, at X3:	Includes single stores or organized groups.
+jaue	p		3.5.3	church,god,temple	curc	!jiau!huei	eklesya	tepli		X1 is a temple or church of gods X2* at X3:	
+skul	p		3.5.3	school	skul	/sue	skola	ckela		Students X1 learn skill (vo) X2+1 at school X3*	
+stan	p		3.5.3	station,transport	staqn	!jan		stana		X1 is a station in transport sytem X2* at X3	
+carm	p		3.5.3	farm	farm	/nuw|caw	praedy.um	fanra		X1 is a farm of locality X2	
+354	t		3.5.4	Places to Visit	-	-	-			X1: is a place at locality X2	
+tana	p		3.5.4	restaurant	restarant	!fan|guan	taberna	resra	feae	X1 is a restaurant at X2:	
+bzow	p		3.5.4	cabaret	kabarai	!ie|dzow!huei		kabre		X1 is a cabaret at X2:	
+doel	p		3.5.4	hotel	hotel	|liu|guan	deversory.um	hotle		X1 is a hotel at X2:	
+feae	p		3.5.4	cafe,eatery	kafe	-ka-fei|guan		ckafe	tana	X1 is a cafe at X2:	A small, informal or fast-food eatery.
+vnan	p		3.5.4	tavern	tavrn	|jiou|guan	kaupona	barju		X1 is a tavern at X2:	
+spya	p		3.5.4	hospital	hospytal	-i!uan		hospa		X1 is a hospital at X2:	
+triu	p		3.5.4	theater	ti#tr	!si!uan	teatr.um	tatro		X1 is a theater at X2:	
+ziuo	p		3.5.4	museum	miuzi#m	/buo!u|guan		muzga*		X1 is a museum for preserving (xi) X2* in locality X3	
+355	t		3.5.5	Other Human Places	-	-	-			X1: is a place at locality X2	
+guar	p		3.5.5	park	park	-guw/uan	vyvari.um	panki*		X1 is a park at X2:	
+scew	p		3.5.5	city,town	syti	/cew!qr	urbs	sitci		X1 is a town or city at X2:	
+vyie	p		3.5.5	street,road	strit	-jie	vya	trida	vya	X1 is a street at X2:	
+turu	p		3.5.5	rural	rur#l	-siaw-tsun-de	rustyk.us	nurma*		X1 is a rural area at X2:	
+xbur	p		3.5.5	suburb	s#brb	-jiau!uai	suburbs	jarbu*		X1 is a suburb of metropolis X2	
+gnar	p		3.5.5	garden	gardn	-huai/uan	hort.us	gardi		X1 is a garden at X2:	
+stam	p		3.5.5,4.2.6	platform	platform	/tai	sugest.us	stadi		X1 is a platform of structure X2*	
+qkam	p		3.5.5,4.2.8	camp	kamp	/iw	kastra	kampo		X1 is a camp of occupant X2* at locality X3	
+bryo	p		3.5.5,4.2.8	bridge,span	brydj	/ciau	pons	cibra	for	X1 is a bridge spanning chasm X2	
+jiwe	p		3.5.5,4.7.4	homeland,people,nation	naqn	-jia-siaw	gens	gunti	tein	X1 is the homeland, nation of people (xu) X2	
+356	t		3.5.6	Time and Seasons	-	-	-				See also Units of Time (4.5.1).
+zane	p		3.5.6	morning,evening,noon	morn#w	|dzau/cen	mane	monza		X1 is the morning of day X2	-gr -zane = evening, -gl -zane = noon.
+qana	p		3.5.6	nighttime,night	nait	|uan!qaw	noks	natli		X1 is the nighttime of day X2	
+diai	p		3.5.6	daytime,day	daitaim	/bai-tian	di.es	denli		X1 is the daytime of day X2	
+sprw	p		3.5.6	spring	spr#w	-cu#n!ji	ver			X1 is the spring of year X2	
+tumu	p		3.5.6	autumn	atum	-ciu-tian	autumn.us			X1 is the autumn of year X2	
+taem	p		3.5.6	summer	s#mr	!sia-tian	aestas	cimra		X1 is the summer of year X2	
+tiem	p		3.5.6	winter	uyntr	-duw-tian	hiems	dotra		X1 is the winter of year X2	
+360	t		3.6.0	Scientific Nomenclature	-	-	-				See also the respective object categories.
+361	t		3.6.1	Chemistry	-	-	-				See also category 3.3, Materials.
+coni	p		3.6.1	radical	oni#m	-				(xo) X1 is a serving of a radical of (xo) X2:* and hydrogen	E.g. phosphonium or pyridinium: perhydro and positive.
+jywi	p		3.6.1	radical	ait	-				(xo) X1 is a serving of a radical of (xu) X2: oxygens and (xo) X3:*	E.g. nitrate.
+kem	r		3.6.1	chemical	kemykal	!hua|que				(xo) X1 is a serving of chemical compound composed of (xo) X2:= repeated as needed	May be elements or radicals; use clauses for multiplicities.
+drio	p		3.6.1	hydroxide	haidroksaid	-	-			(xo) X1 is some hydroxide radical	
+kyoy	p		3.6.1	oxy-acid	oksiasyd	-				(xo) X1 is a serving of an oxy-acid with (xu) X2: oxygens and (xo) X3:*	E.g. perchloric acid; an example of a non-oxy acid is -kqyw-klor = HCl.
+dyry	p		3.6.1	radical	radykl	-				(xo) X1 is a serving of a radical composed of (xo) X2:= repeated as needed	E.g. fluoborate.
+362	t		3.6.2	Biology	-	-	-				See also category 3.1, Animals and Plants.
+zbi	q		3.6.2	disease	dysiz	/ji!biw	morb.us	malbi	fti,kme,fpu	X1 is a disease in creature X2* caused by parasite X3	
+gei	r		3.6.2,1.1.2	species	spisiz	|juw!lei	gen.us	jutsi*		X1 is a member of species X2s*	The Latin name normally is put on by metaphor.
+kymu	p		3.6.2,4.7.1	community	kamunyti	!qe!huei	kyvytas	camcu*		X1 is a community of creatures (xy) X2s*	May be humans.  When making a compound word, give dominant species.
+370	t		3.7.0	Mathematics	-	-	-				
+371	t		3.7.1	Mathematical Functions	-	-	-				The X2 argument is an equivalence class, hence has article -xu.  Predicate that something has the result value, or use -xu for the result equivalence class.  See also 0.3.1 and 0.3.2, Digits and Quasidigits.
+qnun	p		3.7.1	function,arity	funkqn	|ian!suan		fancu*		X1 is a mathematical function of arity (xu) X2	X2 is the number of arguments.
+cmu	r		3.7.1	multiply,product,times,divide	multyplai	/cew	multyplyk.are	jalti		X1 IEC the product of (xu) X2:= as many as needed	Division: -zu-cmu: $X_2 = X_1/X_3$; -zm-cmu: $X_3 = (1/X_2) X_1$
+cwa	r		3.7.1	mean,average	av#raj	/piw/caw	medy.us	norma		X1 IEC the mean, average of (xy) X2s:*	X2 is a set of expressions.
+dum	r		3.7.1	remainder,modulo	madulo	!qew!sia-de	resydu#m		dya	X1 IEC the remainder of (xu) X2: modulo (xu) X3:	
+jril	p		3.7.1	real	ril	-				X1 is a real number	
+dya	r		3.7.1	quotient,divide	dyvaid	-f#n-kai	dyvyd.ere	brato	vyn,dum	X1 IEC (xu) X2: divided by (xu) X3:	Normally real or rational division; use -dya -fw -dum for integer division.
+dyr	r		3.7.1	base,radix	radyks	-	radyks	saclu*		X1 IEC the value of (bu) X3: with radix-1 (xu) X2*	X2 is the highest allowed digit because the radix itself is 10 by definition.
+fqnl	p		3.7.1	rational	raq#nl	-f#n!qu				X1 is a rational number	Compound with -dya to give numerator and denominator.
+vje	q		3.7.1	integer	yntejer	|j#w!qu				X1 is an integer number	
+jyne	p		3.7.1	integral	yntegral	|q#/uan|j#w			cme	X1 IEC the integral of function (xu) X2-S3 over domain (xy) X3s by its argument (bu) X4@	
+piw	r		3.7.1	power,exponent,logarithm,base,e	paur	-piw-fw				X1 IEC base (xu) X3? to the power of exponent (xu) X2	Logarithm -zu-piw: $x_2 = log_{x_3} x_1$.  -xu-za-piw represents 2.71828, the natural log base, called e.
+plw	r		3.7.1	plus,add,sum,minus,subtract,moreover	pl#s	-jia		sumji	gr	X1 IEC the sum of (xu) X2:= repeated as needed	Subtraction: -zu-plw: $X_2 = X_1 - X_3$; -zm-plw: $X_3 = -X_2 + X_1$. Use -zm-plw for discursive plus or moreover.
+qkoi	p		3.7.1	cosine	kosain	-	-	sinso*		X1 IEC the cosine of angle (xu) X2	
+plem	p		3.7.1	complex	kampleks	-	-			X1 is a complex number	Compound with -sty to give components.
+sun	r		3.7.1	number,count,cardinal	kaunt	!ji!suan	numer.are	konte		(xy) X1s has the same number of members as (xy) X2s:	-xu -sun !X2 = the number of members in X2.
+cfyn	p		3.7.1	infinity,finite,infinitesimal,small	ynfynyt	/u!sian	ynfyny.tas	cimni*		(xy) X1s has infinitely many members	|pa for aleph index.  -gr-cfyn = infinitesimal, -gl-cfyn = finite.
+tany	p		3.7.1	tangent	tanjnt	-		tango*		X1 IEC the tangent of curve (xu) X2*	For the point of tangency use |jir or preferably give an argument to X2.
+vyn	r		3.7.1	inverse,divide	ynvrs	/dau|dzuan	ynvers.us	brato	dya,kl	X1 IEC the multiplicative inverse of (xu) X2:*	X2 is typically a number but can be a matrix etc.
+bril	p		3.7.1	derivative,rate	rait	|bil!u	-			X1 IEC the derivative of function (xu) X2 by its argument (bu) X3@	
+sain	p		3.7.1	sine	sain	-		sinso*		X1 IEC the sine of angle (xu) X2*	
+vrl	r		3.7.1,1.5.2	frame,reference,vertical,coordinate	vrtykl	/ji!li	rekt.us			X1 is a reference frame in which event (vo) X2+ is interpreted	Modal case often used with vertical-horizontal properties.  Includes coordinate systems.
+372	t		3.7.2	Points, Lines and Surfaces	-	-	-				
+biar	p		3.7.2	edge	edj	-bian	margo	bidje	baia	X1 is an edge of polygon X2*	-biar must be 1-D, typically straight, but X2 can have higher dimensions. 
+cme	r		3.7.2	measure,kernel	mexr	/cew!du	mensura	spasi	jyne	X1 IEC the measure of set (xy) X2s using kernel (vo) X3	Typically volume.  A kernel is a function taking an independent variable point in X2 as its second case; it is integrated over X2.
+fpal	p		3.7.2	polyhedron	palyhidr#n					X1 is a polyhedron with face count IEC (xu) X2:*	
+gln	r		3.7.2	angle	angl	|qie!du	angul.us	jaglo		X1 IEC the angle between line X2 and line X3	Also for dihedrals and higher dimensions.
+kuei	p		3.7.2	locus	lokus	|guei-ji	lok.us	korva		X1 is the locus of function (xu) X2s*	X2 is a point set interpreted as a geometric object; typically the range of a 2-D function of a 1-D interval, which is rarely straight.
+ksel	p		3.7.2	helix	helyks	/luo|quen	helyks	sarlu*	sluo	X1 is a helix	|syo for axis, |zu -syry for radius, |pa for pitch (distance per angle).
+psa	q		3.7.2,1.3.1	straight,line	lain	/jr!sian	lynea	clina	vbn	Line X1 is straight	Includes straight objects.  Use |sto !(points) for points it passes through.
+sluo	p		3.7.2	spiral	spairl	/luo/suan		sarlu*	ksel	X1 is a spiral	|dyn for center, |pa (or expression) for unwinding rate.
+qnum	p		3.7.2	number	n#mbr	!qu	numer.us	numcu		X1 is a number	An equivalence class of equal-count sets.
+qkur	p		3.7.2	vector,tangent	vektr	-faw!qiaw	kurs.us		qyr	X1 IEC curve X2 at point X3	The equivalence is being tangent with same arc derivative; this defines a vector.  X1 can be a list of component expressions.
+poin	p		3.7.2	vertex,point	point	|jiau	verteks			X1 is a vertex of polygon X2*	Also for polyhedra and higher dimensions.
+baia	p		3.7.2	side	said	-bian	lat.us	spali	biar	X1 is a side or boundary polygon of polyhedron X2*	If X2 has N dimensions, X1 has N-1.  Includes polygonal surfaces of physical objects.  -biar is a 1-D -baia.  Use -bie for ``beside'' horizontally.
+zgay	p		3.7.2	polygon	palygan					X1 is a polygon with side count IEC (xu) X2:*	|pa for side length(s).
+zdi	q		3.7.2,1.1.2	point	point	|dian	lok.us	penta	jin,vdr	X1 is a point of set (xy) X2s	|sya for topology.  Objects with organized geometry (topological spaces) are sets of points, with a topology given.
+tmy	r		3.7.2,1.1.3,3.7.4	limit	lymyt	!jie!sian	termyn.us	limji		X1 is a limit point of process (xy) X2s*	X2 is a set or a process.  Any open set containing X1 has points both inside and outside X2.
+gyo	r		3.7.2,1.4.4	parallel	paralel	/piw/siw	e-regyone	pirle		X1 is parallel to X2:*	
+373	t		3.7.3	Shapes	-	-	-				
+couo	p		3.7.3	sphere,ball	bal	/ciou	glob.us	balma		X1 is a sphere	Sphere is hollow.  -xyn -couo for a solid ball.  |dyn for center, |pa or |zu -syry for the radius.
+fsr	q		3.7.3	flat,surface,plane	srf#s	!mian	superfyky.es	pilno	xbr	Surface X1 is flat or plane	Use |sto for contained points or lines.
+fqiw	p		3.7.3	cube	kiub	!s#-faw-qiw	tesera	kubli*		X1 is a cube	|pa for side length.
+kono	p		3.7.3	cone	kon	/uen-dzuei	kon.us			X1 is a cone	|pa for the opening angle, |dyn for the apex, |syo for axis.
+syry	p		3.7.3	circle,round	syrkl	-ciuan	orb.ys	rande	canu	X1 is a circle of radius (xu) X2*	Also for rings.  Use -xyn -syry for discs.  |dyn for center.  |pa also gives radius.  
+klyl	p		3.7.3	cylinder,roll,rod,round	sylyndr	/uan	kylyndr.us	rolgu	gvyr	X1 is a circular cylinder	-klyl is hollow.  Use -xyn -klyl for a solid.  |pa or |zu -syry for radius, |syo for axis.  |fma X for a noncircular shape.
+plue	p		3.7.3	loop	lup	-cuen	lakuens	clupa*		X1 is a loop in X2	Between points where X2, a curve or long object, intersects itself.
+skur	p		3.7.3	square	skuer	!sz-faw	kuadra	kurfa		X1 is a square	|pa for the side length.
+sti	q		3.7.3	symmetry	symetri	!duei!ts#n	kongruentia			X1 is symmetrical	Various restrictions for what kind, axis, etc.
+syo	r		3.7.3	axis	aksys	/dzou	aksys	-	dyn	Shape X1 has axis X2	Typically an axis of symmetry.  Includes rotation axis of a spherical planet.
+tror	p		3.7.3	torus	tor#s	-	tor.us	torsu+	syry	X1 is a torus of minor radius (xu) X2*	|pa or |zu -syry for major radius, |dyn for center, |syo for major axis.
+vjou	p		3.7.3	wrinkle,crease	rynkl	!jou	ruga	cinje*	fol	X1 is a wrinkle in surface X2	
+fma	r		3.7.3,1.3.6	shape,form	qaip	!iaw.-dz	forma	forma	zia,jrm	X1 is in the same equivalence class on shape as shape X2* is	-xu-fma !X for ``the form of X''.
+dyn	r		3.7.3,1.4.2	center,midpoint	sentr	-juw-siyn|dian	medy.us	midju	syry,syo,juw	X1 is the midpoint of shape X2	Center of symmetry (or mass if no symmetry) of shape of any dimension.
+jwuw	p		3.7.3,4.2.4,3.2.6	bulb,swell	suel	|juw	tum.ere	bulbi	toum	X1 is a bulb on stem X2	A swelling at the end of a stem, as in plants or light bulbs.
+374	t		3.7.4	Relations of Logic and Mathematic	-	-	-				
+bya	r		3.7.4	abstract,concrete	abstrakt	-cou!syaw	oblyv.yo	sucta*	plm	(vo) X1+ is an abstract event of which instances (xe-vo) X2@ are concrete	
+kla	r		3.7.4	logic	lajyk	!lun|li/sue	logyka	lodji		X1 is a logic to reason from premise (vo) X2@ to conclusion (vo) X3@	A list of deductions from X2 to X3, each entails next, steps small enough for listener to understand.  |sya for axioms.
+vrer	p		3.7.4	mathematics,expression	ekspreqn	-	verb.um	cmaci*	qtem	(bi) X1 is a mathematical expression	An argument (phrase) which can be interpreted as having a numeric value.
+qre	r		3.7.4	rule,algorithm,procedure,recipe	resypi	/qr|pu		rulni	gul,fta,jrm	(vo) X1@ is a rule or procedure often useful to achieve result (vo) X2+	
+qtem	p		3.7.4	mathematics	matematyks	!qu/sue	matematyka	cmaci*	vrer	(vo) X1 is a mathematical statement	
+dve	q		3.7.4,1.2.2	correct,right	korekt	!duei	ver.us	dreti	tso,stw,qkr,ge,qtr,fpe	(vo) X1 is correct	|fta for the standard.  Means X1 is done according to prespecified axioms, procedures, etc.
+sfa	q		3.7.4,1.2.2	false	fals	-siu|jia	fals.us	falji	qtr,tso	(vo) X1 is false	|fta for the standard or epistomology by which it is judged.
+qtr	q		3.7.4,1.2.2	true	tru	-jen	ver.us	tradu	sfa,qkr,dve,ge	(vo) X1 is true	|fta for the standard or epistomology by which it is judged.
+ska	q		3.7.4,1.2.2	exact	eksakt	!jew!cue	eksakt.us	satci*		(vo) X1 is exact	|fta for the standard.
+kym	r		3.7.4,1.3.2,4.4.5	pattern	patrn	/muo!iaw	spekymen	morna*	fma,gvr	X1 IEC the pattern in process X2 its property (vo) X3+2	A generalizable regularity of how X3 varies from one part of X2 to another.  Includes non-visual patterns.
+sya	r		3.7.4,1.5.2	basis,axiom	basys	-ji|cu	bas.ys	basni	daun	X1s is a basis of set (xy) X2s*	X2 is a vector space, a topology, or a logical structure (X1 contains axioms).
+poa	r		2.3.6,3.7.4	assume	asum	|jia!q#	pon.ere	sruma*	gu,gy	Thinker X1 assumes that fact (vo) X2 is true	X2 may or may not be true.
+kom	r		3.7.4,2.4.8	calculate,arithmetic,reckon	rekn	!ji!suan	komput.are		stm	Actor X1 calculates answer X3 which is IEC value (xu) X2	X2, a math expression, is the problem.  Note reverse order of X3 and X2.
+qkr	q		3.7.4,3.4.3	fact	fakt	!qr/qr	res	fekto	stw,ge,qtr,dve	(vo) X1 is a fact	A fact is an event (-qin) which most people think is real (-stw).  They could be wrong.
+jia	r		3.7.4,4.4.6	satisfy	satysfai	|jie/da	plak.ere	mansa*		Expression X1 satisfies statement or equation (vo) X2 when substituted for its argument (bi) X3@	Makes the statement true.
+400	t		4.0.0	Human Objects and Relations	-	-	-				
+410	t		4.1.0	Artifacts	-	-	-				
+411	t		4.1.1	Containers	-	-	-			X1: contains content X2*	There are more containers in Cooking and Eating (4.1.2).
+kuan	p		4.1.1	can	kan	!guan	urke.us			X1 is a can containing (xo) X2:*	
+kara	p		4.1.1	box	baks	/h#.-dz	arka	bakso		X1 is a box containing (xo) X2:*	
+scor	p		4.1.1	basket	basket	|dou	corb.ys	banse		X1 is a basket containing (xo) X2:*	
+kaia	p		4.1.1	package	pakaij	-bau|guo	sarkina	badlo		X1 is a package containing (xo) X2:*	
+saia	p		4.1.1	sack	sak	!dai	sak.us	sakli		X1 is a sack containing (xo) X2:*	
+tuen	p		4.1.1	bucket	buket	/pen.-dz	sytula	bakto		X1 is a bucket containing (xo) X2:*	
+vel	r		4.1.1	contain,vessel,full	vesl	/ruw!ci	vas	veslo	cul	Vessel X1 contains content (xo) X2:*	Not necessarily completely full.
+vdra	p		4.1.1	drawer	drar	-to!ti		drara		X1 is a drawer containing (xo) X2:*	
+piwl	p		4.1.1,4.1.2	bottle	batl	/piw.-dz	lagena	batpi		X1 is a bottle containing (xo) X2:*	
+412	t		4.1.2	Cooking and Eating	-	-	-			X1: contains content X2*	See also Containers (4.1.1).
+pana	p		4.1.2	pan	pan	-guo	patyna	panba		X1 is a pan containing (xo) X2:*	
+guan	p		4.1.2	pot	pat	!guan	ola	patpe		X1 is a pot containing (xo) X2:*	
+pany	p		4.1.2	dish,plate	dyq	/pan.-dz	patyna	plata		X1 is a plate or dish containing (xo) X2:*	
+fera	p		4.1.2	tray	trai	/pan	ferkul.um	trali		X1 is a tray containing or bearing (xo) X2:*	
+psoy	p		4.1.2	chopstick	copstyk	/kuai.-dz		cinza*		X1 is a chopstick holding (xo) X2:	Invariably paired, but |cu will normally be omitted.
+qkei	p		4.1.2	kettle	ketl	|qei/hu	kortyna	ketli		X1 is a kettle containing (xo) X2:*	A covered pot, usually with a spout.
+qkul	p		4.1.2	cup	k#p	-bei	pokul.um	kupta		X1 is a cup containing (xo) X2:*	
+spun	p		4.1.2	spoon	spun	/cr.-dz	kokle.are	sputa		X1 is a spoon containing (xo) X2:*	
+kfor	p		4.1.2	fork	fork	-tsa-dz	furka	forka		X1 is a fork bearing (xo) X2:	
+413	t		4.1.3	Household Tools	-	-	-				
+sara	p		4.1.3	parasol,umbrella	parasol	|san	umbela	sanre		X1 is an umbrella or parasol	
+jeni	p		4.1.3	needle	nidl	-jen	ak.us	nidla		X1 is a needle	
+gven	p		4.1.3	oven	#ven	/lu	furn.us	zavno		X1 is an oven	
+qkom	p		4.1.3	comb	kom	-qu.-dz	pekten	komcu		X1 is a comb	
+zryr	p		4.1.3	scissors	syzrs	|jian.-dz	forfyk.es	cirzo		X1 is a scissor	Invariably paired, but |cu is normally omitted.
+quae	p		4.1.3	brush	bruq	-qua	skopae	brocu		X1 is a brush	
+414	t		4.1.4	Other Household Artifacts	-	-	-				
+kuel	p		4.1.4	curtain	kurten	/lian.-dz	vel.um	kurti		X1 is a curtain over X2:*	
+kriw	p		4.1.4	screen	skrin	/piw-few	umbrakul.um	codji+	vdeo,jiwi	X1 is a screen	Like a room divider.  Use -kriw -zu -gai if the screen covers something, -fcuy -tene for window screen, -za -jiwi for movie screen.
+ftul	p		4.1.4	sofa	sof#	-qa-fa	lektul.us	sofna		X1 is a sofa	
+jume	p		4.1.4	table	taibl	-juo.-dz	mensa	tobme		X1 is a table	
+puyn	p		4.1.4	pad,cushion	pad	!dian.-dz	pulvyn.us	padzi		X1 is a cushion or pad	
+toma	p		4.1.4	mat	mat	/si.-dz	storea	matci*		X1 is a mat	
+scer	p		4.1.4	chair	cer	|i.-dz	sela	cersi		X1 is a chair	
+tere	p		4.1.4	mattress	matres	!ru.-dz		spadi		X1 is a mattress	
+klow	p		4.1.4	clock	klok	-jow		jokla		X1 is a clock	
+415	t		4.1.5	Clothes	-	-	-			X1 is an item of clothing for wearer X2 covering its body part X3-2*	
+drew	p		4.1.5	dress	dres	-i-fu	vest.ys	cadre		X1 is a dress on X2:	
+fpan	p		4.1.5	pant,trousers,sleeve	pant	|duan!ku		panku		X1 is a trouser or pant on X2: its X3:-2	Tubular garment.  Modern pants are joined in pairs, but |cu is usually omitted.  -fpan=brai for arm sleeve.
+fpau	p		4.1.5	robe,tunic,gown	rob	/pau	vest.ys	pastu*		X1 is a robe on X2:	A long garment open at the bottom.
+klem	p		4.1.5	boot	but	/sie	kalke.us	butpa	psie,qoma	X1 is a boot on X2: its X3:-2	A thick or durable shoe.
+plal	p		4.1.5	lap-lap	lap-lap	-	-	lapla		X1 is a lap-lap on X2:	Clothing wrapped around the waist, in SE Asia and Pacific islands.
+psie	p		4.1.5	shoe	qu	/sie	kalke.us	cutci	qoma	X1 is a shoe on X2: its X3:	
+gaio	p		4.1.5	coat	kot	!uai-i	toga	kosta		X1 is a coat on X2:	A long warm garment
+qnan	p		4.1.5	shirt,blouse	qrt	!cen-qan	tunyka	curtu	csa	X1 is a shirt on X2:	
+cnin	p		4.1.5	skirt	skrt	/ci#n.-dz		skara		X1 is a skirt on X2:	
+dana	p		4.1.5	sock	sak	|duan!ua	tybyale	hozda		X1 is a sock on X2: its X3:-2	Use -dana -gnua for hose-pipe, -fey for hit.
+tama	p		4.1.5	hat	hat	!mau.-dz	petas.us	kapma		X1 is a hat on X2: its X3:-2	
+tfu	q		4.1.5	garment,clothing	garment	-i-fu	vest.ys	resfu		X1 is a garment or item of clothing for wearer X2 covering its body part X3-2*	
+qoma	p		4.1.5	glove	gl#v	|qou!tau	manyk.um	gluva	psie	X1 is a glove on X2: its X3:-2	Typically on the hands.
+416	t		4.1.6	Parts of Clothes, and Jewelry	-	-	-				
+psai	p		4.1.6	pocket	paket	!dai	sakul.us	packe		X1 is a pocket of garment X2* with content X3	
+buou	p		4.1.6	button	butn	!kou		botni		X1 is a button of garment X2*	
+vjue	p		4.1.6	jewel	juel	-ju|bau	gema	djula		X1 is a jewel	
+qnyl	p		4.1.6	collar	kalr	-i|liw	monyle	kalra		X1 is a collar of garment X2*	
+xbuw	p		4.1.6	brooch	bruc	-siuw-jen	fybula	bruci		X1 is a brooch	
+417	t		4.1.7	Cloth	-	-	-				
+skan	p		4.1.7	canvas	kanvas	-fan!bu	karbas.us	konva	kman	(xo) X1 is some canvas	A coarse cotton cloth.
+ksyl	p		4.1.7	silk,spiderweb	sylk	/cou	seryk.us	colku	jrar	(xo) X1 is some silk from creature X2	Includes spider silk.  -xbu -ksyl for silk cloth.
+jawu	p		4.1.7	wool	u#l	/iaw/mau	lana	lunli		(xo) X1 is some wool	-xbu -jawu for wool cloth.
+418	t		4.1.8	Assembled Bulk Materials	-	-	-				
+dair	p		4.1.8	wire	uair	!dian!sian	fil.um	tirca		(xo) X1 is some wire	
+ftai	p		4.1.8	tape	taip	!dai.-dz	taenya	tapni+		(xo) X1 is some tape	
+gnua	p		4.1.8	pipe,tube	paip	-guan	tub.us	tubli		(xo) X1 is some tube or pipe	
+pqew	p		4.1.8	cord,rope	rop	/qew.-dz	fun.ys	korce		(xo) X1 is some cord or rope	
+pqia	p		4.1.8	sheet,foil	qit	!pian	lamyna	boxla*		(xo) X1 is a sheet of material (xo) X2	
+qkar	p		4.1.8	card	kard	|ka!pian	carta	karda		X1 is a card	A rectangular piece of stiff paper, usually small.
+cnan	p		4.1.8	chain	cain	|suo!lian	katena	tcena		(xo) X1 is some chain	
+tene	p		4.1.8	net	net	|uaw	rete	netre		X1 is a net	
+fire	p		4.1.8,4.1.7	thread	tred	!sian	fil.um	citre		(xo) X1 is some thread	
+420	t		4.2.0	Tools, Machines and Buildings	-	-	-				In many of these words X2 is a system or structure that includes X1.
+421	t		4.2.1	Tools and Weapons	-	-	-				
+fcai	p		4.2.1	match	mac	|huo/cai		metca		X1 is a match or fire starter	
+cuem	p		4.2.1	hammer	hamr	/cuei.-dz	male.us	mroza		X1 is a hammer	
+fluy	p		4.2.1	whip	uyp	-bian.-dz	flagr.um	bitce		X1 is a whip	
+pene	p		4.2.1	pen	pen	|bi	kalam.us	penbi		X1 is a pen	
+cawo	p		4.2.1	tongs,pincers,pliers	taw	/cian.-dz	forkeps	cinza*		X1 is a tong or pincer	Invariably paired, but |cu is normally omitted.
+qlal	p		4.2.1	shovel	q#vl	|can.-dz	pala	cavle		X1 is a shovel	
+fciw	p		4.2.1	gun	g#n	-ciaw	-	pantu*		X1 is a gun firing bullets (xi) X2* with fuel (xi) X3	
+sci	q		4.2.1	weapon	uep#n	|u!ci	tel.um	tarmu		X1 is a weapon	
+stil	p		4.2.1	pencil	pensyl	-cian|bi	stil.us	pinsi		X1 is a pencil	
+tynl	p		4.2.1	bell	bel	/liw	tyntynabul.um	bekli	fsn	X1 is a bell	
+plar	p		4.2.1	plow	plau	/li	aratr.um	plado		X1 is a plow	
+vbom	p		4.2.1	bomb	bom	!ja!dan		bomba		X1 is a bomb	
+xguw	p		4.2.1	bow,arrow	bo	-guw	ark.us	borku		X1 is a bow with arrows X2	
+fnau	p		4.2.1,4.1.3	knife	naif	-dau	kulter	najda		X1 is a knife	
+422	t		4.2.2	Machines and Musical Instruments	-	-	-				
+cfy	q		4.2.2	instrument,musical	musykal	!ue!ci	fyd.es			X1 is a musical instrument	
+dvyn	p		4.2.2	television	televyx#n	!dian!qr		telvi		X1 is a television set	
+fpin	p		4.2.2	piano	piano	-gaw/cin		plano		X1 is a piano	
+tuwy	p		4.2.2	pump	p#mp	-ji|tuw	antlya	dampa		X1 is a pump for substance (xo) X2*	
+gyar	p		4.2.2	guitar,violin	gytar	|guan/quen!ue	kitara	jgita*		X1 is a stringed musical instrument	Use -gyar -fw -xguw for violin.
+ciwu	p		4.2.2	oboe,clarinet,reed	rid	/huaw!ue!ci	kalam.us	xagri*		X1 is a reed musical instrument	
+qkia	p		4.2.2	key	ki	!iau-qr	klav.ys	tocki	klau,bzo	X1 is a key to lock X2	Not for switches, piano keys, etc., but X2 may be a key-operated switch.
+kmum	p		4.2.2	computer	kumpiutr	!dian|nau	komput.are	skani*		X1 is a computer	
+dmim	p		4.2.2	drum	dr#m	|gu	timpan.um	damri*		X1 is a drum	Any percussion musical instrument
+klau	p		4.2.2	lock	lak	!i|ba!suo	klaustra	sluko	qkia	X1 is a lock on door X2*	
+teon	p		4.2.2	telephone	telefon	!dian!hua		telfo		X1 is a telephone in system X2*	
+tywy	p		4.2.2	flute,pipe,whistle	flut	/di.-dz	tybya	flani*		X1 is a flute	Musical instrument, sound from Coanda effect.  Includes fixed-wedge whistles.
+jiam	p		4.2.2	camera	kamera	!jau!siaw-jy		kamra		X1 is a camera	
+qoio	p		4.2.2	radio	raidio	-qou-in-ji		radlo		X1 is a radio for type of signal X2*	
+xbam	p		4.2.2	trumpet,horn,brass	tr#mpet	|la-ba	tuba			X1 is a brass-type musical instrument	
+423	t		4.2.3	Transportation Devices and Parts	-	-	-				
+cfai	p		4.2.3	sail	sail	-fan	vel.um	salfa		X1 is a sail of boat X2*	
+fkar	p		4.2.3	car,truck	kar	!ci-c#	kar.us	tcaro	stre	X1 is a car or truck for carrying cargo (xi) X2*	
+cwuo	p		4.2.3	train	train	|huo-c#		trena		X1 is a train for carrying cargo (xi) X2* of system X3	
+gvy	q		4.2.3	vehicle	vihykl	-c#	vehykul.um	marce*		X1 is a vehicle for travel on kind of surface (xr) X2*	
+qcue	p		4.2.3	ski	ski	/hua|que-cau		skizo		X1 is a ski	
+stre	p		4.2.3	cart,trailer	kart	-ce	plaustr.um	karti	fkar	X1 is a cart for carrying cargo (xi) X2*	Moved by a person, animal or separate tractor.  Includes trailers or caravans.
+cana	p		4.2.3	boat	bot	/cuan	nav.ys	botsu		X1 is a boat to carry cargo (xi) X2*	
+vjia	p		4.2.3	rocket	raket	|huo!jian		jakne*		X1 is a rocket for carrying cargo (xi) X2*	
+vbra	p		4.2.3	brake	brak	/ja		breko		X1 is a brake of vehicle X2*	
+glui	p		4.2.3	wheel	uil	-c#/lu#n	rota	krilu		X1 is a wheel of vehicle X2*	
+fyni	p		4.2.3,3.2.6	fin,oar	fyn	/u/qi	pina	rotca		X1 is an oar of boat X2*	Also fins of fishes.
+424	t		4.2.4	Static Parts of Devices	-	-	-				
+beol	p		4.2.4	bolt,screw	bolt	/luo-sz-dau	obeks	skori		X1 is a screw or bolt	Use -beol |fmy for a nut.
+jino	p		4.2.4	knot	nat	/jie	nod.us	nanda		X1 is a knot in cords (xy) X2s*	
+canu	p		4.2.4	around,ring	ryw	-cuan	anul.us	djale	syry,jui	Ring X1 goes around mandrel X2*	
+fen	r		4.2.4	fasten,connect,attach	fasten	/lien-jie	adfyg.ere	lasna*	tye,cun	X1 attaches part X2 to part X3	A part holding X2 on, not a person putting X2 on.
+fpyn	p		4.2.4	pin	pyn	-jen	ak.us	pinda		X1 is a pin	A small fastener, usually sharp.
+trar	p		4.2.4	layer,stratum	lair	/ts#n	strat.um	senta*		X1 is a layer of structure X2	
+blam	p		4.2.4	blade	blaid	-dao-fow	lamyna	blada		X1 is a blade of tool X2*	
+kliw	p		4.2.4	nail	nail	-diw	klav.ys	naldi	junu	X1 is a nail	An inter-fibrous friction fastener.  Use -junu for claw.
+xgou	p		4.2.4	hook	h#k	-gou	ham.us	gokru		X1 is a hook	
+425	t		4.2.5	Active Parts of Devices	-	-	-				
+ftow	p		4.2.5	lens	lenz	!tou!jiw	-	lenzo		X1 is a lens of apparatus X2*	|xgl |pa for the focal length, |pa by itself for the f-number (ratio of focal length to aperture).
+gvew	p		4.2.5	lever	levr	!gaw|gan	vekt.ys	levka		X1 is a lever of apparatus X2*	
+spwy	p		4.2.5	spring	spryw	-fa/tiau	fons	sporu	tsi	X1 is a spring	Elastic device.
+jiwi	p		4.2.5	projector,screen	projektr	!faw|iw-ji				X1 is a projector that puts picture X2 on screen X3	Normally cinema but includes projection TV.
+vdeo	p		4.2.5	monitor,crt,screen,video	vydeo	-		vidni*		X1 is a video monitor of system X2	Includes television screen.
+duwi	p		4.2.5	engine,motor	enjn	-fa!duw-ji	macina	motci		X1 is a motor or engine of apparatus X2*	
+426	t		4.2.6	Building Materials and Parts	-	-	-				
+paim	p		4.2.6	frame	fraim	|gu/ge	kompag.es	frama		X1 is a frame or load-bearing part of structure X2*	
+daun	p		4.2.6	support,foundation	faundaqn	-ji|cu	fundamenta		sya,baim	Foundation X1 supports structure X2*	Includes slabs.  X2 is a house, a machine, etc.
+gvyr	p		4.2.6	rod	rad	!gun	vyrga	kanra	klyl	X1 is a rod in structure X2*	
+klum	p		4.2.6	column	kalum	!dzu.-dz	kolumna	kamju*		X1 is a column in structure X2*	Vertical loadbearing part.
+kuaw	p		4.2.6	stick	styk	!jaw	bakul.um	stuka		X1 is a stick of material X2*	
+baim	p		4.2.6	support,pedestal,base,stand	bais	!jia	bas.ys	zbepi*	daun	Pedestal X1 supports object X2*	Includes a skinny or folding stand.
+baul	p		4.2.6	board	bord	|ban	tabula	barta		X1 is a board of material (xo) X2*	Typically wood.
+xgai	p		4.2.6	rail	rail	/lan-gan	tign.um	trelu		X1 is a rail in structure X2*	
+xgua	p		4.2.6	tile	tail	-juan	tegula	tapla*		X1 is a tile of material (xo) X2*	Piece is thin and many fit together to cover a surface.
+bryr	p		4.2.6,3.3.4	brick	bryk	-juan	later	briku	kuai	X1 is a brick of material (xo) X2*	Typically fired clay.
+427	t		4.2.7	Parts of Houses	-	-	-				
+koaw	p		4.2.7	room	rum	/faw	konklave	kruma		X1 is a room in house X2* for activity (vo) X3	
+fcuy	p		4.2.7	window	uyndo	-cuaw	fenestra	cundo		X1 is a window in structure X2*	
+diwu	p		4.2.7	roof	ruf	-u|diw	tekt.um	trufa		X1 is a roof in house X2*	
+psae	p		4.2.7	wall,fence	fens	/lan-gan	saep.es		pawa	X1 is a fence or wall around territory X2*	
+flol	p		4.2.7	floor	flor	!di|ban	sol.um	fordi		X1 is a floor in structure X2*	
+pawa	p		4.2.7	wall	ual	/ciaw	pary.es	tcali	psae	X1 is a wall in house X2*	
+quel	p		4.2.7	shelf	qelf	-qu!jia	plute.us	celna		X1 is a shelf in structure X2*	
+sker	p		4.2.7	stair,staircase	ster	/ji	skalae	stire		X1 is a staircase in house X2*	
+stio	p		4.2.7	door	dor	/men	osti.um	darto		X1 is a door in structure X2*	
+bnia	p		4.2.7	balcony	balkoni	/iaw/tai		balko		X1 is a balcony of house X2*	
+428	t		4.2.8	Houses and Other Buildings	-	-	-			X1 is a residence of resident X2*	
+dowu	p	15	4.2.8	house,resident,reside	haus	/faw-u	dom.us	hasfa		X1 is a house of X2:*	
+ksaw	p		4.2.8	cabin	kabyn	/faw-tsaw	kasa	kabna		X1 is a cabin of X2:* on conveyance X3	E.g. on a ship.  For a small house use -dowu |spl.
+stuo	p		4.2.8	nest	nest	-uo	nid.us	nensu		X1 is a nest of X2:*	
+vdyl	p		4.2.8	building	byldw	!da/lou	edyfik.ium	hasfa		X1 is a building with content X2*	X2 could be houses, shops, a school.
+pwen	p		4.2.8	tent	tent	!jaw/p#w	tabernakul.um	tenta		X1 is a tent of X2:*	
+zbew	p		4.2.8	bed	bed	/cuaw	lekt.us	bedpu		X1 is a bed of sleeper X2*	
+429	t		4.2.9	General and Abstract Artifacts	-	-	-				
+cin	r		4.2.9	machine	maqin	-ji!ci	macina	matci	fwa,tsy	X1 is a machine with function (vo) X2+1	-cin is a unitary thing while -fwa is a system.
+fwa	r		4.2.9	device,apparatus	divais	-faw|fa	aparat.us	patce	cin,tsy	X1 is a device or apparatus for function (vo) X2+1	-fwa is a system as compared to -cin which is more of a unit.
+gom	r		4.2.9	structure	str#kcr	!gou!dzau	kompag.es	truke		X1 is a structure for purpose (vo) X2+1	A space-filling system of parts in which motion is not the major goal; generally support is the purpose.
+kma	r		4.2.9	equipment,furniture	ikuypmnt	-gow!ju	arma	nilce*	tum	X1 is an item of equipment for purpose (vo) X2+	Use -kma -koaw for room furniture.
+tum	r		4.2.9,1.5.2	tool,instrument	tul	-guw!jiu	ynstrument.um	trime	ziu	X1 is a tool for activity (vo) X2+1	Modal case for a tool specifically; use |ziu when the sense is a means to an end.
+430	t		4.3.0	Food	-	-	-				You rarely devour the whole creature.  Name the edible part and put the species predicate in its X2.
+431	t		4.3.1	Protein and Milk Products	-	-	-				
+buiu	p		4.3.1	butter	butr	/niu/iou		batra		(xo) X1 is some butter	
+kimi	p		4.3.1	cream	krim	|nai/iou		krima		(xo) X1 is some cream	
+kseo	p		4.3.1	cheese	ciz	|lu!lo	kase.us	nikri		(xo) X1 is some cheese	
+qkmy	p		4.3.1	milk	mylk	|nai	lak	malna		(xo) X1 is some milk of animal X2*	
+stai	p		4.3.1	steak	staik	/niou/pai		bifte	koro	X1 is a steak from kind of animal (xo) X2*	A piece of meat making a single serving.
+koro	p		4.3.1	meat	mit	!rou	karo	mitro	stai	(xo) X1 is some meat of animal X2*	
+432	t		4.3.2	Fruits and Sweets	-	-	-				
+drma	p		4.3.2	marmelade	marmelad	/ju-dz!jiaw		marme	vjiw	(xo) X1 is some marmelade	Orange peel jelly.
+fcol	p		4.3.2	chocolate	cokolat	-	-	tcoko		(xo) X1 is some chocolate	
+gmel	p		4.3.2	melon	mel#n	-gua		melno		X1 is a melon	A big, juicy fruit with many seeds.
+kowo	p		4.3.2	cocoa	koko	-	-	kalko		(xo) X1 is some cocoa	
+psow	p		4.3.2	soda,carbonated,coke	sod#	-su/da		sodva		(xo) X1 is some soda of main flavor (xr) X2	A beverage.  Not for Na_2CO_3.  ``Coke'' is a trademark of the Coca-Cola Bottling Company, sometimes misused generically.
+biaw	p		4.3.2	berry	beri	!jiaw|guo	baka	jbari*	ftu	X1 is a berry of plant X2*	A small, round fruit.
+qtaw	p		4.3.2	sugar	q#gr	/taw		sakta		(xo) X1 is some sugar	
+vjiw	p		4.3.2	jelly	jeli	|guo!jiaw		dzeli		(xo) X1 is some jelly from fruit (xo) X2*	
+433	t		4.3.3	Starch and Grains	-	-	-				
+dlnu	p		4.3.3	noodle	nudl	!mian		nudlo+		X1 is a noodle of grain (xo) X2*	
+qkao	p		4.3.3	cake	kak	-gao	plakenta	grato		X1 is a cake with special ingredient (xo) X2*	E.g. carrot cake, banana cake.
+vda	q		4.3.3	starch	starc	!dian|f#n		jalna*		X1 is some starch	
+bene	p		4.3.3	bread	bred	!mien|bau	pan.ys	breba		(xo) X1 is some bread made of grain (xo) X2*	
+xgu	q		4.3.3	grain	grain	|u|gu	frument.um	grunu	smem	X1 is a grain of plant X2*	Edible seed of grass.  Not for small bits.
+434	t		4.3.4	Recreational Drugs	-	-	-				
+gvin	p		4.3.4	wine	uain	|jiou	vin.um	vinjo	kuor	(xo) X1 is some wine from fruit (xo) X2*	X2 typically grapes.
+fpir	p		4.3.4	beer	bir	/pi|jo		birju	kuor	(xo) X1 is some beer from grain (xo) X2*	
+jiue	p		4.3.4	cigar	sygar	-si|ue-jia-ian		sagro		X1 is a cigar of species of leaf (xo) X2*	
+kuor	p		4.3.4	liquor	lykuor	|jio		likro	gvin,fpir	(xo) X1 is some liquor with special ingredient (xo) X2*	Distilled, alcoholic.
+psye	p		4.3.4	cigarette	sygaret	-siaw-ian		sigre		X1 is a cigarette of kind of leaf (xo) X2*	
+435	t		4.3.5	Vegetables and Other Foods	-	-	-				
+fki	q		4.3.5	meal	mil	-tsan	kib.us	milfa		X1 is a meal of foods (xy) X2s*	
+kqu	q		4.3.5	food	fud	/qr!u	kib.us	tcidi	crw	(xo) X1 is some food for eater X2*	
+psan	p		4.3.5	sandwich	sanduyc	-san/uen!jr		sandi*		X1 is a sandwich of food (xo) X2* between slices (xo-bene) X3	Includes structural materials not for eating.
+psuw	p		4.3.5	soup	sup	-taw		supta		(xo) X1 is some soup with major ingredient (xo) X2*	Includes coffee and tea.
+sawi	p		4.3.5	sauce	sas	!jiaw/iou	yus	sanso*		X1 is a sauce for food (xo) X2 with major ingredient (xo) X3*	
+tsa	q		4.3.5	vegetable	vejt#bl	!tsai	hol.ys	stagi*	ftu	X1 is a vegetable	Edible roots and stems.  In English some fruits are mis-classified as vegetables, e.g. tomato or squash.
+tewa	p		4.3.5	salad	sal#d	-qew!tsai	aketerya	salta*		X1 is a salad with main ingredient (xo) X2*	
+siwi	p		4.3.5	spice	spais	-siaw!liau	kondyment.um			(xo) X1 is some spice	Minor ingredient to add flavor.
+440	t		4.4.0	Information	-	-	-				
+441	t		4.4.1	Works of Art	-	-	-			X1: is a work of art about topic X2 by author X3 interpreted by performer X4	
+jiul	p		4.4.1	drama,play	drama	!si!jiu	fabula	draci*		X1 is a drama about (vo) X2: by X3:M2 performed by X4:	With live actors.
+fpyr	p		4.4.1	picture	pykcr	!hua	pyktura	tcure		X1 is a picture of X2: by X3:M2	
+zymu	p		4.4.1	music	miuzyk	-in!ue	musyka	muzgi		X1 is a musical composition about (vo) X2: by X3:M2 performed by X4:	Only ``program music'' has a legitimate X2; case order matches other works of art.
+kqnu	p		4.4.1	fiction	fykqn	!gu-qr	fabula	fikco	stor	X1 is a work of fiction about (vo) X2: by X3:M2	Emphasizes that the content is not fact.
+kquy	p		4.4.1	book	buk	-qu	lyber	bukcu		X1 is a book about (vo) X2: by X3:M2	
+psyn	p		4.4.1	cinema,movie	synema	!dian|iw		sinma		X1 is a movie or cinema about (vo) X2: by X3:M2 performed by X4:	Includes videotape.  X3 would include the author of the story or screenplay.  The director could be in X4.
+krme	p		4.4.1	poem	poem	-qr	karmen	virsa	pror	X1 is a poem about (vo) X2: by X3:M2	With rhyming or otherwise beautiful words.
+qtul	p		4.4.1	map	map	!di/tu	tabula	cartu		X1 is a map of X2: by X3:M2	
+pror	p		4.4.1	prose	proz	|san/uen	orat.yo	proza	krme	X1 is a piece of prose about (vo) X2: by X3:M2	Ordinary speech as opposed to a poem.
+stor	p		4.4.1	history	hystori	!li|qr	hystorya	cisti	kqnu	X1 is a history of (vo) X2: by X3:M2	A factual report of event or process X2.
+xgur	p		4.4.1	story	stori	!gu-qr	fabula	stuci		X1 is a story about (vo) X2: by X3:M2	X2 is an event or process, not necessarily factual, and the interest is in describing it.
+pla	r		4.4.1,4.4.5	plan	plan	!ji!hua	forma	danci		X1 is a plan for (vo) X2: by X3:M2	
+442	t		4.4.2	Other Documents	-	-	-			X1: is a document about topic X2 by author X3	
+beyl	p		4.4.2	memo,note,notice	not	!ji!lu	lybel.us	noxta*		X1 is a memo about (vo) X2: by X3:M2 to recipient X4:M3	A memo is supposed to be a short letter, easily remembered.
+der	r		4.4.2	describe	deskraib	/siw/r#w	deskryb.ere			X1 is a description of (vo) X2: given by X3:M2	Use -jai -fw -der for saying a description.
+stul	p		4.4.2	letter	letr	!sin	epystula	lerci		X1 is a letter about (vo) X2: from X3:M2 to recipient X4M3	
+vjin	p		4.4.2	gene	jin	-ji-in		jgina*		X1 is a gene for phenotype (vo) X2 of organism (xi) X3	
+dyrn	p		4.4.2	journal,newspaper,magazine	jrnl	!r!bau	akta-dyurna	barnu*		X1 is a journal about (vo) X2: from publisher X3	Normally published regularly, each issue contains related stories, descriptions, etc.
+vdy	q		4.4.2,2.3.2	comment	kament	/piw!ju	dykt.um	pinka*		X1M2 makes comment (bi) X2@ about affair (vo) X3+ to listener (ju) X4M3	
+tri	r		4.4.2,4.7.1	rite,ceremony,ritual	rytiu#l	|li	rit.us	ritli*	ga,jil,jrm	(vo) X1@! is a ceremony or ritual about (vo) X2:+ of culture (xy) X3s	
+spia	p		4.4.2,4.7.2	ticket	tyk#t	!piau	tesera	ketpi		X1 is a ticket allowing attendee X2 to do activity (vo) X3+2 from impresario X4	
+vdaw	p		4.4.2,4.7.3	bill	byl	!jaw-dan	rat.yo	kanti		X1 is a bill of account for services or goods X2 from vendor X3 to buyer X4	X4 is supposed to pay X3 for X2.
+spau	p		4.4.2,4.7.4	passport	pasport	!hu!jau		paspo		X1 is a passport issued to traveller X2 by government X3 for travel in country X4	
+443	t		4.4.3	Records and Information	-	-	-				
+bzo	q		4.4.3	code,cypher,encrypt	kod	-mi|ma	notae	mifra*	qkia,saw	X1 is a coded record of plain text X2* using code X3	Code is secret writing.  Use -qkia for the key.
+dva	q		4.4.3	document	dakiument	/uen!jian	lyterae	dokta		X1 is a document in which author X3 says that fact (vo) X2+ is true	No case merge.
+flyl	p		4.4.3	flag	flag	/ci	veksyl.um	flaci		X1 is a flag of organization X2*	
+fpr	q		4.4.3	print	prynt	!in-qua/pin	ymprym.ere	capri	pym	X1 is a printed image of original X2 on media X3	
+sta	q		4.4.3	mark	mark	|dian	nota	marka		X1 is a mark on media X2*	Use -syry -sta for spot.
+vbl	q		4.4.3	label	laibl	-tie|jr	-		xim,dre	X1 is a label for object X2	Descriptive writing on or near it.  Use -xe -bn -vbl to get its text.  Use -xim for ``name''.
+xgyn	p		4.4.3	page	paij	!ie	pagyna	pidri		X1 is a page in book X2	
+zda	q		4.4.3	record,medium	rekrd	!ji!dzai	tabulae	rirda		X1 is a record describing event (vo) X2+ on medium X3	
+dal	r		4.4.3,3.7.4	datum,statistic	data	-dz!liau		datni*		X1 is a datum about object X2 its property (vo) X3+2	The degree or presence/absence of the property.
+dvro	p		4.4.3,4.7.2	advertise	advrtiz	|guaw!gau	proscryb.ere	virta		X1 is an advertisement about services or goods X2* appearing in publication X3	X3 includes non-print media
+444	t		4.4.4	Signs and Symbols	-	-	-				
+dre	r		4.4.4	address	adres	!dy|jr	ynskript.yo	judri*	der,vbl	(bi) X1 is an address of object X2*	A sign or text saying which X2 is chosen, often for sending messages.
+pon	r		4.4.4	answer,question	ansr	/huei/da	respons.um	retpi	xue,srn,stm	(bi) X1 is an answer to question (bi) X2@ from interrogator X3	
+qna	r		4.4.4	connotation	kanotaqn	!nai/han				(vo) X1@ is a connotation of word (bi) X2	A meaning beyond the official referent set.  Discouraged in \guaspi.
+sni	r		4.4.4	mean,sign	sain	!i-sz	sygnyfyk.are	sanpa	vbr	Sign X1 has meaning (vo) X2 to listener X3	X1 should have a similar referent set to ``!xe -vo X2'' or ``!xe -vn -X2'', except X1 may be foreign or non-language.  Use -vbl for a placard.
+viw	r		4.4.4	view	viu	-f#w|jiw	prospekt.us	vidju		X1 is a view of object X2 from viewpoint X3	
+xim	r	25	4.4.4	name	naim	/miw.-dz	nomen	namci	vbl,xgnl	The referent of nameholder X1 has the name X2	To assign a name to an argument you need -ga (performative), e.g. (argument) |ga -xim =(name).
+gzn	q		4.4.4	news	nuz	-sin/uen	nunty.us	nuzvo		(vo) X1@! is a piece of news about affair (vo) X2+ from source X3	
+tem	r		4.4.4,4.5.3	date,time	dat	!r/ci	temp.us	detri*	qrau	X1M4 is the date of event (vo) X2+ starting with unit (xu-jani) X3* in calendar X4	X1 is a list of (xu) numbers, largest first.  X2 auto-converts.  X3 compounds.  Hour: -tem -qrau
+445	t		4.4.5	Ideas	-	-	-				
+jil	r		4.4.5	religion	rilyj#n	-dzuw!jiau	relyg.yo	lidji	qew,tri	(vo) X1 is a religious belief or practice of people (xy) X2s*	
+qar	r		4.4.5	art	art	!i!qu	ars	larte	dur	X1 practices art (xo-vo) X2+1	The art of doing some activity.
+qew	r		4.4.5	holy,sacred	holi	!qew/jie	saker	censa*	jil	X1 is sacred to people (xy) X2s*	Usually an object or place; use -jil for activity.
+sml	r		4.4.5	model	madl	/muo/siw	eksemplar		toi	X1 is a model of real object (xo) X2*	A metaphoric object, usually small, showing only essential features.
+toi	r		4.4.5	toy	toi	/uan!jiu			sml	X1 is a toy representing real objct (xo) X2*	A metaphoric object used for playing.
+xno	r		4.4.5	idea	aidia	!i-sz	not.yo	vidre		X1 is an idea about affair (vo) X2+	
+dur	r		4.4.5,4.7.2	industry	yndustri	-guw!ie	yndustrya	gotri	qar	X1 is an industrial art for making goods (xi) X2*	|tue for culture.
+446	t		4.4.6	Linguistics and Language Elements	-	-	-				
+gua	r		4.4.6	language	languaj	|u/ian	lingua	lengu	quo	X1 is a language of culture X2	
+gvo	q		4.4.6	voice	vois	-qew	voks	volsa		X1 is a vocal signal of creature X2*	
+vbr	q		4.4.6	word	urd	!hua	verb.um	purda	sni,qury	(bu) X1 is a word of language X2 with meaning X3	X3's referent set suggests what ``-xe X1'' would produce if it were \guaspi\  --- training aid only.
+zga	q		4.4.6	grammar,syntax	gramr	/uen|fa	gramatyka	gerna*		X1 is a grammar of language X2	
+zim	r		4.4.6	rhyme	raim	-ia/un		rimni*		Word (bi) X1@ rhymes with word (bi) X2	
+447	t		4.4.7	\protect\Guaspi\ Grammatical Categories	-	-	-				
+tirl	p		4.4.7	article	artikl	-	-			X1 is an article	Prefix which selects referent subset.
+kona	p		4.4.7	consonant	kons#n#nt	|fu-in	konsonans		vumu	X1 is a consonant phoneme	
+vumu	p		4.4.7	vowel	vaul	|mu-in		marli	kona	X1 is a vowel phoneme	
+qury	p		4.4.7	predicate	predyk#t	!qu|u	atrybut.yo	bridi*	vbr	(bu) X1 is a predicate word of \guaspi\  with meaning X2	X2's referent set suggests what ``-xe X1'' would produce --- training aid only.  
+skam	p		4.4.7	case,parameter	kas	-	kas.us		gna,dlmo	X1 is the first case of relation (vo) X2+	Convert X2 for N'th case.  Use -qin for case occupant or actual argument.
+spro	p		4.4.7	pronoun	pronaun	!dai/miw/tsz	pronomen			X1 is a pronoun	
+tler	p		4.4.7	letter	letr	!dz|mu	lytera	letra		X1 is a letter of alphabet X2	Of the alphabet that goes with language X2.
+triy	p		4.4.7	restrict,phrase	ristrykt	!qo!qien!j#.-de	fyn.yre		zdua	(bi) X1 is a restrictive phrase	
+dinu	p		4.4.7	tone	ton	-in!diau				X1 is the tone of word (bu) X2	
+garm	p		4.4.7	assert	asert	-suaw!gau	adfyrmat.yo		zdua	(bi) X1 is an assertion	
+dlmo	p		4.4.7	modal	modl	-	-		gna,skam,qin	X1 is the modal case of relation (vo) X2@! on dimension (vo) X3+	-qin |dlmo for actual argument.  X3 is the modal predicate and X1 is its 2nd case after autoconversion.
+cimu	p		4.4.7	mood	mud	|u!ci	mod.us			X1 is a mood prefix word	
+zdua	p		4.4.7	phrase,sentence,argument	fraiz	|duan!ju	lokut.yo	steti		(bi) X1 is a phrase of language X2*	X2 typically is \guaspi.  Use -sym -zdua for main or discourse-level sentence.
+zin	r		4.4.7,1.1.3,1.5.6	referent	min	!i-sz	vys	marni*		X1 is in the referent set of word (bi) X2	Use !xu to get the whole set. 
+450	t		4.5.0	Units of Measure	-	-	-				A unit is a function that multiplies an expression by a basis element giving the class of events that big on the relevant dimension.
+451	t		4.5.1	Units of Time	-	-	-			X1: is in the equivalence class of value (xu) X2	
+dman	p		4.5.1	second	sek#nd	|miau	moment.um	sekmi		X1 IEC (xu) X2:* seconds	SI basis unit of time.
+jani	p		4.5.1	year	ir	/nian	an.us	nirne		X1 IEC (xu) X2:* years	
+qrau	p		4.5.1	hour	aur	|siau/qr	hora	jorta	tem	X1 IEC (xu) X2:* hours	
+jeme	p		4.5.1	month	m#nt	!ue	mens.ys	mensa		X1 IEC (xu) X2:* months	
+tyny	p		4.5.1	minute	myn#t	-f#n	punkt.um	minta		X1 IEC (xu) X2:* minutes	
+vdia	p		4.5.1	day	dai	-tian	di.es	denli		X1 IEC (xu) X2:* days	
+xbai	p		4.5.1	week	uik	|li!bai		likta		X1 IEC (xu) X2:* weeks	
+452	t		4.5.2	Units of Other Dimensions	-	-	-			X1: is in the equivalence class of value (xu) X2	
+dini	p		4.5.2	radian,angle	radian	-	-			X1 IEC (xu) X2:* times one radian of angle	1/2pi of a circle.
+ful	r		4.5.2	quantity,ful	ful	|man		kanli	kun	X1 IEC value (xu) X3 times the capacity of container (xi) X2*	As in spoonful.
+cmol	p		4.5.2	mole	mol	-		molro*		X1 IEC (xu) X2:* moles	CGS and (apparently) SI basis unit of amount of material, 6.02E23 atoms or molecules.
+gvyn	p		4.5.2	kelvin,degree	kelvyn	-	-	kelvo*		X1 IEC (xu) X2:* degrees Kelvin	SI basis unit of temperature.
+dean	p		4.5.2	candela	kandela	-	-	cando*		X1 IEC (xu) X2:* candela	SI basis unit of luminosity.
+kyam	p		4.5.2	kilogram	kylogram	-cian!k#	-	kigra		X1 IEC (xu) X2:* kilograms	SI basis unit of mass.  Not compound (kilo-gram) in \guaspi.
+stir	p		4.5.2	steradian	stiraidi#n	-		stero*		X1 IEC (xu) X2:* times one steradian of solid angle	1/4pi of a sphere.
+vdei	p		4.5.2	degree	degri	|jiau!du		dugri		X1 IEC (xu) X2:* times one degree of angle	1/360 of a circle.
+dmem	p		4.5.2	meter	mitr	-guw|c#	dekempeda	metro		X1 IEC (xu) X2:* meter	SI basis unit of length.
+gram	p		4.5.2	gram	gram	-	-	gramo		X1 IEC (xu) X2:* grams	CGS basis unit for mass.
+cni	r		4.5.2,4.7.3	money,piece,dollar	m#ni	/cian	num.us	pesra		X1 IEC (xu) X2:* basis money units of culture X3	You may attach the native money word by metaphor.
+460	t		4.6.0	Categories of Humans and Others	-	-	-				
+461	t		4.6.1	Reproductive and Family Status	-	-	-				
+cil	r	14	4.6.1	child	cild	/hai.-dz	puer			X1 is a child of parent X2	Human only.
+dvyr	p		4.6.1	man	man	/nan/ren	vyr	mrenu		X1 is a male human	
+fmy	r		4.6.1	female	fimail	-tz	femyna	femdi		X1 is a female of species X2*	
+gnue	p		4.6.1	girl	grl	|nu.-dz	puela	nirli		X1 is a girl of parents X2	Female human child.
+pso	q		4.6.1	person	prs#n	/ren	homo	pernu		X1 is a person	Not necessarily human.
+cfn	q		4.6.1	woman	u#m#n	|nu/ren	femyna	fumna		X1 is a female human	
+vyl	r		4.6.1	male	mail	-guw	vyryl.ys	mendi		X1 is a male of species X2*	
+vdm	q		4.6.1	human	hiumn	/ren	homo	humni		X1 is a human	
+vboi	p		4.6.1	boy	boi	/nan/hai	puer	botci		X1 is a boy of parents X2	Male human child.
+bew	r		4.6.1,4.6.2	adult	#d#lt	/qew/ren	pubes		bia	X1 is an adult	Any species.
+bia	r		4.6.1,4.6.2	baby	baibi	-iw/hai	infans	cinta	bew	X1 is a baby of parents X2	Any species.
+tfir	p		4.6.1,4.6.2	embryo,fetus	fit#s	-tai/r	fet.us	tarbi*		X1 is a fetus of parents X2	Any species.
+462	t		4.6.2	Family Relations	-	-	-				Of all areas where \guaspi\ is culturally biased, the family relations are the most blatant.
+cfyl	p		4.6.2	son	s#n	/er.-dz	fyly.us	sunho		Male X1: is the son of parents X2	X2 is any sex, may include both parents.
+fter	p		4.6.2	father	fatr	!fu	pater	farfu		Male X1: is the father of offspring X2 by female mother X3	
+trer	p		4.6.2	brother	brotr	-siuw!di	frater	brudi		Male X1: is a brother of sibling X2 by parents X3	
+term	p		4.6.2	mother	m#tr	|mu-cin	mater	matma		Female X1: is the mother of offspring X2 by male father X3	
+qwow	p		4.6.2	sibling	syblyw	-qow!di|jie!mei				X1: is a sibling of X2: by parents X3	
+soro	p		4.6.2	sister	systr	|jie-jie	soror	sorme		Female X1: is a sister of sibling X2 by parents X3	
+drya	p		4.6.2	daughter	datr	|nu/er	filya	detra		Female X1: is a daughter of parents X2	X2 is any sex, may include both parents.
+463	t		4.6.3	Ordinary Professions	-	-	-				
+jror	p		4.6.3	warrior	uarior	!jan!qr	myl.es	bilca		X1 is a warrior of nation X2	
+skri	p		4.6.3	secretary	sekr#teri	-qu!ji	skribu	mukri		X1 is a secretary of bureaucrat X2	
+dmyl	p		4.6.3	soldier	soldir	-biw	myl.es	solda		X1 is a soldier of nation X2	Land warrior.
+stue	p		4.6.3	student	student	/sue-qew	dyskypul.us	stude		X1 is a student at school X2 studying skill (xo-vo) X3+1	
+pliw	p		4.6.3,4.7.4	police	polis	|jiw/ca	aedyl.es	pulji*		X1 is a policeman of organization X2	X2 is the unit protected, e.g. city, state.  Includes private security forces.
+plma	p		4.6.3,4.7.4	diplomat,consul	dyplamat	|liw!shr	legat.us	konsu		X1 is a diplomat of nation X2 in place X3	
+464	t		4.6.4	Other Professions	-	-	-				
+fuiu	p		4.6.4	deputy,vice	depiuti	!fu	legat.us	vipsi*	juou	X1 is a deputy to chief X2*	X1 has X2's authority when X2 isn't there.
+ken	r		4.6.4	captain	kapten	|jaw	prynkeps	kapta		X1 is the captain of team or crew (xy) X2s	Includes ship captains.
+juou	p		4.6.4	assistant	asystant	!ju|qou	adyutor	helba	fuiu,bwu	X1 is an assistant to chief X2*	X1 cannot do X2's job alone.
+vdem	p		4.6.4	god	gad	/s#n	de.us	gandi		X1 is a god responsible for function (vo) X2+1	|tue for the culture.
+470	t		4.7.0	Human Society	-	-	-				
+471	t		4.7.1	Culture	-	-	-				
+dmo	r		4.7.1	moral,rule	mor#l	!dau/de!liu	mor.es	marde*	gul	Rule (bi) X1@ requires behavior (vo) X2+ in moral system or religion X3	X2 includes obligee.
+fai	r		4.7.1	may,entitle	mai	|ke|i	fas	oe	cim	X1 is entitled to do activity (vo) X2+1 because of rule (vo) X3+@	
+gul	r		4.7.1	must,rule,oblige,require,imperative	rul	!guei/dz#	leks	rulni	fyn,qre,cim,dmo,fta,zno,jrm	Actor X1 must do activity (vo) X2+1 by rule (bi) X3@ promulgated by authority X4	Use -qre for scientific rules.
+spi	q		4.7.1	culture,person,people	pipl	/min	kivys	logli@	zgn	X1 is the local culture containing people (xu) X2	The usual self-referential word: only -xa -zu -spi are people!
+try	r		4.7.1	tradition	tr#dyq#n	/cuan|tuw	memorya	tadnu*		(vo) X1 is a tradition of culture X2	
+tue	r		4.7.1	culture	k#ltiur	/uen!hua				X1 is a culture supported by people X2 consisting of behaviors (vo) X3+2	
+472	t		4.7.2	Business	-	-	-				
+qur	r		4.7.2	insure,peril,premium	ynqur	|bau|sian		curdi		X1 insures client X2 against peril (vo) X3+2 for premium (xu) X4	X2 pays X4 to X1.  X4 is usually money per time.
+ski	q		4.7.2	company	kumpani	-gow-sz	sokietas	kompi		X1 is a company for activity (vo) X2+1 chartered by authority X3	
+dia	r		4.7.2,2.4.4	trade,exchange,barter	traid	!diau!huan	permut.yo	batmi	ven,din	X1 trades goods X2* with other trader X3 in exchange for goods X4	For barter; use -ven for selling for money.
+frw	r		4.7.2,2.4.4	offer,price	afr	!swu	of.ere	tifru		X1 offers goods X2 to buyer X3 for price or exchange X4	Also use for non-exchange offers, e.g. ``he offered her some grapes''.
+473	t		4.7.3	Finance and Money	-	-	-				
+cenu	p		4.7.3	coin,bill,money	koyn	/tuw/cien	num.us	cmeni		X1 is a coin or bill IEC denomination (xu) X2 issued by government X3	Use -cenu -tlme for coin, -cenu -crar for bill.
+cia	r		4.7.3	owe	o	!cian	deb.ere	djeta	jen,kre	X1 owes money (xu) X2 to lender X3 for or secured by asset X4	X2 is typically money but doesn't have to be.
+jen	r		4.7.3	loan,lend,rent,interest	lend	!jie-cu	faener.ary		cia,kre	X1 lends goods X2 to borrower X3 for IEC rent (xu) X4	Includes renting, and no-fee lending.  If X2 is repeated (e.g. money), X4 is money per X2 unit, usually also per time.
+jrn	r		4.7.3	earn	rn	!juan/qian	mer.ere	jurna		X1 earns wages (xu) X2 for work (vo) X3+1	
+kre	r		4.7.3	credit	kredyt	!jie!dai	kred.ere	kredi	cia,tew,jen	X1 gives amount of credit (xu) X3 to borrower X2 for interest (xu) X4	Credit is a potential money loan.
+plr	r		4.7.3	profit	prafyt	!li!i	lukr.um	prali		X1 is the profit to entrepreneur X2 from transaction (vo) X3	No case merge or compounding for X3.
+pra	r		4.7.3	price	prais	!jia/cian	prety.um	prati	sol	X1 IEC the price of goods X2* to buyer X3	Needs explicit -vo X2 for a service.
+sol	r		4.7.3	pay	pai	!fu	solv.ere	petci	pra	X1 gives payment (xu) X2 to vendor X3 for goods or services X4	
+474	t		4.7.4	Government	-	-	-				
+fyn	r		4.7.4	obligation	oblygaqn	|ben!fen	ofyky.um	lilfa	gul	X1 has a legal obligation to do activity (vo) X2+1	|gul for the rule and the authority or agency.
+zina	p		4.7.4	nation,citizen	naiqn	/min/dzu	kyvytas	poldi		X1 is a nation or state with citizens (xy) X2s	
+jimi	p		4.7.4	army	armi	!lu-ji#n	ekserkit.us	narmi		X1 is an army of nation X2	
+vei	r		4.7.4	tax	taks	!quei	vektigal	cteki		X1 is taxed for activity (vo) X2+1 by agency X3 at rate (xu) X4	For tax on things: X2 is -ziu X or -bou X.  |pa for the amount.
+kei	r		4.7.4,4.7.1	crime	kraim	!dzuei	skel.us	tsime		(vo) X1+ is a crime	|gul for the law, |tue for the culture.

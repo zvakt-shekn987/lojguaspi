@@ -1,0 +1,2616 @@
+	Class	Rank	Thes	Xref	Word	Loglan	Loglan_n	Lojban	Lojban_sense	glossword_1	Engl
+1568	t		0.0.0		000						Structure Words
+1569	t		0.1.0		010						Morphology, Cases and Organization
+1570	t		0.1.1		011						Grammar and Transformations
+2059	S		0.1.1	-	fa	-					cancel,that~is
+2067	S	30.0	0.1.1	fy,tla,stl	fe	.e					and,or,conjunction
+1571	S	43.0	0.1.1		fi						upjump
+2060	S		0.1.1	-	fl	-					begin
+1572	S		0.1.1,0.2.1	qo,fw	fn						foreign,metaphor
+1573	S		0.1.1	qo	fo						foreign
+1574	S		0.1.1		fr						end
+2221	S		0.1.1		fu	gu					jump
+2068	S	13.0	0.1.1	fe,tla,stl	fy	.e					and
+1575	S	33.0	0.1.1	qu,fo	qo						foreign~name
+1576	t		0.1.2		012						Conversions
+2212	S	21.0	0.1.2		za	fu					3rd~1st
+2278	S		0.1.2		ze	ju					4th~1st
+2251	S		0.1.2		zi	hu					5th~1st
+2061	S		0.1.2		zl	-					4th~2nd
+2213	S		0.1.2		zm	fu					1st~3rd
+1577	S		0.1.2		zo						1st~1st
+2062	S		0.1.2		zr	-					3rd~2nd
+2406	S	89.0	0.1.2		zu	nu					2nd~1st
+2063	S		0.1.2		zy	-					5th~2nd
+1578	t		0.1.3		013						Caselinks
+2450	S	35.0	0.1.3		sa	pui					3rd~link
+2453	S		0.1.3		se	puo					4th~link
+2455	S		0.1.3		si	puu					5th~link
+2445	S		0.1.3		so	pua					1st~link
+2064	S		0.1.3		sr	-					fence
+2449	S		0.1.3		su	pue					2nd~link
+1579	t		0.2.0		020						Prefixes
+1580	t		0.2.1		021						Link Words for Clauses and Sentences
+2612	S	29.0	0.2.1		:a	zia					then
+2072	S	26.0	0.2.1		:e	.ice					and
+2069	S	259.0	0.2.1		:i	.i					start,period
+1581	S		0.2.1		:l						end
+2070	S	24.0	0.2.1		:o	.i					conjunction
+2071	S		0.2.1		:u	.i					follow-on
+1582	S		0.2.1	qo,fn	fw						metaphor
+2281	S		0.2.1,1.5.5		va	juo					which,subordinate,attitude
+2282	S		0.2.1		ve	juo					which,subordinate
+2283	S	14.0	0.2.1,1.5.5		vi	juo					discursive,subordinate
+2439	S	23.0	0.2.1	vn	vo	po					to,infinitive
+2284	S	11.0	0.2.1		vu	juo					which,subordinate
+1583	t		0.2.2		022						Articles
+1584	S		0.2.2	qo	qu						phrase~name
+1585	S		0.2.2		vy						each
+1586	S		0.2.2		vl						independent
+1587	S		0.2.2		vr						inter~alia,each~other,reflexive
+1588	S		0.2.2	vo	vn						argument
+2341	S	11.0	0.2.2		xa	lea					all
+2340	S		0.2.2		xe	le					the
+2352	S	17.0	0.2.2		xi	loe					typical,mostly
+1589	S		0.2.2		xn						none,nothing,nobody
+2351	S	28.0	0.2.2		xo	lo					some,any,a
+1590	S		0.2.2		xr						typical*
+2358	S		0.2.2		xu	lua					all*
+1591	S		0.2.2		xw						some*,any,a
+2359	S		0.2.2		xy	lue					the*
+1592	t		0.2.3		023						Quotations
+2357	S		0.2.3		ba	lu					quote~endmark
+2344	S		0.2.3		be	li					quote
+1593	S		0.2.3		bi						quote
+2332	S		0.2.3		bn	lae					reference
+1594	S		0.2.3		bo						quote
+2346	S		0.2.3		br	lie					quote
+2348	S		0.2.3		bu	liu					quote
+1595	t		0.2.4		024						Names and Modal Cases
+1596	S	31.0	0.2.4		qa						modal~pop
+1597	S	28.0	0.2.4	qy,qi	qe						modal~save
+1598	S	14.0	0.2.4	qe,qy	qi						modal~new
+1599	S	55.0	0.2.4	qr	ql						dialogue
+1600	S		0.2.4	ql	qr						modal~swap
+1601	S		0.2.4	qe,qi	qy						modal~test
+1602	t		0.2.5		025						Mood Markers
+1603	S		0.2.5	tri	ga						performative
+1604	S		0.2.5	go,qtr,qkr,po,dve	ge						affirm,factual,real,yes
+1605	S		0.2.5		gi						potential
+1606	S		0.2.5	poa	gu						hypothesis,subjunctive
+2108	S	17.0	0.2.5,1.5.4	gr,ver	gl	bufpo					non-,negative,not
+1607	S		0.2.5,1.5.4	ge,tso,po	go						not,unreal,no
+2109	S	18.0	0.2.5,1.5.4	gl,ver	gr	bufpo					un-,opposite,negative,not
+1608	t		0.3.0		030						Pronouns
+1609	t		0.3.1		031						Same Phrase
+1610	P		0.3.1		zdma						3rd~same
+1611	P		0.3.1		zdme						4th~same
+1612	P		0.3.1		zdmi						5th~same
+1613	P		0.3.1		zdml						previous
+1614	P		0.3.1		zdmo						1st~same
+1615	P		0.3.1		zdmu						2nd~same
+1616	P		0.3.1		zdmy						sentence~same
+1617	t		0.3.2		032						Restricted Phrase
+1618	P		0.3.2		xdra						3rd~restricted
+1619	P		0.3.2		xdre						4th~restricted
+1620	P		0.3.2		xdri						5th~restricted
+1621	P		0.3.2		xdro						1st~restricted
+1622	P		0.3.2		xdru						2nd~restricted
+1623	P		0.3.2		xdry						sentence~restricted
+1624	t		0.3.3		033						Enclosing Main-Level Sentence
+1625	P		0.3.3		xgna						3rd~main
+1626	P		0.3.3		xgne						4th~main
+1627	P		0.3.3		xgni						5th~main
+1628	P		0.3.3	xim	xgnl						discourse,sequel,title
+1629	P		0.3.3		xgno						1st~main
+1630	P		0.3.3		xgnu						2nd~main
+1631	P		0.3.3		xgny						sentence~main
+1632	t		0.3.4		034						Previous Main-Level Sentence
+1633	P		0.3.4		zgla						3rd~previous
+1634	P		0.3.4		zgle						4th~previous
+1635	P		0.3.4		zgli						5th~previous
+1636	P		0.3.4		zgln						discourse
+1637	P		0.3.4		zglo						1st~previous
+1638	P		0.3.4		zglr						event
+1639	P		0.3.4		zglu						2nd~previous
+1640	P	24.0	0.3.4		zgly						sentence~previous
+1641	t		0.3.5		035						Sentence to which Replies are Directed
+1642	P		0.3.5		vgra						3rd~reply
+1643	P		0.3.5		vgre						4th~reply
+1644	P		0.3.5		vgri						5th~reply
+1645	P		0.3.5		vgro						1st~reply
+1646	P		0.3.5		vgru						2nd~reply
+1647	P	15.0	0.3.5		vgry						sentence~reply
+1648	t		0.3.6		036						Personal Pronouns
+1649	S		0.3.6		ja						imperative,lets
+1650	S		0.3.6		je						we
+1651	S	132.0	0.3.6		ji						i,me,speaker
+1652	S		0.3.6		jl						something,somebody
+1653	S		0.3.6		jm						that
+1654	S		0.3.6		jn						now,present
+1655	S	48.0	0.3.6		jo						imperative,you
+1656	S		0.3.6	jir	jr						place,here
+1657	S	77.0	0.3.6		ju						you
+1658	S	20.0	0.3.6		jw						this
+1659	S	10.0	0.3.6		jy						which,something
+1660	t		0.3.7		037						Question Pronouns
+1661	S		0.3.7		pu						what,who
+1662	S		0.3.7		py						what
+2225	S		0.3.7,0.2.2		pr	ha					which
+1663	S	17.0	0.3.7,0.2.5	ge,go	po						is~it
+2243	S		0.3.7,0.4.2		pa	ho					how~many
+1664	t		0.3.8		038						Assignable Variables
+2158	S		0.3.8,0.4.1		da	da					variable~d
+2168	S		0.3.8,0.4.1		de	de					variable~e
+1665	S		0.3.8,0.4.1		di						variable~f
+2182	S	179.0	0.3.8,0.4.1		do	do					variable~b
+2187	S		0.3.8,0.4.1		du	du					variable~c
+2173	S		0.3.8,0.4.1		dy	di					variable~a
+1666	t		0.4.0		040						Structure Words with Meaning
+1667	t		0.4.1		041						Digits
+2562	S		0.4.1		ca	te					three
+2205	S		0.4.1		ce	fo					four
+2198	S		0.4.1		ci	fe					five
+1668	S		0.4.1		cn						E-
+2396	S	25.0	0.4.1		co	ne					one
+2567	S		0.4.1		cu	to					two
+2434	S		0.4.1	-	cw	pi					decimal,point
+2400	S		0.4.1		cy	ni					zero
+2594	S		0.4.1		ka	vo					eight
+2582	S		0.4.1		ke	ve					nine
+1669	S		0.4.1	vyn	kl						minus
+1670	S		0.4.1		kn						E+
+2520	S		0.4.1		ko	so					six
+2496	S		0.4.1		ku	se					seven
+1671	t		0.4.2		042						Quasi-Digits
+2502	S		0.4.2		ta	si					less
+2503	S		0.4.2		te	si					less~equal
+2482	S		0.4.2		ti	sa					about
+2464	S		0.4.2	pql	tm	ri					few
+2542	S		0.4.2		to	su					more~equal
+2465	S		0.4.2		tr	ri					ordinal
+2543	S		0.4.2		tu	su					more
+2476	S		0.4.2	fto	tw	ro					many
+2467	S		0.4.2,1.5.5	bny	tl	ria					ordinal,next
+1672	t		0.5.0		050						Letterals
+1673	P		0.5.1		#vla						#
+1674	t		0.5.1		051						Roman Lower Case Alphabet
+1675	P		0.5.1		:zla						:
+1676	P		0.5.1		bxla						a
+1677	P		0.5.1		bxle						e
+1678	P		0.5.1		bxli						i
+1679	P		0.5.1		bxlm						m
+1680	P		0.5.1		bxln						n
+1681	P		0.5.1		bxlo						o
+1682	P		0.5.1		bxlr						r
+1683	P		0.5.1		bxlu						u
+1684	P		0.5.1		bxlw						w
+1685	P		0.5.1		bxly						y
+1686	P		0.5.1		bxrl						l
+1687	P		0.5.1		bzla						b
+1688	P		0.5.1		cfla						c
+1689	P		0.5.1		dvla						d
+1690	P		0.5.1		fkla						h
+1691	P		0.5.1		fsla						f
+1692	P		0.5.1		gvla						g
+1693	P		0.5.1		jvla						j
+1694	P		0.5.1		kfla						k
+1695	P		0.5.1		psla						p
+1696	P		0.5.1		qfla						q
+1697	P		0.5.1		sfla						s
+1698	P		0.5.1		tfla						t
+1699	P		0.5.1		vzla						v
+1700	P		0.5.1		xvla						x
+1701	P		0.5.1		zvla						z
+1702	t		0.5.2		052						Roman Upper Case Alphabet
+1703	P		0.5.2		bzle						B
+1704	P		0.5.2		cfle						C
+1705	P		0.5.2		dvle						D
+1706	P		0.5.2		fkle						H
+1707	P		0.5.2		fsle						F
+1708	P		0.5.2		gvle						G
+1709	P		0.5.2		jvle						J
+1710	P		0.5.2		kfle						K
+1711	P		0.5.2		psle						P
+1712	P		0.5.2		qfle						Q
+1713	P		0.5.2		sfle						S
+1714	P		0.5.2		tfle						T
+1715	P		0.5.2		vzle						V
+1716	P		0.5.2		xbla						A
+1717	P		0.5.2		xble						E
+1718	P		0.5.2		xbli						I
+1719	P		0.5.2		xblm						M
+1720	P		0.5.2		xbln						N
+1721	P		0.5.2		xblo						O
+1722	P		0.5.2		xblr						R
+1723	P		0.5.2		xblu						U
+1724	P		0.5.2		xblw						W
+1725	P		0.5.2		xbly						Y
+1726	P		0.5.2		xbrl						L
+1727	P		0.5.2		xvle						X
+1728	P		0.5.2		zvle						Z
+1729	t		0.5.3		053						Greek Lower Case Alphabet
+1730	P		0.5.3		:zly						breath
+1731	P		0.5.3		bzly						beta
+1732	P		0.5.3		cfly						psi
+1733	P		0.5.3		dvly						delta
+1734	P		0.5.3		fkly						chi
+1735	P		0.5.3		fsly						phi
+1736	P		0.5.3		gvly						gamma
+1737	P		0.5.3		kfly						kappa
+1738	P		0.5.3		psly						pi
+1739	P		0.5.3		qfly						theta
+1740	P		0.5.3		sfly						sigma
+1741	P		0.5.3		tfly						tau
+1742	P		0.5.3		vxla						alpha
+1743	P		0.5.3		vxle						epsilon
+1744	P		0.5.3		vxli						iota
+1745	P		0.5.3		vxlm						mu
+1746	P		0.5.3		vxln						nu
+1747	P		0.5.3		vxlo						omicron
+1748	P		0.5.3		vxlr						rho
+1749	P		0.5.3		vxlu						upsilon
+1750	P		0.5.3		vxlw						omega
+1751	P		0.5.3		vxly						eta
+1752	P		0.5.3		vxrl						lambda
+1753	P		0.5.3		xvly						xi
+1754	P		0.5.3		zvly						zeta
+1755	t		0.5.4		054						Greek Upper Case Alphabet
+1756	P		0.5.4		bzlo						Beta
+1757	P		0.5.4		cflo						Psi
+1758	P		0.5.4		dvlo						Delta
+1759	P		0.5.4		fklo						Chi
+1760	P		0.5.4		fslo						Phi
+1761	P		0.5.4		gvlo						Gamma
+1762	P		0.5.4		kflo						Kappa
+1763	P		0.5.4		pslo						Pi
+1764	P		0.5.4		qflo						Theta
+1765	P		0.5.4		sflo						Sigma
+1766	P		0.5.4		tflo						Tau
+1767	P		0.5.4		xvlo						Xi
+1768	P		0.5.4		zbla						Alpha
+1769	P		0.5.4		zble						Epsilon
+1770	P		0.5.4		zbli						Iota
+1771	P		0.5.4		zblm						Mu
+1772	P		0.5.4		zbln						Nu
+1773	P		0.5.4		zblo						Omicron
+1774	P		0.5.4		zblr						Rho
+1775	P		0.5.4		zblu						Upsilon
+1776	P		0.5.4		zblw						Omega
+1777	P		0.5.4		zbly						Eta
+1778	P		0.5.4		zbrl						Lambda
+1779	P		0.5.4		zvlo						Zeta
+1780	t		1.0.0		100						Relations
+1781	t		1.1.0		110						Abstract Relations
+1782	t		1.1.1		111						Abstract Comparison of Similar Items
+2076	r		1.1.1		bin	bancu	*				beyond
+2293	r		1.1.1		cao	kalsa	*				chaos,disorder
+2316	r		1.1.1	sur	pia	kopca					copy,original,prototype
+421	r		1.1.1	dem,xim	qaw	ciktu		dunli		equal	equal
+744	r		1.1.1	pia,plm,qkm,tfr	sur	genza		krefu		recur	repeat,recur,again,prototype
+2084	r		1.1.1		viy	basti	*				substitute,replace
+1559	r	11.0	1.1.1,1.1.7		gre	mordu		zmadu		more	exceed,more,less
+1783	r		1.1.1,1.5.4	vri,vry	fay						reverse,opposite
+2110	r		1.1.1,1.5.4	gr,sra	ver	bufpo					opposite
+2196	r		1.1.1,1.5.4	fau,vry,fay	vri	fanve					reverse
+480	r	16.0	1.1.1,1.5.5		bwy	retca		frica		differ	differ
+1202	r		1.1.1,1.5.5	xor	smy	clika		simsa		similar	similar,like
+2294	r		1.1.1,2.3.7		par	kambi					compare
+1784	r		1.1.1,3.7.4	smy	slr						similar,scale,congruent
+2325	r		1.1.1,4.4.6,1.5.6	qin,skam	gna	kunci					relate,predicate
+1785	t		1.1.2		112						Sets
+1786	r		1.1.2		bem						subset
+891	r		1.1.2	dom,qaw	dem	samto		mintu		same	same
+520	q		1.1.2	sto,diu	gvu	grupa		girzu	1	group	group,set
+724	q		1.1.2	sto	vge	klesi		klesi		class	class,set
+1787	r		1.1.2	cra	sew						intersection
+2500	q		1.1.2	vge,vdr,tla,sty,gvu	sto	setci					set
+1788	q		1.1.2	sty,tla	stl						list
+1050	q		1.1.2	stl,sto	sty	lista		porsi		sequence	list,sort,order
+1789	r		1.1.2		tei						except
+1790	r		1.1.2	sto,stl,fy	tla						set
+2511	q		1.1.2	cin,fwa,brm,gme	tsy	sisto					system
+1791	r		1.1.2		vae						equivalence
+1792	r		1.1.2	xiw,zny	vlu						exclusive~or,alternation
+1793	r		1.1.2	vlu,sew	xiw						iff,if-only-if,equivalent
+1794	r		1.1.2		xun						union,or
+1795	r		1.1.2	sny,klu	zny						infer,imply
+288	q		1.1.2	sto,zdi	vdr	djori		cmima		member	member
+2404	r		1.1.2,1.5.4	dem,ple	dom	notbi					none
+1796	r		1.1.2,1.5.4	dom	ple						complement
+785	q		1.1.2,4.6.2		kfa	famji		lanzu		family	family
+105	q		1.1.2,4.6.3		xde	bendu		bende		band	orchestra
+1797	r		1.1.2,4.6.4	gvu	diu						team
+684	q		1.1.2,4.7.4		kqy	kamti		kamni		committee	committee
+1798	t		1.1.3		113						Parts and Members of Sets
+1799	r		1.1.3	fni,xyn	bor						boundary,edge,border,end
+2421	r		1.1.3	gme,tsy	brm	parti					part,system
+897	r		1.1.3	zar	dmy	miksa		mixre		mixture	mixture
+1277	r		1.1.3	brm,tsy,qno	gme	pisku		spisa		piece	piece
+388	r		1.1.3		gon	lokti		diklo		local	local
+1301	r		1.1.3		pey	spebi		steci		particular	special
+2466	q		1.1.3	vdu,pql	pqu	ri					few
+2133	r		1.1.3		sia	citlu					detail
+2416	r		1.1.3		sli	panle	*				slice
+2461	q		1.1.3	pqu,fto	vdu	re					many
+898	r		1.1.3	dmy	zar	miksa		mixre		mixture	mixture,medley
+1083	r		1.1.3,1.2.5		sym	cefli		ralju		principal	chief,highest,most,extreme
+2472	r		1.1.3,1.3.3		zer	rirci	*				rare,unusual
+741	r		1.1.3,3.7.4	fne,tl,sym	bny	satci		krasi		source	first,begin,next,least
+2193	r		1.1.3,3.7.4	bny,sym	fne	fando					last,end,previous,most
+767	r		1.1.3,3.7.4	biar,bor	fni	ranjo		kuspe		range	range
+557	r		1.1.3,4.1.6		dor	durna		jadni		adorn	decoration,adorn
+923	r		1.1.3,4.4.5,1.5.1	sur,bya	plm	mipli		mupli		example	example,illustrate
+1800	t		1.1.4		114						Objective Relations of Persons
+2276	r		1.1.4	twa,cra	jiy	jmite					encounter,meet
+329	q		1.1.4	twa,ftr	qcy	ferci		cuntu		affair	affair
+2426	r		1.1.4,1.5.1	bou,pry,kio	zey	pe					relevant,possess,my,pertinent
+2138	r		1.1.4,2.1.4		bai	clite	*				polite
+2441	r		1.1.4,2.1.6,4.7.1	toa	per	porli					power
+2335	r		1.1.4,2.3.5		gly	lanli	*				analyse,conclusion
+1276	r		1.1.4,4.6.2		jym	merji		speni		married	spouse,marry
+1048	r		1.1.4,4.7.1	zey,kio	bou	ponsu		ponse		possess	own
+1801	t		1.1.5		115						Subjective Relations of Persons
+1005	r		1.1.5	cmi	fre	fremi		pendo		friend	friend
+970	r		1.1.5		jul	nutra		nutli		neutral	neutral,struggle
+987	r		1.1.5,1.2.1	cmi	pin	pismi		panpi		peace	peace
+143	r		1.1.5,2.1.7	pin,fre	cmi	nemdi		bradi		enemy	enemy,struggle
+240	r		1.1.5,2.3.6	kre	tew	treci		cinri		interesting	interest
+2331	r		1.1.5,2.5.1		fri	lacri	*				rely,depend
+1802	t		1.1.6		116						Relations of Activities
+2207	r		1.1.6	fma,zia,gul,qre,tri	jrm	forma					formal
+2117	q		1.1.6	kau,qun	psm	canse					random,accident
+245	r		1.1.6	fta,pyn,sen,vju	qne	pruci		cipra		test	proxy,test,valid
+2095	q		1.1.6	bal,pwo,zba	spo	blicu					possible
+2096	q		1.1.6	bal,spo	zba	blicu					likely,probable
+1316	r		1.1.6,1.3.6,1.4.4	jir	qlo	sitfa		stuzi		site	location,place
+1803	q		1.1.6,1.5.2	qre,gul,qne	fta						standard,rule
+2208	r		1.1.6,1.5.2,1.5.6	fma,jrm	zia	forma					manner,way
+774	r		1.1.6,1.5.3	spo,zba	bal	dakli		lakne		probable	likely,probable,consequence
+1116	r	11.0	1.1.6,1.5.3	qma,kmo,sny,psm	kau	ckozu		rinka		cause	cause,consequence
+920	r		1.1.6,1.5.3	kau	kmo	modvi		mukti		motive	motivation,motive
+2613	r		1.1.6,1.5.3		syl	zukte	*				purpose,act
+749	r	8.0	1.1.6,1.5.3		zni	raznu		krinu		reason	reason,because
+1062	q		1.1.6,2.4.8	sur	pse	prase		pruce		course	process,stage
+445	r		1.1.6,3.4.3,1.5.6,4.4.6	gna,tua,dlmo	qin	vetci		fasnu		event	event,argument
+2576	q		1.1.6,3.7.4	dve,sfa,go	tso	tsero					error
+1164	r		1.1.6,3.7.4,1.5.3	sno,bni,spo,xen	sar	nerbi		sarcu		necessary	necessary,condition
+87	r		1.1.6,3.7.4,1.5.3	bni,sar,gou,zuy,guo	sno	tsufi		banzu		suffice	sufficient,condition
+1804	r		1.1.6,1.5.3	kaw	qiw						condition,state,status
+951	r		1.1.6,3.7.4,1.5.3	zny,kau	sny	snola		nibli		necessitate	logic,imply,entail
+1805	t		1.1.7		117						Relations about a Quality
+1806	q	14.0	1.1.7	vdu,pql	fto						very,more,such,particularly,fairly
+88	r		1.1.7	sno	guo	tsufi		banzu		suffice	excess
+89	r		1.1.7	sno,zuy	gou	tsufi		banzu		suffice	enough
+2144	r		1.1.7	gou	jmo	cnire					almost,quite,barely
+1807	q	11.0	1.1.7	pqu,fto	pql						only,less,just,somewhat
+1808	q		1.1.7		vju						accurate,precise
+2137	r		1.1.7	kio,xno,fpw	zua	clesi					lack
+90	r		1.1.7	sno,gou	zuy	tsufi		banzu		suffice	insufficient
+2591	q		1.1.7,1.3.2	qkl,kym	gvr	vitci	*				regular,uniform,homogeneous
+2592	q		1.1.7,1.3.2	gvr	qkl	vitci	*				irregular,nonuniform
+1121	q		1.1.7,1.3.2		vdw	vrici	*	rirxe		river	miscellaneous
+2299	r		1.1.7,1.5.6	tme,ful	kun	kanli					degree,quantity,amount
+260	r		1.1.7,1.5.6	qin,gre,sym	tua	katli		ckaji		attribute	quality
+1809	t		1.1.8		118						Miscellaneous Relations
+652	r	11.0	1.1.8	fen	cun	djine		jorne		joined	connect
+2431	r		1.1.8	zey	pry	perti					relevant,pertinent
+2391	q		1.1.8	xue,pon	stm	nable					problem
+2561	r		1.1.8,1.5.6	qiw	kaw	tcini	*				state,status,situation,condition
+2116	r		1.1.8,1.5.6	qka	qno	canli					serving,portion,piece
+2324	r		1.1.8,1.5.6		znu	kumtu					all,common
+2583	q		1.1.8,1.5.6,4.4.6	qyn	cfa	venci					event,occur
+1540	q		1.1.8,3.4.3,3.7.4	qkr,dve	stw	dzabi		zasti		exist	real,exist
+1810	r		1.1.8,4.4.5	smy	xor						metaphor
+2368	r		1.1.8,4.4.6		gne	mapti	*				compatible,fit
+1811	t		1.2.0		120						General Properties  
+1812	t		1.2.1		121						Noncomparative Properties
+1279	r		1.2.1	bro	brn	broda		spofu		broken	broken
+680	r		1.2.1	klo	dae	kapni		kalri		open	open
+1448	q		1.2.1		gve	vendu		vindu		poison	poison
+2312	r		1.2.1	tao,dae	klo	klogu					close
+1216	r		1.2.1	bly	pro	prizi		sivni		private	private
+2124	r		1.3.5	ksy	qum	cetlo					wet
+2310	r		1.2.1	sar,sir	xen	klina	*				clear
+627	r		1.2.1,2.1.3	kme	xym	vaksi		jinku		vaccine	immune,prevent,disease,fault,vaccine
+913	q		1.2.1,2.4.1		qtu	morto		morsi		dead	dead
+1813	t		1.2.2		122						Properties of Perfection
+2454	q		1.2.2	scu	fpe	purfe					perfect
+921	q		1.2.2	fpe	scu	kapli		mulno		complete	complete
+1814	t		1.2.3		123						How an Activity is Done
+1135	r		1.2.3	vaw	fru	fibru		ruble		weak	weak
+2339	r		1.2.3		gla	lazni	*				lazy
+1815	r		1.2.3	vra,kar	gli						care
+2201	r		1.2.3	ksa,tul,smi	ker	fenki	*				crazy,mad,insane
+2288	r		1.2.3		klm	juxre	*				clumsy
+937	r		1.2.3	kyl	kly	nardu		nandu		difficult	difficult,hard
+1327	r		1.2.3	slo	kua	kukra		sutra		fast	fast,quick
+482	r		1.2.3	kly	kyl	fasru		frili		easy	easy
+858	r		1.2.3	kua	slo	slano		masno		slow	slow
+1058	r		1.2.3	ker,pew,tul	smi	sadji		prije		wise	wise
+103	r		1.2.3	ker,smi	tul	bunbo		bebna		foolish	fool,dumb,stupid
+2210	r		1.2.3	fru	vaw	fotli					strong
+1460	r		1.2.3	zen	vme	valna		vlile		violent	violent
+663	r		1.2.3	gli	vra	srisu		junri		serious	serious,care
+884	r		1.2.3	vme	zen	mildo		milxe		mild	gentle
+894	r		1.2.3,2.1.4		fmu	famva		misno		famous	famous,fan
+892	r		1.2.3,2.1.4	bzo	saw	smike		mipri		secret	hide,secret
+1354	r		1.2.3,2.5.2		fei	tarle		tatpi		tired	tired
+1816	t		1.2.4		124						Opinions and Emotional Properties
+540	r		1.2.4	pro	bly	publi		gubni		public	public
+398	q		1.2.4	val	spe	dipri		dirba		dear	precious
+870	q		1.2.4		fpl	bilti		melbi		beautiful	beautiful
+2313	q		1.2.4		kfo	komfu					comfortable
+1479	q		1.2.4	qya,fry	kqn	kamki		xajmi		funny	funny
+2605	q		1.2.4	ker	ksa	xrali	*				sane
+2230	q		1.2.4		ksr	harmo					harmony
+2175	q		1.2.4		ksu	dilko					delicious
+294	q		1.2.4	psw,ksi	psn	cninu		cnino		new	novel,new
+426	q		1.2.4	psn,csn	psw	danri		fadni		ordinary	ordinary
+2581	r		1.2.4	spe,sri	val	vatli					value
+293	q		1.2.4		cfi	nitci		cnici		orderly	neat
+84	q		1.2.4		zgr	grada		banli		great	great
+1817	q		1.2.4,1.5.5	tfn	fpo						unimportant,by~the~way
+256	q		1.2.4,1.5.5	psw,zgn	csn	gutra		cizra		strange	strange
+1427	q		1.2.4,1.5.5	fpo	tfn	djipo		vajni		important	important
+1320	q		1.2.4,1.5.5		tsu	sudna		suksa		sudden	sudden
+2194	q		1.2.4,4.7.1	spi,csn	zgn	fange	*				alien
+1818	t		1.2.5		125						Miscellaneous Properties
+1484	q		1.2.5	stu,vdo	dvn	gudbi		xamgu		fine	good
+1109	q		1.2.5	spu	dvy	fulri		ricfu		rich	wealthy
+1333	q		1.2.5	ksw	bzi	djitu		tagji		snug	tight
+1272	q		1.2.5	stu,vdo,xai	psi	palci	*	spali		polish	evil
+1022	q		1.2.5	dvy	spu	purcu		pindi		poor	poor
+1514	q		1.2.5	dvn,psi	stu	zavlo		xlali		bad	unsuitable,bad
+1485	q		1.2.5	stu	vdo	gudbi		xamgu		fine	good
+1451	q		1.2.5,2.1.3		tfo	briga		virnu		brave	brave
+2065	r		1.2.5,3.6.1	spn	qnr	-					concentrate,dense
+1819	t		1.3.0		130						Objective Properties
+1820	t		1.3.1		131						Size and Shape
+238	q		1.3.1	kqo	bzy	linco		cinla		thin	thin
+298	q		1.3.1		fpn	condi		condi		deep	deep
+572	q		1.3.1		gvn	janro		jarki		narrow	narrow
+2428	r		1.3.1	qku,zdi	jin	penta					point,vertex
+92	q		1.3.1	tfa	kqa	groda		barda		big	big
+1133	q		1.3.1	bzy	kqo	totnu		rotsu		thick	thick
+1395	q		1.3.1		pqo	corta		tordu		short	short
+283	q		1.3.1		spl	cmalo		cmalu		small	small
+501	q		1.3.1		bzu	kubra		ganra		broad	broad
+737	q		1.3.1	psa,fle	vbn	betcu		korcu		bent	bent
+2119	q		1.3.1		xdo	caxno	*				shallow
+2334	q		1.3.1		xgl	langa					long
+715	q		1.3.1,1.3.5	jin	qku	kinku		kinli		sharp	sharp
+1031	q		1.3.1,1.3.7	kqa,deri	tfa	fotpa		plana		plump	large,rotund,fat
+1821	t		1.3.2		132						Other Static Dimensions
+808	q		1.3.2	vga,xgy,vaw,xgm	gvi	latci		linto		lightweight	light
+324	r		1.3.2	gai,vel,toum,fpw	cul	folma		culno		full	full,swollen
+2326	q		1.3.2	cul,zua	fpw	kunti	*				empty
+1405	q		1.3.2	ten	gzy	trati	*	troci		try	taut,tense,strain
+1156	q		1.3.2	skm	psy	sapla		sampu		simple	simple
+2452	q		1.3.2		fcu	punfo					pure
+1822	q		1.3.2	qnr	spn						dense
+1379	q		1.3.2	gvi,vaw,xgy	vga	tidjo		tilju		heavy	heavy
+630	q		1.3.2		vgn	klini		jinsa		clean	clean
+2328	q		1.3.2		zgu	kusti					expensive
+2438	q		1.3.2	psy	skm	pluja	*				complicated
+2228	q		1.3.2,1.3.5	ftm,kly	zdr	hardu					hard
+1153	q		1.3.2,1.4.1		spr	slopu		salpo		slope	steep
+1823	t		1.3.3		133						Dynamic Qualities
+2161	q		1.3.3		fpi	danre	*				pressure
+169	q		1.3.3	sur,xer	tfr	pifno		cafne		frequent	frequent
+271	q		1.3.3	vji	kqe	clado		cladu		loud	loud
+948	q		1.3.3		qci	nerji		nejni		energy	energy
+2233	q		1.3.3	zgy	qky	hatro					hot
+1245	q		1.3.3	kqe	vji	santi		smaji		quiet	quiet
+2469	r		1.3.3	tfr,zai	xer	rilri					periodic,daily,annual,hourly,monthly
+794	q		1.3.3	qky	zgy	kleda		lenku		cold	cold
+2587	q		1.3.3,1.3.5		ksn	viknu	*				viscous
+1824	r		1.3.3,1.3.6	fsn,tia	sau						sound
+1825	t		1.3.4		134						Colors and Appearance
+1826	q		1.3.4	xgm,sfe	fsi						saturated,bright
+1527	q		1.3.4		dvr	redro		xunre		red	red
+1827	q		1.3.4	qta	fci						violet
+135	q		1.3.4		fkl	blanu		blanu		blue	blue
+2105	q		1.3.4		kfu	brona					brown
+725	q		1.3.4		kqi	kliri		klina		clear	clear,transparent
+538	q		1.3.4		qki	grisi		grusi		gray	gray
+1828	q		1.3.4	fci	qta						purple,magenta
+1829	q		1.3.4		sca						cyan
+841	q		1.3.4	xgm,sfe	skr	draka		manku		dark	dark
+1830	q		1.3.4	fsi,skr	sfe						pastel
+133	q		1.3.4		vba	blabi		blabi		white	white
+2356	q		1.3.4		zbo	londa					blond
+942	q		1.3.4		xdw	norji		narju		orange	orange
+1504	q		1.3.4		xge	nigro		xekri		black	black
+312	q		1.3.4		xgi	vegri		crino		green	green
+186	q		1.3.4	skr,fsi	xgm	brili		carmi		intense	brilliant,light,bright
+1001	q		1.3.4		zgl	pelto		pelxu		yellow	yellow
+1220	r		1.3.4,1.3.6		kor	kolro		skari		color	color
+1831	r		1.3.4,1.3.6		sie						look,appearance
+1832	t		1.3.5		135						Texture
+1091	q		1.3.5	zdr	ftm	molro		ranti		soft	soft
+2186	q		1.3.5	qum	ksy	drani					dry
+2517	q		1.3.5	tsr	spy	smupi					smooth
+1064	q		1.3.5	xgy,spwy	tsi	lasti		pruni	2	elastic	spring,elastic
+1136	q		1.3.5	spy,vme	tsr	rofsu		rufsu		rough	rough
+1382	q		1.3.5	tsi	xgy	stifa		tinsa		stiff	stiff
+491	q		1.3.5		zbl	ranta	*	fusra		rotten	soft,malleable
+1833	r		1.3.5,1.3.6	gae,ciw	jra						texture,feel
+1834	t		1.3.6		136						Physical Properties of Objects
+981	r		1.3.6,1.3.7		xel	sutme		panci		odor	odor,smell
+1471	r		1.3.6,1.3.7		zao	gusto		vrusi		taste	flavor,taste
+2241	r		1.3.6,1.4.4,1.5.1	cnu,qlo,jr	jir	hijra					here,location
+2179	r		1.3.6,3.5.6,1.4.4	gyn	swa	ditcu	*				duration,last
+266	r		1.3.6,4.5.2,1.5.6		xnu	skalu		ckilu		scale	unit
+1835	t		1.3.7		137						Biological Properties
+460	q		1.3.7		cfe	ferti		ferti		fertile	fertile
+252	q		1.3.7	xda	fpa	junti		citno		young	young
+492	q		1.3.7	ksi,zbi	fpu	ranta		fusra		rotten	rotten,infest,scavenger
+691	q		1.3.7	zbi	fti	djela		kanro		healthy	healthy
+1443	q		1.3.7	fpu,psn,ste	ksi	frese		vifne		fresh	fresh,undamaged,unused
+2549	q		1.3.7	sil,bzi	ksw	surla	*				relax
+1235	q		1.3.7		qke	sarni		slari		sour	sour
+766	q		1.3.7		zby	kutra		kurki		bitter	bitter
+1229	q		1.3.7	fpa,bir,ste	xda	laldo		slabu	1	familiar	old
+1389	q		1.3.7		xdu	sliti		titla		sweet	sweet
+2127	q		1.3.7,4.6.4		dvi	cilce	*				wild,tame
+1836	t		1.4.0		140						Directional Properties
+1837	t		1.4.1		141						Vertical
+2401	r		1.4.1	qmy	bil	nilca					below,up
+93	r		1.4.1	bryo	for	farka		bargu		arch	arch
+498	r		1.4.1	xyl	gal	ganta		galtu		high	high
+508	r		1.4.1	bil	qmy	tovru		gapru		above	above,down
+2598	q		1.4.1		vjr	vreti					vertical
+2159	r		1.4.1	gal	xyl	damni					low
+1838	t		1.4.2		142						Horizontal
+2403	r		1.4.2	tau	ber	nordi					north
+1839	r		1.4.2	tao	bie						beside
+306	r		1.4.2	zon	fro	frena		crane		front	front
+878	r		1.4.2	cunu,xne,dyn	juw	midju		midju		middle	center,middle
+1404	r		1.4.2	fro	zon	prire		trixe		behind	back
+1307	r		1.4.2	xye	sye	lusta		stici		west	west,deasil
+2548	r		1.4.2	ber	tau	surdi					south
+1060	r		1.4.2	vle	tio	ritco		pritu		right	right
+1564	r		1.4.2	tio	vle	ledzo		zunle		left	left
+1027	q		1.4.2	fsr	xbr	lelpi		pinta		horizontal	horizontal,level
+1313	r		1.4.2	sye	xye	lesta		stuna		east	east,widdershins
+1840	t		1.4.3		143						Adjacency
+1841	r		1.4.3	sew	cra						cross,intersect
+360	r		1.4.3	vny	far	darli		darno		far	far
+2329	r		1.4.3	cul	gai	kuvga					cover
+2321	r		1.4.3	canu	jui	krudi	*				surround
+1184	r		1.4.3	tao	pae	narti		sepli		apart	separate
+974	r		1.4.3		pne	tceru		pagre		pass through	penetrate
+777	r		1.4.3	pae,tmu,klo,bie	tao	nedza		lamji		adjacent	neighbor,contact,touch,close
+2519	r		1.4.3	far	vny	snire					neighbor,near
+580	r		1.4.3	vdr,juw	xne	bitsa		jbini		between	between
+1842	t		1.4.4		144						Time and Miscellaneous
+1078	r		1.4.4		sra	karsa		ragve		across	across
+96	r	12.0	1.4.4	xyn	tai	zvoto		bartu		out	outside,out
+2397	r	8.0	1.4.4,1.1.3	tai,bor	xyn	nenri					inside,interior,in
+165	r	13.0	1.4.4,1.3.6,1.5.1	jir,bir,jro	cnu	nadzo		cabna	1	concurrent	present,now,time
+2422	r	23.0	1.4.4,1.5.1	jro,cnu,xda	bir	pasko					past,early,before
+78	r	21.0	1.4.4,1.5.1	bir,cnu	jro	futci		balvi		future	future,after,late,then
+1843	r		1.4.4,1.5.4	vri	fau						reverse,backwards
+2178	r		1.4.4,2.2.7	qkur	qyr	dirco					direction,vector
+1844	t		1.5.0		150						Words for Organizing the Discourse  
+1845	t		1.5.1		151						Modal Cases, Most Frequently Used
+1846	t		1.5.2		152						Modal Cases, Less Frequently Used
+1847	t		1.5.3		153						Sentence Connectives
+1848	t		1.5.4		154						Negation
+1849	r		1.5.4	vri,fay	vry						reverse,backwards
+1850	t		1.5.5		155						Decorations
+2395	q	18.0	1.5.5		gza	nau					paragraph
+1851	q		1.5.5		qti						thesis
+2458	q		1.5.5		sku	ranpe					conclusion
+1852	t		1.5.6		156						Identity Transformations
+1853	t		2.0.0		200						Activities
+1854	t		2.1.0		210						Abstract Behaviors and Multi-Actor Activities
+1855	t		2.1.1		211						Abstract Behaviors for Compounds
+958	r		2.1.1	daw,sar,sno	bni	cnida		nitcu		need	need
+127	r	25.0	2.1.1	tar,siw	can	cenja		binxo		become	change,become
+885	r		2.1.1	pli,kmi,zno	dwl	korji		minde		command	order,command
+1358	r		2.1.1	tue,tiu	fwu	kusmo		tcaci		custom	custom,habit
+2609	r		2.1.1	tiu,zai	por	zasni	*				temporary,transient
+677	r		2.1.1	juy,spo	pwo	kanmo		kakne		able	capable
+471	r		2.1.1	flr	qai	falba		fliba		fail	fail
+1544	r	45.0	2.1.1	kau,dma	qma	madzo		zbasu	1	build	make,transitive
+1856	r		2.1.1	tiw,can	tar						start
+745	r		2.1.1	can	til	genza		krefu		recur	revert
+1295	r		2.1.1	por,fwu,zai	tiu	stolo		stali		remain	continuous
+1214	r		2.1.1	tar,can,siw	tiw	stise		sisti		cease	stop
+746	r		2.1.1	tiu,por,xer	zai	genza	*	krefu		recur	repeat
+1550	r		2.1.1,1.1.8		kri	tenri		zenba		increase	increase,decrease
+1857	r		2.1.1,1.5.4	tiw,can	siw						stop,cease
+2444	r		2.1.1,2.4.2	smu	cur	proju					produce
+1858	t		2.1.2		212						Other Abstract Behaviors
+510	r		2.1.2		ban	durzo		gasnu		bring about	do
+146	r		2.1.2		bei	bredi		bredi		ready	ready
+1555	r		2.1.2	sir	biy	frezi		zifre		free	free
+1250	r		2.1.2	qai	flr	suksi		snada		succeed	succeed
+1406	r		2.1.2		qem	trati		troci		try	attempt,try
+1859	r		2.1.2		ser						exercise
+2440	r		2.1.2		swi	ponda					respond,stimulus
+1019	r		2.1.2,1.5.1	tum	ziu	plizo		pilno		use	use,means,end,by~means~of
+2475	r		2.1.2,1.5.4		voi	rivbi	*				avoid,evade,shun,refrain,doesnt,dont
+1561	r		2.1.2,1.5.6	cfa	qyn	kakto		zukte		act	action
+1352	r		2.1.2,1.5.6		qyw	bivdu		tarti		behave	behave
+1860	t		2.1.3		213						Abstract Passive Events
+2156	r		2.1.3	dan	cua	curca					peril,safe
+262	r		2.1.3	cua	dan	denro		ckape		peril	danger,peril
+379	r		2.1.3		dwo	pazda		denpa		wait	wait
+2462	r		2.1.3		sre	renvi	*				survive,endure
+2088	r		2.1.3		tre	betri	*				tragedy,disaster
+2214	r		2.1.3	psm	qun	funca	*				luck,fortunate
+2584	r		2.1.3		vou	venfu	*				revenge
+2176	r		2.1.3		xum	dimna	*				doom,destiny,fate
+1861	t		2.1.4		214						Relation of Actor to Behavior
+404	r		2.1.4	bni	daw	danza		djica		desire	desire,want
+2538	r		2.1.4		gen	stati	*				talent
+1862	r		2.1.4		gye						intend
+209	r		2.1.4	toa,smi	pew	spuro		certu		expert	competent
+2165	r		2.1.4	toa	poy	daspa					responsible,authority
+972	r		2.1.4		swo	spopa		pacna		wish	hope
+193	r		2.1.4	per,poy,pew	toa	tcori		catni		authority	authority
+1863	t		2.1.5		215						Categories of Abstract Behaviors
+2531	r		2.1.5	sao,brn	bro	spofu	*				broken,inoperable
+2601	r		2.1.5		cou	xalbo	*				clown,levity
+2362	r		2.1.5	zom	gma	macnu					manual
+2558	r		2.1.5		kon	tarti	*				behave,conduct
+2565	r		2.1.5	dwl,gul,kmi	zno	tinbe	*				obey,follow
+2570	r		2.1.5	sao,gma	zom	tomki					automatic,initiative
+2164	r		2.1.5,1.2.3		dau	darsi	*				audacity,chutzpah
+2603	r		2.1.5,1.2.3		tyn	xarnu	*				stubborn
+2437	r		2.1.5,2.1.7		plu	pleci					play,game
+1548	r		2.1.5,2.5.2	vyu,kqn	qya	cmiza		zdile		amusing	amuse,fun,enjoy
+543	r		2.1.5,4.7.2		bwo	turka		gunka		work	job,work
+1864	t		2.1.6		216						Double Actor Transitive Activities
+2092	r		2.1.6	drm	beo	bladu	*				obstacle,obstruct
+2235	r		2.1.6	juou	bwu	helba					help
+2380	r		2.1.6	sir,beo	drm	minzu	*				interfere,hinder
+1865	r		2.1.6	fow	due						induce
+91	r		2.1.6	due	fow	fosli		bapli		effective	force
+331	r		2.1.6	tuw	juy	letci		curmi		let	allow
+2184	r		2.1.6		jyn	draba					interrupt,disturb
+886	r		2.1.6	gul,dwl,zno,pli	kmi	korji		minde		command	command
+1115	r		2.1.6	biy,drm	sir	litnu		rinju		restrain	restrain
+2575	r		2.1.6,2.4.4	sao	kro	troli					control
+1866	r		2.1.6,4.7.1	gul,dmo,fai	cim						demand,right
+1867	t		2.1.7		217						Activities by a Pair or Group of Actors
+645	r		2.1.7	vyw	bim	kanpi		jivna		compete	compete,prize
+54	r		2.1.7		cor	futbo		-----			soccer,football
+49	r		2.1.7		cwi	bilra		-----			billiards
+344	r		2.1.7	dar	dai	kamda		damba		fight	fight
+563	r		2.1.7	dai	dar	dorja		jamna		war	war
+241	r		2.1.7	koi	fla	sekci		cinse		sexual	court,flirt
+525	r		2.1.7	fla	koi	kitsa		gletu		copulate	copulate
+233	r		2.1.7		kul	skesa		cinba		kiss	kiss
+2162	r		2.1.7		sal	danse					dance
+692	r		2.1.7		tun	kinci		kansa		with	together,all
+626	r		2.1.7	bim	vyw	gancu		jinga		win	win,prize,lose,compete
+2442	r		2.1.7,1.1.4		poe	pozfa					oppose
+617	r		2.1.7,1.1.4	qcy,jiy	twa	socli		jikca		socialize	interact
+2556	r		2.1.7,2.3.1		biu	targo					argue
+190	r		2.1.7,2.3.1	kuo	dyw	dislu		casnu		discuss	discuss
+1356	r		2.1.7,2.3.1	dyw	kuo	takna		tavla		talk	talk
+1868	t		2.2.0		220						Motion Words
+1869	t		2.2.1		221						Motions that Humans Do
+2148	r		2.2.1		cam	cpare	*				climb
+2607	r		2.2.1		cir	xutre	*				return
+2218	r	13.0	2.2.1	duw	cyr	godzo					go
+2389	r		2.2.1	cyr,qkm	duw	muvdo					move
+2200	r		2.2.1		kal	felda					fall
+803	r		2.2.1		suy	sucmi		limna		swim	swim
+2596	r		2.2.1		tal	volti					jump
+2573	r		2.2.1		vlw	traci					travel
+2296	r		2.2.1		vnl	kamla					come
+1870	r		2.2.1	cyr	xau						roundtrip
+70	r		2.2.1,2.2.2		pur	prano		bajra		run	run,gallop
+2264	r		2.2.1,2.2.2		xra	jetru	*				trot,jog
+168	r		2.2.1,2.2.2		zou	dzoru		cadzu		walk	walk
+1871	t		2.2.2		222						Motions of Animals and Objects  
+2265	r		2.2.2		cma	jetru	*				canter
+2501	r		2.2.2		day	sfubu	*				dive,swoop
+1463	r		2.2.2		fli	fleti		vofli		flight	fly
+487	r		2.2.2		flo	flofu		fulta		float	float
+2320	r		2.2.2	pai	flu	kroli					flow
+346	r		2.2.2		gue	pendi		dandu		hang	hang
+2146	r		2.2.2		jio	cokcu	*				soak,absorb
+187	r	10.0	2.2.2	xye,sye	jur	trana		carna		turn	turn,axis,angle,rotate
+2258	r		2.2.2	fey	kol	janli	*				collide,crash
+1114	r		2.2.2	flu	pai	godru		rinci		drain	drain,empty
+1055	r		2.2.2	ten	pue	kuspo		preja		spread	spread
+1148	r		2.2.2		sla	clidu		sakli		slide	slide,slip
+2222	r		2.2.2		vol	gunro	*				roll
+1872	t		2.2.3		223						Transitive Motions
+2509	r		2.2.3	dou	dio	sirmi	*				excrete,throw~away,dump
+1104	r		2.2.3	dio	dou	renro		renro		throw	throw
+198	r		2.2.3	dio	dou	renro		cecla	3	launcher	throw
+1175	r		2.2.3		dri	krani		sazri	2	operate	drive,ride,vehicle
+517	r		2.2.3		dui	glida		gidva		conduct	guide
+115	r		2.2.3		fer	berti		bevri		carry	carry
+2447	r		2.2.3		pei	pucto					push
+108	r		2.2.3	qly	suw	sundi		benji	1	send	send,messenger
+2486	r		2.2.3	jeum	swu	sakci	*				suck,suction,vacuum
+1069	r		2.2.3		taw	setfa		punji		put	set,place,put
+773	r		2.2.3		tol	lufta		lafti		lift	lift,lower
+2149	r		2.2.3		trl	cpula					pull,drag
+2386	r		2.2.3,2.3.2	suw	qly	mrilu	*				mail,post
+1873	t		2.2.4		224						Transitive Quasi-motions
+2275	r		2.2.4	gew	gle	jmaji	*				gather
+300	r		2.2.4	gey,kio	gew	getsi		cpacu		get	get
+417	r		2.2.4	kio,gew	gey	donsu		dunda		give	give
+2510	r		2.2.4		jua	sisku	*				seek,search,look
+682	r		2.2.4		jun	janto		kalte		hunt	pursue,quarry,hunt
+2150	r		2.2.4		qoe	crepu	*				harvest,reap
+2524	r		2.2.4		san	sombo	*				sow,plant
+1874	t		2.2.5		225						Static Quasi-motions
+784	r		2.2.5		peo	balpi		lanxe		balance	balance
+1875	r		2.2.5	vbn	fle						load,deflect,bend
+2597	r		2.2.5	sio,duo,jan	fwi	vreta	*				lay,lie,recline
+1160	r		2.2.5	fwi	jan	stali		sanli		stand	stand
+1468	r		2.2.5	fwi	sio	resto		vreta		reclining	rest,repose
+1566	r		2.2.5	fwi	duo	skitu		zutse		sit	sit
+1362	r		2.2.5	pue,gzy	ten	tetcu		tcena		stretch	stretch
+1254	r	16.0	2.2.5	glue,fen	tye	gomni		snipa		sticky	stick,adhere
+1396	r		2.2.5		tou	torni		torni		twist	load,twist
+1876	t		2.2.6		226						Dynamic Quasi-motions and Falling Weather
+2611	r		2.2.6		dym	zbuma					explode
+1534	r		2.2.6		tim	gimna		zajba		gymnast	gymnast
+1297	r		2.2.6		zoy	buste		stapa		step	step
+1877	r		2.2.6,1.5.5	dia	din						exchange,trade,back
+1878	t		2.2.7		227						Routes
+358	r		2.2.7	vyie	vya	rodlu		dargu		road	road,street
+946	r		2.2.7		zna	kanla		naxle		canal	canal,river
+1044	r		2.2.7		zur	rutma		pluta		route	route
+1879	t		2.3.0		230						Communication and Mental Activity
+1880	t		2.3.1		231						Outgoing Communication Like Speech
+2260	r		2.3.1		gea	jarco	*				show,exhibit,display
+2471	r		2.3.1	qnu	glu	rinsa	*				greet,hail,hello,goodbye
+1881	r		2.3.1		kuw						quote
+2527	r		2.3.1		pie	spaci	*				explain
+1281	r		2.3.1	xue,pon	srn	dapli		spuda		reply	respond,answer
+2306	r		2.3.1	srn,pon,stm	xue	kenti					ask,question
+334	r	56.0	2.3.1,1.5.1	qnu,sai	jai	cutse		cusku		express	say
+750	r		2.3.1,1.5.2	faw,kli	kam	kraku		krixa		cry out	cry
+2082	r	12.0	2.3.1,1.5.5	kam	faw	basna	*				emphatic
+2073	r		2.3.1,4.4.6	gua	quo	bacru	*				say,utter,language
+1882	t		2.3.2		232						Other Outgoing Communication
+1158	r		2.3.2		caw	gritu		sanga		sing	song,sing
+2564	r		2.3.2		fom	tigni	*				perform
+248	r		2.3.2	pym	kry	srite		ciska		write	write
+2443	r		2.3.2	fpr,kry	pym	prina	*				print
+1192	r		2.3.2		sly	caslo		siclu		whistle	music,whistle
+1007	r		2.3.2,1.5.2	swy	koy	penso		pensi		think	think
+1883	t		2.3.3		233						Influencing Other People
+2093	r		2.3.3		byl	blako					publicize
+2087	r		2.3.3	ciu	kue	begco					request,ask
+1308	r		2.3.3		cuy	sange		stidi		suggest	suggest
+2190	r		2.3.3		fal	dupma					deceive
+675	r		2.3.3		gau	kurni		kajde		warn	warn
+2408	r		2.3.3		pom	nupre	*				promise
+1292	r		2.3.3		qlr	nesta		stace		honest	honest
+335	r		2.3.3	jai	sai	cutse		cusku		express	say,assert
+989	r		2.3.3		teu	prutu		pante		protest	protest
+1884	r		2.3.3	juy	tuw						consent
+1885	r		2.3.3	kue	ciu						request,ask
+1413	r		2.3.3,1.1.5		twi	togri		tugni		agree	agree
+321	r		2.3.3,2.1.6	sui	jim	ditca		ctuca		teach	teach
+2163	r		2.3.3,2.4.6		xur	dapma	*				curse,damn
+1886	t		2.3.4		234						Expressing How One Feels
+2136	r		2.3.4		cau	ckasu	*				ridicule,mock,scoff
+287	r		2.3.4	kqn	fry	clafo		cmila		laugh	laugh
+2211	r		2.3.4		jou	frumu	*				frown
+249	r		2.3.4		sma	crano		cisma		smile	smile
+453	r		2.3.4	gri	tan	groci		fengu		angry	annoy
+1043	r	13.0	2.3.4,2.4.5,1.5.5,2.1.1	dwl,kmi,gny	pli	pluci		pluka	1	pleasant	please
+1887	t		2.3.5		235						Mental Activity
+2174	r		2.3.5	klu	dil	didni	*				deduce
+582	r		2.3.5		diw	disri		jdice		decide	decide
+910	r		2.3.5		dme	driki		morji		remember	remember,remind
+2181	r		2.3.5		dyu	djudi					judge
+2410	r		2.3.5	zny,dil	klu	nusna	*				infer
+1888	r		2.3.5		pwi						estimate
+2270	r		2.3.5		qny	jijnu	*				intuition
+228	r		2.3.5	jim	sui	cirna		cilre		learn	learn
+1008	r		2.3.5	koy,cre	swy	penso		pensi		think	think
+2191	r		2.3.5		zyn	duvri					discover
+1889	t		2.3.6		236						States of Knowledge
+747	r		2.3.6	swy	cre	krido		krici		believe	believe
+1181	r		2.3.6		dua	dutci		senpi		doubt	doubt
+130	r		2.3.6		dwe	sirna		birti		certain	certain
+2125	r		2.3.6		fun	cfipu	*				confuse
+2323	r		2.3.6		kui	kucli	*				curious
+632	r		2.3.6	ciw	pyn	jupni		jinvi		opine	opinion
+1200	r		2.3.6		sim	simci		simlu		seem	seem
+2272	r		2.3.6		tel	jimpe	*				understand
+406	r		2.3.6		xou	djano		djuno		know	know
+2516	r		2.3.6		xny	smadi	*				guess,conjecture
+239	r		2.3.6,2.5.1,1.5.2	gae,sen,pyn	ciw	filmo		cinmo		emotion	opinion,subjective,feel
+1890	t		2.3.7		237						Incoming Communication and Sensing
+1891	r		2.3.7,1.5.2	qou,knl	den						spectator,audience
+1183	r		2.3.7		dim	revri		senva		dream	dream
+1159	r		2.3.7		jue	kance		sanji		conscious	aware,conscious
+2468	r		2.3.7		kan	ridle					read,book
+192	r		2.3.7	qnu,kur,den,qou	knl	bleka		catlu		look	look
+659	r		2.3.7	qnu,knl	kur	tedji		jundi		attentive	attention
+1201	r		2.3.7		pen	simci		simlu		seem	perceive
+1553	r		2.3.7	den,knl	qou	katca		zgana		observe	watch
+2242	r		2.3.7	sau,fsn	tia	hirti					hear,sound,background
+2593	r		2.3.7		vyi	vizka					see,background
+1892	r	13.0	2.3.7,1.5.1	kur,knl,glu,jai	qnu						attention
+801	r		2.3.7,1.5.2	gae,ciw	sen	speni		lifri		experience	experience,sense,stimulus
+1893	t		2.4.0		240						Transitive Activities
+1894	t		2.4.1		241						Life Activities
+1435	r		2.4.1		bri	brute		vasxu		breathe	breath
+223	q		2.4.1		gva	cidja		cikna		awake	awake
+1138	r		2.4.1		jey	djesi		runta		dissolve	digest
+2298	r		2.4.1	pel	jie	kanji	*				hunger,thirst
+1210	q		2.4.1		pqi	sonli		sipna		sleep	sleep
+2550	r		2.4.1	ksw	sil	surla	*				relax
+673	r		2.4.1		sou	kafso		kafke		cough	cough
+1895	q		2.4.1	ksi,xda	ste						wear~out
+1180	q		2.4.1		tsn	tsani		senci		sneeze	sneeze
+650	q		2.4.1		vde	clivi		jmive		live	alive
+1430	r		2.4.1,2.2.3		vom	vamtu		vamtu		vomit	vomit
+2309	r		2.4.1,2.3.4	kam	kli	klaku	*				weep,cry,tear
+1896	t		2.4.2		242						Making Objects
+578	r		2.4.2		brw	brana		jbena		born	birth
+457	r		2.4.2		fwo	djoso		fenso		sew	sew
+2274	r		2.4.2		jre	jivna	*				weave
+467	r		2.4.2		vey	vetfa		finti	1	compose	invent
+505	r		2.4.2	smu	zor	ganli		ganzu		organize	organize,system
+2365	r		2.4.2	smu,qma	dma	makso					make,material
+2075	r		2.4.2,2.1.1	dma,zor,cur	smu	balci					assemble,system,build
+657	r		2.4.2,4.3.5		kow	kokfa		jukpa		cook	cook,eat
+2563	q		2.4.2,4.6.3		zde	tekto					designer,architect,engineer
+1897	t		2.4.3		243						Using Up or Destroying Objects
+2245	r		2.4.3		byw	hompi					drink
+701	r		2.4.3		cie	kutla		katna		cut	cut
+461	r		2.4.3	siu	fua	festi		festi		waste	waste
+2608	r		2.4.3		gmo	zalvi	*				grind
+857	r		2.4.3	sue	koe	kraco		marxa		mash	squish,squash,pulp,smash
+2253	r		2.4.3		poi	hutri					destroy
+2600	r		2.4.3	fua	siu	xaksu	*				consume,use,deplete
+1535	r		2.4.3	koe	sue	zakra		zalvi		grind	crunch,crush
+1898	r		2.4.3		ter						tear,rip
+2224	r		2.4.3		zra	guska	*				scrape
+251	r	13.0	2.4.3,4.3.5	kqu	crw	titci		citka		eat	eat
+1899	t		2.4.4		244						Using Objects
+448	r		2.4.4	xre	dry	petri		fatri		distribute	distribute
+1388	r		2.4.4		fyl	flati		tisna	1	fill	fill,inflate
+629	r		2.4.4	vla	qia	banci		jinru		immersed	bath
+1171	r		2.4.4		suo	satro		satre		stroke	rub
+1004	r		2.4.4	tao	tmu	totco		pencu		touch	touch
+824	r		2.4.4	qia	vla	vlaci		lumci		wash	wash
+606	r		2.4.4		xna	jugra		jgari		grasp	hold
+1900	r		2.4.4	dry	xre						share
+338	r		2.4.4,1.1.8		sle	tisra		cuxna		choose	select,choose
+876	r		2.4.4,1.3.6	kun	tme	merli		merli		measure	measure
+1436	r		2.4.4,4.7.2,4.7.3	dia	ven	vedma		vecnu		sell	sell,buy,price
+1901	t		2.4.5		245						Helping or Transforming Objects
+2077	r		2.4.5		few	bandu	*				protect,defend
+1045	r		2.4.5	vjou	fol	foldi		polje		fold	fold
+224	r		2.4.5	kme	fyo	nakso		cikre		repair	repair,fix
+1309	r		2.4.5		jew	stuli		stika		adjust	adjust
+765	r		2.4.5		kar	kerju		kurji		take care of	care,custodian
+1178	r		2.4.5		sru	surva		selfu		serve	serve
+2269	r		2.4.5		trm	jicla	*				stir
+292	r		2.4.5,2.1.6	pny	xia	barda		cnemu		reward	reward
+1506	r		2.4.5,2.1.5,1.5.5	pli	gny	ckano		xendo		kind	kind
+2229	r		2.4.5,3.5.2,4.2.9		qel	harko					shelter
+1165	r		2.4.5,4.2.4		tuo	djupo		sarji		support	support
+2195	r		2.4.5,4.4.6		van	fanva	*				translate
+881	r		2.4.5,4.6.3	xym,zbi,fyo	kme	kicmu		mikce		doctor	doctor,disease,treat,medicine
+1902	t		2.4.6		246						Hurting Persons or Objects
+99	r		2.4.6		bao	ditka		batci		bite	bite
+362	r		2.4.6	kol	fey	bloda		darxi		hit	hit
+2577	r		2.4.6		fon	tunta	*				stab,poke,jab
+547	r		2.4.6		guw	takma		gunta		attack	attack
+2286	r		2.4.6		jar	jursa	*				harsh,severe
+2568	r		2.4.6,2.2.4		kai	tokna					take
+768	r		2.4.6		kru	kruli		kusru		cruel	cruel
+1378	r		2.4.6		kyr	kekti		tikpa		kick	kick
+1189	r		2.4.6	xia	pny	kasfa		sfasa		punish	punish
+1518	r		2.4.6		qae	surna		xrani		injure	hurt
+2197	r	14.0	2.4.6		vem	fatru					trouble
+1023	r		2.4.6	kio	znr	preni		pinfu		prisoner	prisoner
+1903	t		2.4.7		247						Activities of Objects   
+1049	r		2.4.7		bra	broko		porpi		break	break
+2118	q		2.4.7	sur,bvi	bvi	canvi	*				vibrate
+2177	r		2.4.7		qau	dirce	*				radiate,shine,emit
+2506	q		2.4.7	sur,duw	qkm	siltu					oscillate,shake,move
+1174	r		2.4.7	zom,kro,bro	sao	bapra		sazri	1	operate	operate,function,perform
+449	q		2.4.7		vbo	bulju		febvi		boil	boil
+2239	q		2.4.7		xby	hesce					hiss
+590	q		2.4.7	xgn,cfl	zbr	cabro		jelca		burn	burn
+1904	t		2.4.8		248						Miscellaneous Transitive Activities
+444	r		2.4.8	jaw	del	valda		farvi		develop	develop,mature
+678	r		2.4.8		dye	pafko		kakpa		dig	dig
+85	r		2.4.8	del	jaw	rodja		banro		grow	grow
+643	r		2.4.8		bnl	mande		jitro	2	control	manage
+2488	r		2.4.8		kel	salci	*				celebrate
+1084	r		2.4.8	zua,qlu,znr,bou,zey	kio	klipu		ralte		hold	keep,possess
+2413	r		2.4.8		pan	pakno					panic,crisis
+743	r		2.4.8		pre	dilri		krati		represent	represent
+246	r		2.4.8	kio,vyw	qlu	dirlu		cirko		lose	lose
+1423	r		2.4.8,4.7.4		vrn	garni		turni		govern	govern
+1905	t		2.5.0		250						Emotions
+1906	t		2.5.1		251						Emotions about Other People
+2303	r		2.5.1		cmy	kecti					pity,regret,sorry
+2347	r		2.5.1	vam	fan	likci	*				like,fond,care
+2189	r		2.5.1		gan	dunku	*				distress,anguish
+2418	r		2.5.1		gno	parce	*				forgive
+268	r		2.5.1		gra	garti		ckire		grateful	grateful
+454	r		2.5.1	tan	gri	groci		fengu		angry	angry
+2537	r		2.5.1,1.5.5		jiw	stari					surprise
+1536	r		2.5.1		pru	prusa		zanru		approve	approve
+1207	r		2.5.1	val	sri	rispe		sinma		esteem	respect
+2141	r		2.5.1	fan	vam	cluva					love
+2271	r		2.5.1		vli	jilra	*				jealous,envy
+1500	r		2.5.1	psi	xai	tsodi		xebni		hate	hate
+1907	t		2.5.2		252						Emotions about an Activity
+2394	r		2.5.2		bnr	narvo					nervous
+2559	r		2.5.2		dyi	tasgu					disgust
+2560	r		2.5.2		jeu	tcaku					shock
+1375	r		2.5.2		jiu	firpa		terpa		fear	fear
+2366	r		2.5.2		jyr	manci	*				wonder,awe
+60	r		2.5.2	jie	pel	pulso		-----			impel
+2614	r		2.5.2		gyl	zungi	*				guilt,remorse
+949	r		2.5.2,2.1.4	qya	vyu	fundi		nelci		fond	like,enjoy
+1908	t		2.5.3		253						Miscellaneous Emotional States
+2154	r		2.5.3		bum	cumla	*				humble,modest
+69	r		2.5.3		coy	kecri		badri		sad	sad,regret
+299	r		2.5.3		dol	puntu		cortu		pain	pain
+2227	r		2.5.3		fel	hapci					happy
+2261	r		2.5.3		pau	jardu	*				proud
+264	r		2.5.3		qim	comtu		ckeji		ashamed	shame
+1403	r		2.5.3		tra	trili		trina		attract	attract,emotion
+2539	r		2.5.3	sir	zuo	steba	*				frustrate
+502	r		2.5.3,1.5.2	ciw,sen	gae	sanse		ganse		feel	feel,emotion
+1909	t		3.0.0		300						Worldly Objects
+1910	t		3.1.0		310						Animals and Plants
+1911	t		3.1.1		311						Animals, Domestic
+2246	p		3.1.1		kmor	horma					horse
+2606	p		3.1.1		jiuo	xruki	*				turkey
+686	p		3.1.1		gowo	gotca		kanba		goat	goat
+2297	p		3.1.1		kmel	kamlo					camel
+2604	p		3.1.1		dayn	xasli	*				donkey,jackass,ass
+782	p		3.1.1		pqiw	berci		lanme		sheep	sheep
+1493	p		3.1.1		pory	porju		xarju		pig	pig
+2223	p		3.1.1		pser	gunse					goose
+900	p		3.1.1		kmau	katma		mlatu		cat	cat
+2273	p		3.1.1		cyen	jipci	*				chicken
+1099	p		3.1.1		tara	ratcu		ratcu		rat	rat,mouse
+72	p		3.1.1		kani	kasni		bakni		bovine	cow
+515	p		3.1.1		xgom	kangu		gerku		dog	dog
+1065	p		3.1.1,4.6.1,4.6.4		spym	spicu		pruxi		spirit	spirit,ghost
+1912	t		3.1.2		312						Animals, Wild, Vertebrate
+244	p		3.1.2		brni	nirda		cipni		bird	bird
+2166	p		3.1.2		dian	datka	*				duck
+2078	p		3.1.2		fcyw	banfi	*				amphibian
+2361	p		3.1.2		dwym	mabru	*				mammal
+465	p		3.1.2		fpym	ficli		finpe		fish	fish
+235	p		3.1.2		qleo	simba		cinfo		lion	lion
+2147	p		3.1.2		berw	conbe+					bear
+1206	p		3.1.2		guna	marpi		since		snake	snake
+1246	p		3.1.2		smym	murki		smani		monkey	monkey
+2463	p		3.1.2		sper	respa	*				reptile
+2188	p		3.1.2		flel	dumbo					elephant
+1385	p	10.0	3.1.2		tiri	tigra		tirxu			tiger
+349	r		3.1.2,4.6.1		dwu	nimla		danlu		animal	animal
+1913	t		3.1.3		313						Animals, Invertebrate
+844	p		3.1.3		foma	manti		manti		ant	ant
+2256	p		3.1.3		jawl	jalra	*				cockroach
+332	p		3.1.3	guna	curm	kurma		curnu		worm	worm
+1914	p		3.1.3		bawa						mollusc,clam,snail
+2280	p		3.1.3	ksyl	jrar	jukni	*				spider,arachnid
+1188	p		3.1.3		tsai	flaki		sfani		fly	fly
+2497	p		3.1.3		sowy	sekta					insect
+117	p		3.1.3		bimi	bifci		bifce		bee	bee
+255	p		3.1.3		peul	ladzo		civla		louse	louse
+2569	p		3.1.3		diui	toldi	*				butterfly,moth
+2427	p		3.1.3,4.1.3		spon	penja					sponge
+2419	p		3.1.3,4.6.4		jiow	parji	*				parasite
+1915	t		3.1.4		314						Non-Edible Plants and Non-Animals
+1916	p		3.1.4		cfrn						fern
+2586	p		3.1.4		duiw	vidru	*				virus
+1203	p		3.1.4		caiw	clika	*	simsa		similar	lichen
+2382	p		3.1.4		fumo	mledi	*				fungus,mold,mushroom
+1917	p		3.1.4		zoro						protozoa
+1287	p		3.1.4		gara	grasa		srasu		grass	grass
+1918	p		3.1.4		zaol						alga,algae
+1134	p		3.1.4		guro	rozme		rozgu		rose	rose
+2237	p		3.1.4		jeru	herba					plant
+234	p		3.1.4		qkue	sokcu		cindu		oak	oak
+1204	p		3.1.4		ciwi	clika	*	simsa		similar	moss
+2338	p		3.1.4		glol	latna	*				lotus
+2285	p		3.1.4		germ	jurme	*				germ,bacteria
+1402	p		3.1.4		bror	tricu		tricu		tree	tree
+846	p		3.1.4,4.1.7		kman	katna		mapni		cotton	cotton
+1919	t		3.1.5		315						Domesticated Fruits and Vegetables
+862	p		3.1.5,4.1.7		glyn	linbu		matli		linen	flax,linen
+1335	p		3.1.5,4.3.2		fcie	tomto		tamca		tomato	tomato
+2430	p		3.1.5,4.3.2		peir	perli					pear
+2079	p		3.1.5,4.3.2		bawo	banla					banana
+1038	p		3.1.5,4.3.2		plyw	pligo		plise		apple	apple
+1920	p		3.1.5,4.3.2		guau						squash
+2349	p		3.1.5,4.3.2		vanl	livbu					olive
+1921	p		3.1.5,4.3.3		tuou						cassava,taro
+997	p		3.1.5,4.3.3		piwu	palto		patlu		potato	potato
+1361	p		3.1.5,4.3.4		cawi	tcati		tcati		tea	tea
+2216	p		3.1.5,4.3.4		kana	ganja					marijuana
+2074	p		3.1.5,4.3.4		tsan	bakco					tobacco
+2420	p		3.1.5,4.3.5		pawi	parsi					parsley
+2529	p		3.1.5,4.3.5		psun	spera					asparagus
+2515	p		3.1.5,4.3.5		tsuw	sluni	*				onion
+2546	p		3.1.5,4.3.5		sual	sunga	*				garlic
+1922	t		3.1.6		316						Domesticated Grains and Beans
+2385	p		3.1.6,4.3.3		siai	mraji	*				rye
+2170	q		3.1.6,4.3.3		bzn	dembi	*				bean
+2155	p		3.1.6,4.3.3		cmyl	cunmi	*				millet
+2374	p		3.1.6,4.3.3		vena	mavji	*				oats
+2381	p		3.1.6,4.3.3		quma	mismi					maize,corn
+1123	p		3.1.6,4.3.3		guri	rismi		rismi		rice	rice
+2521	p		3.1.6,4.3.3		dwoi	sobde	*				soya
+866	p		3.1.6,4.3.3		tymi	ritma		maxri		wheat	wheat
+2085	q		3.1.6,4.3.3		vdi	bavmi	*				barley
+259	p		3.1.6,4.3.4		fiei	skafi		ckafi		coffee	coffee
+1923	t		3.2.0		320						Body Parts
+1924	t		3.2.1		321						Exterior of Head
+2375	p		3.2.1		cfro	mebri	*				brow,forehead
+2234	p		3.2.1		puou	hedto					head
+472	p		3.2.1		faia	fasli		flira		face	face
+947	p		3.2.1		zono	nazbi		nazbi		nose	nose
+1503	p		3.2.1		cnyn	tcina		xedja		jaw	chin
+291	p		3.2.1		qkol	sneku		cnebo		neck	neck
+907	p		3.2.1		komu	manko		moklu		mouth	mouth
+2525	p		3.2.1		drur	sorgu					ear
+317	p		3.2.1		cuei	zlupi		ctebi		lip	lip
+690	p	13.0	3.2.1		jaiw	menki		kanla		eye	eye
+1925	t		3.2.2		322						Inside of Head
+111	p		3.2.2		brna	berna		besna		brain	brain
+1341	p		3.2.2		qtou	tongu		tance		tongue	tongue
+2572	p		3.2.2		toui	tosku					skull
+377	p		3.2.2		vden	dante		denci		tooth	tooth
+499	p		3.2.2		toul	goltu		galxe		throat	throat,gullet
+1926	t		3.2.3		323						Arms and Legs
+1422	p		3.2.3		jiau	tugle		tuple		leg	leg
+2266	p		3.2.3		junu	jgalu	*				claw,nail,talon
+2226	p		3.2.3		qnou	hanco					hand,paw
+2448	p		3.2.3		pomu	pudja					thumb
+2257	p		3.2.3		drme	janco	*				shoulder,hip
+562	p		3.2.3		pewe	fitpi		jamfu		foot	foot,paw
+129	p		3.2.3		brai	barma		birka		arm	arm
+2169	p		3.2.3		xgyw	dedjo					finger,toe
+1927	t		3.2.4		324						Exterior of Body
+337	p		3.2.4		ceuw	tceti		cutne		chest	chest,thorax
+1440	p		3.2.4		taun	konbi		vibna	1	vagina	vulva
+1024	p		3.2.4		pnen	pingu		pinji		penis	penis
+1538	p		3.2.4	gnan	gunu	rirgu		zargu		buttock	buttock
+1476	p		3.2.4		qeni	korti		xadni		body	body
+1018	p		3.2.4	kory	skyn	skapi		pilka		crust	skin
+112	p		3.2.4	stma	vene	beldu		betfu		abdomen	belly,abdomen
+504	p		3.2.4	gunu	gnan	gasno		ganxo		anus	anus
+1355	p		3.2.4		beru	titfa		tatru		breast	teat,milk
+2112	p		3.2.4,4.2.8,3.1.3		kqel	calku	*				shell
+1928	t		3.2.5		325						Inside Body
+113	p		3.2.5	vene	stma	beldu		betfu		abdomen	stomach
+139	p		3.2.5		guou	bongu		bongu		bone	bone
+1929	p		3.2.5		jier						vertebra,backbone
+816	p		3.2.5		glyr	vrano		livga		liver	liver
+2398	p		3.2.5		jini	nervi					nerve
+1241	p		3.2.5		slmu	muslo		sluji		muscle	muscle
+183	p		3.2.5		vyer	visra		canti	1	gut	intestine,gut
+503	p		3.2.5		xgon	testi		ganti		gonad	gonad
+1124	p		3.2.5		kror	karci		risna		heart	heart
+257	p		3.2.5		zgum	gutra	*	cizra		strange	uterus,womb
+216	p		3.2.5,3.3.3		guie	bludi		ciblu		blood	blood,sap,juice
+1930	t		3.2.6		326						Body Parts of Nonhumans
+1522	p		3.2.6		flua	flora		xrula		flower	flower
+933	p		3.2.6		glaw	tcela		nalci		wing	wing
+1012	p		3.2.6		fqui	clife		pezli		leaf	leaf
+1101	p		3.2.6		daue	tilba		rebla		tail	tail
+2534	p		3.2.6		stem	staga					stem
+1020	p		3.2.6		tfen	pluma		pimlu		feather	feather
+512	p		3.2.6		dryr	ginru		genja		root	root
+2247	p		3.2.6		qkor	horno					horn
+621	p		3.2.6		qura	badjo		jimca		branch	branch
+1931	t		3.2.7		327						Miscellaneous and Detachable Body Parts
+2238	p		3.2.7	kory	fpyl	herfa					hair
+539	q		3.2.7,4.3.5	tsa	ftu	fruta		grute		fruit	fruit,vegetable
+184	p		3.2.7		gnor	visra		canti	1	gut	organ,viscus,gut
+872	p		3.2.7		dmin	smina		menli		mind	mind
+941	p		3.2.7,4.3.5	juw	cunu	krinu		narge		nut	nut,nucleus,central
+2498	p		3.2.7		psel	selji					self
+1410	p		3.2.7	xgu	smem	sidza		tsiju		seed	seed
+1070	p		3.2.7	jwuw,cul	toum	sulba		punli		swelling	swelling,tumor
+1269	p		3.2.7,4.3.1		vdan	negda		sovda		egg	egg,sperm
+1932	t		3.3.0		330						Materials
+1933	t		3.3.1		331						Common Chemical Elements
+2333	p		3.3.1		jynu	lalmi					aluminum
+2139	p		3.3.1		klor	clori					chlorine
+2446	p		3.3.1		plum	pubmu					lead
+2202	p		3.3.1		fern	fernu					iron
+2363	p		3.3.1		gnim	magne					magnesium
+2240	p		3.3.1		kqyw	hidro					hydrogen
+2354	p		3.3.1		jiaw	loksi					oxygen
+2355	p		3.3.1		forw	loksi					phosphorus
+2484	p		3.3.1		gnyr	sagla					silver
+2113	p		3.3.1		gaim	calsi					calcium
+2505	p		3.3.1		syny	silco					silicon
+2545	p		3.3.1		slul	sulfa					sulfur
+1419	p		3.3.1		twuw	cupri		tunka		copper	copper
+2518	p		3.3.1		styn	snatu					tin
+2392	p		3.3.1		somo	nadri					sodium
+2290	p		3.3.1		psim	kalium					potassium
+1399	p		3.3.1		jnan	nitro		trano		nitrogen	nitrogen
+2566	p		3.3.1		tiai	titna					titanium
+1328	p		3.3.1		karo	carbo		tabno		carbon	carbon
+2215	p		3.3.1		jiol	galru					gold
+2305	r		3.3.1,3.4.3,3.6.1,1.5.6		kmy	kemdi					chemical,pure
+1934	t		3.3.2		332						Inorganic Compounds and Mixtures
+73	p		3.3.2		cfen	tokri		bakri		chalk	chalk
+511	p		3.3.2		cail	gasti		gasta		steel	steel
+402	p		3.3.2		kqua	cutri		djacu		water	water
+2536	p		3.3.2		tami	staku	*				ceramic
+1426	p		3.3.2		fcir	kerti		vacri		air	air
+1129	p		3.3.2		kqou	troku		rokci		rock	rock,stone
+2311	p		3.3.2		glai	kliti	*				clay
+628	p	12.0	3.3.2		tlme	metli		jinme		metal	metal
+380	p		3.3.2	jrer	tuol	dertu		dertu		dirt	soil,dirt
+134	p		3.3.2		vyol	gliso		blaci		glass	glass
+788	p		3.3.2		tora	rasto		lastu		brass	brass
+2459	p		3.3.2		cywu	ransu	*				bronze
+181	p		3.3.2		snan	sanca		canre		sand	sand
+1935	p		3.3.2,3.6.1		cani						ammonia
+1199	p		3.3.2,4.3.5		psal	solte		silna		salt	salt
+1936	t		3.3.3		333						Organic Compounds and Mixtures
+1937	p		3.3.3	deri,trou	joil						oil,grease,mucus,lubricate
+2152	p		3.3.3	joil	trou	ctile	*				oil,petroleum
+2557	p		3.3.3		pyuo	tarla	*				tar
+1021	p		3.3.3		qniu	pinca		pinca		urine	urine
+733	p		3.3.3		krol	kolme		kolme		coal	coal
+2530	p		3.3.3		veue	spetu					sputum,spit
+738	p		3.3.3		skor	korka		korka		cork	cork
+775	p		3.3.3		qker	lakse		lakse		wax	wax,olefin
+2602	q		3.3.3		qko	xalka	*				alcohol
+2153	p		3.3.3		ster	ctuda					feces,shit
+919	p		3.3.3		gliu	mubre		mudri		wood	wood
+1938	t		3.3.4		334						Artificial Materials
+2134	p		3.3.4	tsi	bria	ckabu					rubber
+1000	p		3.3.4		crar	papre		pelji		paper	paper
+1010	p		3.3.4	tye	glue	pasti		pesxu		paste	paste,glue
+242	p		3.3.4		pnyn	pinti		cinta		paint	paint
+2513	p		3.3.4		plau	slasi	*				plastic
+1510	p		3.3.4		qeme	tinmo		xinmo		ink	ink
+1541	p		3.3.4		spom	dzaso		zbabu		soap	soap
+1273	p		3.3.4		spol	palci		spali		polish	polish
+2302	p		3.3.4		baor	karto					cardboard
+2350	p		3.3.4		fliu	livla	*				fuel
+1219	p		3.3.4,4.1.7	fpyl,skyn	kory	pelpi		skapi		pelt	pelt,hide,leather
+158	q		3.3.4,4.1.7		xbu	klabu		bukpu		cloth	cloth
+2220	p		3.3.4,4.3.5	tfa,joil	deri	gresa					grease,fat
+1939	t		3.3.5		335						Forms of Materials
+350	p		3.3.5		smom	smano		danmo		smoke	smoke
+1066	p		3.3.5	pul	cene	dustu		pulce		dust	dust
+2487	p		3.3.5	swu	jeum	sakci	*				vacuum
+761	p		3.3.5		kmen	minku		kunra		mineral	ore,mineral
+1073	r		3.3.5	cene	pul	pudru		purmo		powder	powder
+2206	r		3.3.5		pum	fonmo	*				foam,froth
+131	p		3.3.5		gaiw	bisli		bisli		ice	ice
+2481	r		3.3.5		slu	runta	*				solution
+2504	p		3.3.5		teie	sicpi	*				precipitate
+854	r		3.3.5,1.5.1		tli	ctifu		marji		material	material
+2204	q		3.3.5,3.4.2		kql	flidu					liquid
+2489	q		3.3.5,3.4.2		psl	saldi					solid
+2580	q		3.3.5,3.4.2		xga	vapro					gas,vapor
+1940	t		3.4.0		340						Physics and Meteorology
+1941	t		3.4.1		341						Static Phenomena and Shapes
+400	r		3.4.1		dra	drida		dirgo		drop	drop
+1284	r		3.4.1		kra	kraju		sraku		scratch	scratch
+2319	q		3.4.1		ksl	krili	*				crystal
+2383	r		3.4.1		pil	monca					pile,mountain
+2244	q		3.4.1		qka	holdu					hole,depress
+178	q		3.4.1	cme,tera,jomu	spa	spasi		canlu		space	space
+2094	p		3.4.1	bryr	kuai	blaku	*				block
+1112	r		3.4.1		tmo	rinta		rilti		rhythm	rhythm
+1267	r		3.4.1		tor	sordi		sorcu		hold	store,reserve,deposit
+387	p		3.4.1		tyil	lenki		dikca		electric	electricity
+2089	p		3.4.1		biwi	bidju	*				bead,pebble
+456	q		3.4.1		zge	karku		fenra		crack	crack
+1942	t		3.4.2		342						Energetic Phenomena
+693	q		3.4.2		bza	kreni		kantu		quantum	ray
+428	q		3.4.2	zbr	cfl	flami		fagri	2	fire	flame,fire
+1157	q		3.4.2	sau,tia	fsn	sonda		sance		sound	sound
+142	q		3.4.2		dvu	valpu		boxna		wave	wave
+2263	q		3.4.2		pqe	jetce	*				jet
+2120	r		3.4.2		qao	cedzu					shade,light,shadow
+2151	q		3.4.2		qca	ctaru	*				tide
+550	q		3.4.2	xgm	skl	litla		gusni		illumine	light,lamp
+2364	r		3.4.2		tma	maksi	*				magnet
+427	q		3.4.2	zbr	xgn	fagro		fagri	1	fire	fire,fuel
+1943	t		3.4.3		343						Physical Abstractions
+855	q		3.4.3	qcy	ftr	ctifu		marji		material	matter
+53	q		3.4.3		kfi	fizdi		-----			physical
+340	q		3.4.3		psr	bekti		dacti		object	object,thing
+1098	q		3.4.3	fkr	qcr	natra		rarna	1	natural	phenomenon,nature
+2460	q		3.4.3,1.1.3		psu	ratni	*				atom,molecule,cell
+1371	r		3.4.3,3.5.6,1.4.4	swa	gyn	ckemo		temci		time	interval,time
+2474	q		3.4.3,4.4.5	qcr	fkr	ritna	*				artifact
+1168	q		3.4.3,4.4.5		ske	sensi		saske		science	fact,science
+1944	t		3.4.4		344						Weather Phenomena
+804	p		3.4.4		tony	ledri		lindi		lightning	thunder
+1367	q		3.4.4		tfe	tetri		tcima		weather	weather
+2097	p		3.4.4		diny	bolti					lightning
+148	p		3.4.4		vnyn	brize		brife		breeze	wind
+393	p		3.4.4		kunu	klada		dilnu		cloud	cloud
+2102	r		3.4.4,2.2.6		bau	bratu	*				hail
+189	r		3.4.4,2.2.6		ply	crina		carvi		rain	rain
+1253	p		3.4.4,3.3.2,2.2.6		ksny	snice		snime		snow	snow
+159	q		3.4.4,3.3.5		vbu	fragu		bumru		fog	fog
+1945	t		3.5.0		350						Places and Seasons
+1946	t		3.5.1		351						Natural Places on a Planet
+1122	p		3.5.1		gvry	vrici		rirxe		river	river,basin,drain
+1415	p		3.5.1		tera	landi		tumla		land	land,region
+473	p		3.5.1		diar	fildi		foldi		field	field,farm
+776	p		3.5.1		kqla	vlako		lalxu		lake	lake
+1542	p		3.5.1		biai	banbe		zbani		bay	bay,coast
+356	p		3.5.1		dlau	cilda		daplu		island	island
+1487	p		3.5.1		sima	mursi		xamsi		sea	sea
+1408	p		3.5.1,3.4.4		skai	skati		tsani		sky	sky
+2330	p		3.5.1,4.2.8		qkae	kuvla					cave
+1947	t		3.5.2		352						Celestial and Miscellaneous Places
+2360	p		3.5.2		qyun	lunra					satellite,moon
+2388	p		3.5.2	spa	jomu	munje	*				universe,cosmos
+1374	p		3.5.2	tuol	jrer	terla		terdi		earth	homeworld,earth
+1349	p		3.5.2		star	tarci		tarci		star	star,galaxy
+1264	p		3.5.2		stel	solra		solri		solar	planet,star,sun
+2579	r		3.5.2		vni	vanbi	*				environment
+2578	p		3.5.2,3.6.2	jiwe	tein	tutra	*				territory
+1948	r		3.5.2,3.6.2		juo						habitat
+1949	t		3.5.3		353						Human Work Places
+149	p		3.5.3		barn	fusto		briju		office	office,station
+908	p		3.5.3		fary	molci		molki		mill	factory,mill
+916	p		3.5.3		taio	posta		mrilu		mail	post~office
+86	p		3.5.3		bana	banko		banxa		bank	bank,financial
+2373	p	15.0	3.5.3		kmaw	marto					market,store,shop
+835	p		3.5.3		jaue	tepli		malsi		temple	church,god,temple
+269	p		3.5.3		skul	ckela		ckule		school	school
+1360	p		3.5.3		stan	stana		tcana		station	station,transport
+175	p		3.5.3		carm	fanra		cange		farm	farm
+1950	t		3.5.4		354						Places to Visit
+551	p		3.5.4	feae	tana	resra		gusta		restaurant	restaurant
+56	p		3.5.4		bzow	kabre		-----			cabaret
+2249	p		3.5.4		doel	hotle					hotel
+2135	p		3.5.4	tana	feae	ckafe					cafe,eatery
+2080	p		3.5.4		vnan	barju					tavern
+2248	p		3.5.4		spya	hospa					hospital
+64	p		3.5.4		triu	tatro		-----			theater
+2390	p		3.5.4		ziuo	muzga	*				museum
+1951	t		3.5.5		355						Other Human Places
+2414	p		3.5.5		guar	panki	*				park
+1359	p		3.5.5		scew	sitci		tcadu		city	city,town
+717	p		3.5.5	vya	vyie	trida		klaji		street	street,road
+2409	p		3.5.5		turu	nurma	*				rural
+2259	p		3.5.5		xbur	jarbu	*				suburb
+1072	p		3.5.5		gnar	gardi		purdi		garden	garden
+1411	p		3.5.5,4.2.6		stam	stadi		tsina		stage	platform
+519	p		3.5.5,4.2.8		qkam	kampo		ginka		camp	camp
+2126	p		3.5.5,4.2.8	for	bryo	cibra					bridge,span
+541	p		3.5.5,4.7.4	tein	jiwe	gunti		gugde		country	homeland,people,nation
+1952	t		3.5.6		356						Time and Seasons
+208	p		3.5.6		zane	monza		cerni		morning	morning,evening,noon
+952	p		3.5.6		qana	natli		nicte		night	nighttime,night
+407	p		3.5.6		diai	denli		donri		daytime	daytime,day
+1953	p		3.5.6		sprw						spring
+1954	p		3.5.6		tumu						autumn
+314	p		3.5.6		taem	cimra		crisa		summer	summer
+422	p		3.5.6		tiem	dotra		dunra		winter	winter
+1955	t		3.6.0		360						Scientific Nomenclature
+1956	t		3.6.1		361						Chemistry
+1957	p		3.6.1		coni						radical
+1958	p		3.6.1		jywi						radical
+1959	r		3.6.1		kem						chemical
+1960	p		3.6.1		drio						hydroxide
+1961	p		3.6.1		kyoy						oxy-acid
+1962	p		3.6.1		dyry						radical
+1963	t		3.6.2		362						Biology
+123	q		3.6.2	fti,kme,fpu	zbi	malbi		bilma	1	ill	disease
+2287	r		3.6.2,1.1.2		gei	jutsi	*				species
+2114	p		3.6.2,4.7.1		kymu	camcu	*				community
+1964	t		3.7.0		370						Mathematics
+1965	t		3.7.1		371						Mathematical Functions
+2192	p		3.7.1		qnun	fancu	*				function,arity
+1017	r		3.7.1		cmu	jalti		pilji		multiply	multiply,product,times,divide
+290	r		3.7.1		cwa	norma		cnano		norm	mean,average
+1966	r		3.7.1	dya	dum						remainder,modulo
+1967	p		3.7.1		jril						real
+2100	r		3.7.1	vyn,dum	dya	brato					quotient,divide
+2483	r		3.7.1		dyr	saclu	*				base,radix
+1968	p		3.7.1		fqnl						rational
+1969	q		3.7.1		vje						integer
+1970	p		3.7.1	cme	jyne						integral
+1971	r		3.7.1		piw						power,exponent,logarithm,base,e
+1321	r		3.7.1	gr	plw	sumji		sumji		sum	plus,add,sum,minus,subtract,moreover
+2507	p		3.7.1		qkoi	sinso	*				cosine
+1972	p		3.7.1		plem						complex
+2314	r		3.7.1		sun	konte					number,count,cardinal
+2128	p		3.7.1		cfyn	cimni	*				infinity,finite,infinitesimal,small
+2552	p		3.7.1		tany	tango	*				tangent
+2101	r		3.7.1	dya,kl	vyn	brato					inverse,divide
+1973	p		3.7.1		bril						derivative,rate
+2508	p		3.7.1		sain	sinso	*				sine
+1974	r		3.7.1,1.5.2		vrl						frame,reference,vertical,coordinate
+1975	t		3.7.2		372						Points, Lines and Surfaces
+736	p		3.7.2	baia	biar	bidje		korbi		edge	edge
+179	r		3.7.2	jyne	cme	spasi		canlu		space	measure,kernel
+1976	p		3.7.2		fpal						polyhedron
+605	r		3.7.2		gln	jaglo		jganu		angle	angle
+753	p		3.7.2		kuei	korva		kruvi		curve	locus
+2494	p		3.7.2	sluo	ksel	sarlu	*				helix
+806	q		3.7.2,1.3.1	vbn	psa	clina		linji	1	line	straight,line
+2495	p		3.7.2	ksel	sluo	sarlu	*				spiral
+934	p		3.7.2		qnum	numcu		namcu		number	number
+1977	p		3.7.2	qyr	qkur						vector,tangent
+1978	p		3.7.2		poin						vertex,point
+2528	p		3.7.2	biar	baia	spali					side
+1979	p		3.7.2		zgay						polygon
+2429	q		3.7.2,1.1.2	jin,vdr	zdi	penta					point
+624	r		3.7.2,1.1.3,3.7.4		tmy	limji		jimte		limit	limit
+988	r		3.7.2,1.4.4		gyo	pirle		panra		parallel	parallel
+1980	t		3.7.3		373						Shapes
+138	p		3.7.3		couo	balma		bolci		ball	sphere,ball
+1039	q		3.7.3	xbr	fsr	pilno		plita		plane	flat,surface,plane
+2322	p		3.7.3		fqiw	kubli	*				cube
+1981	p		3.7.3		kono						cone
+2457	p		3.7.3	canu	syry	rande					circle,round
+2477	p		3.7.3	gvyr	klyl	rolgu					cylinder,roll,rod,round
+2140	p		3.7.3		plue	clupa	*				loop
+764	p		3.7.3		skur	kurfa		kurfa	2	square	square
+1982	q		3.7.3		sti						symmetry
+2066	r		3.7.3	dyn	syo	-					axis
+2571	p		3.7.3	syry	tror	torsu+					torus
+2129	p		3.7.3	fol	vjou	cinje	*				wrinkle,crease
+2209	r		3.7.3,1.3.6	zia,jrm	fma	forma					shape,form
+879	r		3.7.3,1.4.2	syry,syo,juw	dyn	midju		midju		middle	center,midpoint
+2111	p		3.7.3,4.2.4,3.2.6	toum	jwuw	bulbi					bulb,swell
+1983	t		3.7.4		374						Relations of Logic and Mathematic
+2544	r		3.7.4	plm	bya	sucta	*				abstract,concrete
+818	r		3.7.4		kla	lodji		logji		logic	logic
+2142	p		3.7.4	qtem	vrer	cmaci	*				mathematics,expression
+2479	r		3.7.4	gul,fta,jrm	qre	rulni					rule,algorithm,procedure,recipe
+2143	p		3.7.4	vrer	qtem	cmaci	*				mathematics
+411	q		3.7.4,1.2.2	tso,stw,qkr,ge,qtr,fpe	dve	dreti		drani		correct	correct,right
+641	q		3.7.4,1.2.2	qtr,tso	sfa	falji		jitfa		false	false
+603	q		3.7.4,1.2.2	sfa,qkr,dve,ge	qtr	tradu		jetnu		true	true
+742	q		3.7.4,1.2.2		ska	satci	*	krasi		source	exact
+2384	r		3.7.4,1.3.2,4.4.5	fma,gvr	kym	morna	*				pattern
+2083	r		3.7.4,1.5.2	daun	sya	basni					basis,axiom
+2533	r		2.3.6,3.7.4	gu,gy	poa	sruma	*				assume
+1984	r		3.7.4,2.4.8	stm	kom						calculate,arithmetic,reckon
+2199	q		3.7.4,3.4.3	stw,ge,qtr,dve	qkr	fekto					fact
+2367	r		3.7.4,4.4.6		jia	mansa	*				satisfy
+1985	t		4.0.0		400						Human Objects and Relations
+1986	t		4.1.0		410						Artifacts
+1987	t		4.1.1		411						Containers
+1988	p		4.1.1		kuan						can
+1346	p		4.1.1		kara	bakso		tanxe		box	box
+780	p		4.1.1		scor	banse		lanka		basket	basket
+71	p		4.1.1		kaia	badlo		bakfu		bundle	package
+343	p		4.1.1		saia	sakli		dakli		bag	sack
+74	p		4.1.1		tuen	bakto		baktu		bucket	bucket
+1434	r		4.1.1	cul	vel	veslo		vasru		contain	contain,vessel,full
+339	p		4.1.1		vdra	drara		dacru		drawer	drawer
+140	p		4.1.1,4.1.2		piwl	batpi		botpi	1	bottle	bottle
+1989	t		4.1.2		412						Cooking and Eating
+1345	p		4.1.2		pana	panba		tansi		pan	pan
+2425	p		4.1.2		guan	patpe					pot
+979	p		4.1.2		pany	plata		palta		plate	dish,plate
+2574	p		4.1.2		fera	trali					tray
+2130	p		4.1.2		psoy	cinza	*				chopstick
+2307	p		4.1.2		qkei	ketli					kettle
+670	p		4.1.2		qkul	kupta		kabri		cup	cup
+1248	p		4.1.2		spun	sputa		smuci		spoon	spoon
+476	p		4.1.2		kfor	forka		forca		fork	fork
+1990	t		4.1.3		413						Household Tools
+2492	p		4.1.3		sara	sanre					parasol,umbrella
+601	p		4.1.3		jeni	nidla		jesni	1	needle	needle
+1392	p		4.1.3		gven	zavno		toknu		oven	oven
+734	p		4.1.3		qkom	komcu		komcu		comb	comb
+625	p		4.1.3		zryr	cirzo		jinci		shears	scissors
+162	p		4.1.3		quae	brocu		burcu		brush	brush
+1991	t		4.1.4		414						Other Household Artifacts
+2327	p		4.1.4		kuel	kurti					curtain
+2145	p		4.1.4	vdeo,jiwi	kriw	codji+					screen
+2523	p		4.1.4		ftul	sofna					sofa
+653	p		4.1.4		jume	tobme		jubme		table	table
+712	p		4.1.4		puyn	padzi		kicne		cushion	pad,cushion
+887	p		4.1.4		toma	matci	*	minji		machine	mat
+2123	p		4.1.4		scer	cersi					chair
+861	p		4.1.4		tere	spadi		matci	2	mat	mattress
+662	p		4.1.4		klow	jokla		junla		clock	clock
+1992	t		4.1.5		415						Clothes
+995	p		4.1.5		drew	cadre		pastu		robe	dress
+2415	p		4.1.5		fpan	panku					pant,trousers,sleeve
+2423	p		4.1.5		fpau	pastu	*				robe,tunic,gown
+52	p		4.1.5	psie,qoma	klem	butpa		-----			boot
+2336	p		4.1.5		plal	lapla					lap-lap
+336	p		4.1.5	qoma	psie	cutci		cutci		shoe	shoe
+739	p		4.1.5		gaio	kosta		kosta		coat	coat
+2157	p		4.1.5	csa	qnan	curtu					shirt,blouse
+1217	p		4.1.5		cnin	skara		skaci		skirt	skirt
+2250	p		4.1.5		dana	hozda					sock
+845	p		4.1.5		tama	kapma		mapku		cap	hat
+1357	q		4.1.5		tfu	resfu		taxfu		garment	garment,clothing
+527	p		4.1.5	psie	qoma	gluva		gluta		glove	glove
+1993	t		4.1.6		416						Parts of Clothes, and Jewelry
+2412	p		4.1.6		psai	packe					pocket
+100	p		4.1.6		buou	botni		batke		button	button
+591	p		4.1.6		vjue	djula		jemna		gem	jewel
+2292	p		4.1.6		qnyl	kalra					collar
+2106	p		4.1.6		xbuw	bruci					brooch
+1994	t		4.1.7		417						Cloth
+2315	p		4.1.7	kman	skan	konva					canvas
+1198	p		4.1.7	jrar	ksyl	colku		silka		silk	silk,spiderweb
+1325	p		4.1.7		jawu	lunli		sunla		wool	wool
+1995	t		4.1.8		418						Assembled Bulk Materials
+230	p		4.1.8		dair	tirca		cilta	2	thread	wire
+2554	p		4.1.8		ftai	tapni+					tape
+1412	p		4.1.8		gnua	tubli		tubnu		tube	pipe,tube
+2317	p		4.1.8		pqew	korce					cord,rope
+2099	p		4.1.8		pqia	boxla	*				sheet,foil
+697	p		4.1.8		qkar	karda		karda		card	card
+807	p		4.1.8		cnan	tcena		linsi		chain	chain
+2399	p		4.1.8		tene	netre					net
+229	p		4.1.8,4.1.7		fire	citre		cilta	1	thread	thread
+1996	t		4.2.0		420						Tools, Machines and Buildings
+1997	t		4.2.1		421						Tools and Weapons
+2377	p		4.2.1		fcai	metca					match
+917	p		4.2.1		cuem	mroza		mruli		hammer	hammer
+2091	p		4.2.1		fluy	bitce					whip
+1003	p		4.2.1		pene	penbi		penbi		pen	pen
+2131	p		4.2.1		cawo	cinza	*				tongs,pincers,pliers
+180	p		4.2.1		qlal	cavle		canpa		shovel	shovel
+2417	p		4.2.1		fciw	pantu	*				gun
+1492	q		4.2.1		sci	tarmu		xarci		weapon	weapon
+1026	p		4.2.1		stil	pinsi		pinsi		pencil	pencil
+564	p		4.2.1	fsn	tynl	bekli		janbe		bell	bell
+1040	p		4.2.1		plar	plado		plixa		plow	plow
+576	p		4.2.1		vbom	bomba		jbama		bomb	bomb
+50	p		4.2.1		xguw	borku		-----			bow,arrow
+342	p		4.2.1,4.1.3		fnau	najda		dakfu		knife	knife
+1998	t		4.2.2		422						Machines and Musical Instruments
+1999	q		4.2.2		cfy						instrument,musical
+1390	p		4.2.2		dvyn	telvi		tivni		television	television
+2436	p		4.2.2		fpin	plano					piano
+980	p		4.2.2		tuwy	dampa		pambe		pump	pump
+2268	p		4.2.2		gyar	jgita	*				guitar,violin
+2599	p		4.2.2		ciwu	xagri	*				oboe,clarinet,reed
+265	p		4.2.2	klau,bzo	qkia	tocki		ckiku		key	key
+2512	p		4.2.2		kmum	skani	*				computer
+2160	p		4.2.2		dmim	damri	*				drum
+2514	p		4.2.2	qkia	klau	sluko					lock
+475	p		4.2.2		teon	telfo		fonxa		telephone	telephone
+2203	p		4.2.2		tywy	flani	*				flute,pipe,whistle
+671	p		4.2.2		jiam	kamra		kacma		camera	camera
+2456	p		4.2.2		qoio	radlo					radio
+2000	p		4.2.2		xbam						trumpet,horn,brass
+2001	t		4.2.3		423						Transportation Devices and Parts
+429	p		4.2.3		cfai	salfa		falnu		sail	sail
+696	p		4.2.3	stre	fkar	tcaro		karce		automobile	car,truck
+1401	p		4.2.3		cwuo	trena		trene		train	train
+2369	q		4.2.3		gvy	marce	*				vehicle
+1222	p		4.2.3		qcue	skizo		skiji		ski	ski
+2301	p		4.2.3	fkar	stre	karti					cart,trailer
+2098	p		4.2.3		cana	botsu					boat
+2254	p		4.2.3		vjia	jakne	*				rocket
+556	p		4.2.3		vbra	breko		jabre		brake	brake
+1512	p		4.2.3		glui	krilu		xislu		wheel	wheel
+2478	p		4.2.3,3.2.6		fyni	rotca					fin,oar
+2002	t		4.2.4		424						Static Parts of Devices
+728	p		4.2.4		beol	skori		klupe		screw	bolt,screw
+2393	p		4.2.4		jino	nanda					knot
+2180	p		4.2.4	syry,jui	canu	djale					around,ring
+2337	r		4.2.4	tye,cun	fen	lasna	*				fasten,connect,attach
+1014	p		4.2.4		fpyn	pinda		pijne		pin	pin
+2499	p		4.2.4		trar	senta	*				layer,stratum
+77	p		4.2.4		blam	blada		balre		blade	blade
+397	p		4.2.4	junu	kliw	naldi		dinko		nail	nail
+514	p		4.2.4		xgou	gokru		genxu		hook	hook
+2003	t		4.2.5		425						Active Parts of Devices
+2342	p		4.2.5		ftow	lenzo					lens
+2343	p		4.2.5		gvew	levka					lever
+2532	p		4.2.5	tsi	spwy	sporu					spring
+2004	p		4.2.5		jiwi						projector,screen
+2585	p		4.2.5		vdeo	vidni	*				monitor,crt,screen,video
+864	p		4.2.5		duwi	motci		matra		motor	engine,motor
+2005	t		4.2.6		426						Building Materials and Parts
+536	p		4.2.6		paim	frama		greku	1	frame	frame
+2006	p		4.2.6	sya,baim	daun						support,foundation
+533	p		4.2.6	klyl	gvyr	kanra		grana	1	cane	rod
+2295	p		4.2.6		klum	kamju	*				column
+534	p		4.2.6		kuaw	stuka		grana	3	cane	stick
+2610	p		4.2.6	daun	baim	zbepi	*				support,pedestal,base,stand
+1340	p		4.2.6		baul	barta		tanbo		board	board
+509	p		4.2.6		xgai	trelu		garna		rail	rail
+2553	p		4.2.6		xgua	tapla	*				tile
+51	p		4.2.6,3.3.4	kuai	bryr	briku		-----			brick
+2007	t		4.2.7		427						Parts of Houses
+759	p		4.2.7		koaw	kruma		kumfa		room	room
+177	p		4.2.7		fcuy	cundo		canko		window	window
+413	p		4.2.7		diwu	trufa		drudi		roof	roof
+2008	p		4.2.7	pawa	psae						wall,fence
+820	p		4.2.7		flol	fordi		loldi		floor	floor
+132	p		4.2.7	psae	pawa	tcali		bitmu		wall	wall
+2121	p		4.2.7		quel	celna					shelf
+1185	p		4.2.7		sker	stire		serti		stairs	stair,staircase
+1465	p		4.2.7		stio	darto		vorme		door	door
+76	p		4.2.7		bnia	balko		balni		balcony	balcony
+2009	t		4.2.8		428						Houses and Other Buildings
+2231	p	15.0	4.2.8		dowu	hasfa					house,resident,reside
+2289	p		4.2.8		ksaw	kabna					cabin
+1547	p		4.2.8		stuo	nensu		zdani	2	nest	nest
+2232	p		4.2.8		vdyl	hasfa					building
+65	p		4.2.8		pwen	tenta		-----			tent
+2086	p		4.2.8		zbew	bedpu					bed
+2010	t		4.2.9		429						General and Abstract Artifacts
+888	r		4.2.9	fwa,tsy	cin	matci		minji		machine	machine
+2424	r		4.2.9	cin,tsy	fwa	patce					device,apparatus
+537	r		4.2.9		gom	truke		greku	2	frame	structure
+2402	r		4.2.9	tum	kma	nilce	*				equipment,furniture
+1424	r		4.2.9,1.5.2	ziu	tum	trime		tutci		instrument	tool,instrument
+2011	t		4.3.0		430						Food
+2012	t		4.3.1		431						Protein and Milk Products
+863	p		4.3.1		buiu	batra		matne		butter	butter
+752	p		4.3.1		kimi	krima		kruji		cream	cream
+247	p		4.3.1		kseo	nikri		cirla		cheese	cheese
+772	p		4.3.1		qkmy	malna		ladru		milk	milk
+48	p		4.3.1	koro	stai	bifte		-----			steak
+1102	p		4.3.1	stai	koro	mitro		rectu		meat	meat
+2013	t		4.3.2		432						Fruits and Sweets
+2371	p		4.3.2	vjiw	drma	marme					marmelade
+170	p		4.3.2		fcol	tcoko		cakla		chocolate	chocolate
+555	p		4.3.2		gmel	melno		guzme	1	melon	melon
+2291	p		4.3.2		kowo	kalko					cocoa
+2522	p		4.3.2		psow	sodva					soda,carbonated,coke
+2262	p		4.3.2	ftu	biaw	jbari	*				berry
+1149	p		4.3.2		qtaw	sakta		sakta		sugar	sugar
+586	p		4.3.2		vjiw	dzeli		jduli		jelly	jelly
+2014	t		4.3.3		433						Starch and Grains
+2407	p		4.3.3		dlnu	nudlo+					noodle
+55	p		4.3.3		qkao	grato		-----			cake
+2255	q		4.3.3		vda	jalna	*				starch
+2103	p		4.3.3		bene	breba					bread
+548	q		4.3.3	smem	xgu	grunu		gurni		grain	grain
+2015	t		4.3.4		434						Recreational Drugs
+2588	p		4.3.4	kuor	gvin	vinjo					wine
+2090	p		4.3.4	kuor	fpir	birju					beer
+2485	p		4.3.4		jiue	sagro					cigar
+618	p		4.3.4	gvin,fpir	kuor	likro		jikru		liquor	liquor
+1197	p		4.3.4		psye	sigre		sigja	2	cigar	cigarette
+2016	t		4.3.5		435						Vegetables and Other Foods
+1161	q		4.3.5		fki	milfa		sanmi		meal	meal
+218	q		4.3.5	crw	kqu	tcidi		cidja		food	food
+2491	p		4.3.5		psan	sandi	*				sandwich
+1298	p		4.3.5		psuw	supta		stasu		soup	soup
+2493	p		4.3.5		sawi	sanso	*				sauce
+2535	q		4.3.5	ftu	tsa	stagi	*				vegetable
+2490	p		4.3.5		tewa	salta	*				salad
+2017	p		4.3.5		siwi						spice
+2018	t		4.4.0		440						Information
+2019	t		4.4.1		441						Works of Art
+2185	p		4.4.1		jiul	draci	*				drama,play
+1030	p		4.4.1		fpyr	tcure		pixra		picture	picture
+1554	p		4.4.1		zymu	muzgi		zgike		music	music
+212	p		4.4.1	stor	kqnu	fikco		cfika		fiction	fiction
+323	p		4.4.1		kquy	bukcu		cukta		book	book
+1223	p		4.4.1		psyn	sinma		skina		cinema	cinema,movie
+2590	p		4.4.1	pror	krme	virsa					poem
+188	p		4.4.1		qtul	cartu		cartu		chart	map
+1061	p		4.4.1	krme	pror	proza		prosa		prose	prose
+2132	p		4.4.1	kqnu	stor	cisti					history
+809	p		4.4.1		xgur	stuci		lisri		story	story
+1032	r		4.4.1,4.4.5		pla	danci		platu	1	plan	plan
+2020	t		4.4.2		442						Other Documents
+2405	p		4.4.2		beyl	noxta	*				memo,note,notice
+2021	r		4.4.2		der						describe
+1497	p		4.4.2		stul	lerci		xatra		letter	letter
+2267	p		4.4.2		vjin	jgina	*				gene
+2081	p		4.4.2		dyrn	barnu	*				journal,newspaper,magazine
+2435	q		4.4.2,2.3.2		vdy	pinka	*				comment
+2473	r		4.4.2,4.7.1	ga,jil,jrm	tri	ritli	*				rite,ceremony,ritual
+1016	p		4.4.2,4.7.2		spia	ketpi		pikta		ticket	ticket
+568	p		4.4.2,4.7.3		vdaw	kanti		janta		account	bill
+573	p		4.4.2,4.7.4		spau	paspo		jaspu		account	passport
+2022	t		4.4.3		443						Records and Information
+2379	q		4.4.3	qkia,saw	bzo	mifra	*				code,cypher,encrypt
+2183	q		4.4.3		dva	dokta					document
+779	p		4.4.3		flyl	flaci		lanci		flag	flag
+1059	q		4.4.3	pym	fpr	capri		prina		print	print
+95	q		4.4.3		sta	marka		barna		mark	mark
+2023	q		4.4.3	xim,dre	vbl						label
+993	p		4.4.3		xgyn	pidri		papri		page	page
+1467	q		4.4.3		zda	rirda		vreji		record	record,medium
+2167	r		4.4.3,3.7.4		dal	datni	*				datum,statistic
+66	p		4.4.3,4.7.2		dvro	virta		-----			advertise
+2024	t		4.4.4		444						Signs and Symbols
+2279	r		4.4.4	der,vbl	dre	judri	*				address
+348	r		4.4.4	xue,srn,stm	pon	retpi		danfu	1	answer	answer,question
+2025	r		4.4.4		qna						connotation
+1209	r		4.4.4	vbr	sni	sanpa		sinxa		represent	mean,sign
+669	r		4.4.4		viw	vidju		jvinu		scene	view
+286	r	25.0	4.4.4	vbl,xgnl	xim	namci		cmene		name	name
+971	q		4.4.4		gzn	nuzvo		nuzba		news	news
+2172	r		4.4.4,4.5.3	qrau	tem	detri	*				date,time
+2026	t		4.4.5		445						Ideas
+2345	r		4.4.5	qew,tri	jil	lidji					religion
+786	r		4.4.5	dur	qar	larte		larcu		art	art
+2122	r		4.4.5	jil	qew	censa	*				holy,sacred
+2027	r		4.4.5	toi	sml						model
+2028	r		4.4.5	sml	toi						toy
+1194	r		4.4.5		xno	vidre		sidbo		idea	idea
+542	r		4.4.5,4.7.2	qar	dur	gotri		gundi		industry	industry
+2029	t		4.4.6		446						Linguistics and Language Elements
+83	r		4.4.6	quo	gua	lengu		bangu		language	language
+2595	q		4.4.6		gvo	volsa					voice
+1428	q		4.4.6	sni,qury	vbr	purda		valsi		word	word
+2217	q		4.4.6		zga	gerna	*				grammar,syntax
+2470	r		4.4.6		zim	rimni	*				rhyme
+2030	t		4.4.7		447						\protect\Guaspi\ Grammatical Categories
+2031	p		4.4.7		tirl						article
+2032	p		4.4.7	vumu	kona						consonant
+889	p		4.4.7	kona	vumu	marli		minli		mile	vowel
+2104	p		4.4.7	vbr	qury	bridi	*				predicate
+2033	p		4.4.7	gna,dlmo	skam						case,parameter
+2034	p		4.4.7		spro						pronoun
+796	p		4.4.7		tler	letra		lerfu		letteral	letter
+2035	p		4.4.7	zdua	triy						restrict,phrase
+2036	p		4.4.7		dinu						tone
+2037	p		4.4.7	zdua	garm						assert
+2038	p		4.4.7	gna,skam,qin	dlmo						modal
+2039	p		4.4.7		cimu						mood
+2541	p		4.4.7		zdua	steti					phrase,sentence,argument
+2372	r		4.4.7,1.1.3,1.5.6		zin	marni	*				referent
+2040	t		4.5.0		450						Units of Measure
+2041	t		4.5.1		451						Units of Time
+1252	p		4.5.1		dman	sekmi		snidu		second	second
+936	p		4.5.1		jani	nirne		nanca		year	year
+2277	p		4.5.1	tem	qrau	jorta					hour
+859	p		4.5.1		jeme	mensa		masti		month	month
+874	p		4.5.1		tyny	minta		mentu		minute	minute
+408	p		4.5.1		vdia	denli		donri		daytime	day
+588	p		4.5.1		xbai	likta		jeftu		week	week
+2042	t		4.5.2		452						Units of Other Dimensions
+2043	p		4.5.2		dini						radian,angle
+2300	r		4.5.2	kun	ful	kanli					quantity,ful
+1092	p		4.5.2		cmol	molro	*	ranti		soft	mole
+2304	p		4.5.2		gvyn	kelvo	*				kelvin,degree
+2115	p		4.5.2		dean	cando	*				candela
+2308	p		4.5.2		kyam	kigra					kilogram
+2540	p		4.5.2		stir	stero	*				steradian
+530	p		4.5.2		vdei	dugri		gradu		unit	degree
+2378	p		4.5.2		dmem	metro					meter
+2219	p		4.5.2		gram	gramo					gram
+2432	r		4.5.2,4.7.3		cni	pesra					money,piece,dollar
+2044	t		4.6.0		460						Categories of Humans and Others
+2045	t		4.6.1		461						Reproductive and Family Status
+2046	r	14.0	4.6.1		cil						child
+939	p		4.6.1		dvyr	mrenu		nanmu		man	man
+462	r		4.6.1		fmy	femdi		fetsi		female	female
+960	p		4.6.1		gnue	nirli		nixli		girl	girl
+1056	q		4.6.1		pso	pernu		prenu		person	person
+956	q		4.6.1		cfn	fumna		ninmu		woman	woman
+2376	r		4.6.1		vyl	mendi					male
+2252	q		4.6.1		vdm	humni					human
+938	p		4.6.1		vboi	botci		nanla		boy	boy
+2047	r		4.6.1,4.6.2	bia	bew						adult
+221	r		4.6.1,4.6.2	bew	bia	cinta		cifnu		infant	baby
+2555	p		4.6.1,4.6.2		tfir	tarbi	*				embryo,fetus
+2048	t		4.6.2		462						Family Relations
+2547	p		4.6.2		cfyl	sunho					son
+996	p		4.6.2		fter	farfu		patfu		father	father
+2107	p		4.6.2		trer	brudi					brother
+836	p		4.6.2		term	matma		mamta		mother	mother
+2049	p		4.6.2		qwow						sibling
+2526	p		4.6.2		soro	sorme					sister
+2171	p		4.6.2		drya	detra					daughter
+2050	t		4.6.3		463						Ordinary Professions
+124	p		4.6.3		jror	bilca		bilni		military	warrior
+2387	p		4.6.3		skri	mukri					secretary
+1266	p		4.6.3		dmyl	solda		sonci		soldier	soldier
+1332	p		4.6.3		stue	stude		tadni		study	student
+2451	p		4.6.3,4.7.4		pliw	pulji	*				police
+567	p		4.6.3,4.7.4		plma	konsu		jansu		diplomat	diplomat,consul
+2051	t		4.6.4		464						Other Professions
+2589	p		4.6.4	juou	fuiu	vipsi	*				deputy,vice
+574	r		4.6.4		ken	kapta		jatna		captain	captain
+2236	p		4.6.4	fuiu,bwu	juou	helba					assistant
+210	p		4.6.4		vdem	gandi		cevni		god	god
+2052	t		4.7.0		470						Human Society
+2053	t		4.7.1		471						Culture
+2370	r		4.7.1	gul	dmo	marde	*				moral,rule
+2411	r		4.7.1	cim	fai	oe					may,entitle
+2480	r		4.7.1	fyn,qre,cim,dmo,fta,zno,jrm	gul	rulni					must,rule,oblige,require,imperative
+2353	q		4.7.1	zgn	spi	logli@					culture,person,people
+2551	r		4.7.1		try	tadnu	*				tradition
+2054	r		4.7.1		tue						culture
+2055	t		4.7.2		472						Business
+126	r		4.7.2		qur	curdi		binra		insure	insure,peril,premium
+674	q		4.7.2		ski	kompi		kagni		company	company
+176	r		4.7.2,2.4.4	ven,din	dia	batmi		canja		exchange	trade,exchange,barter
+484	r		4.7.2,2.4.4		frw	tifru		friti		offer	offer,price
+2056	t		4.7.3		473						Finance and Money
+585	p		4.7.3		cenu	cmeni		jdini		money	coin,bill,money
+372	r		4.7.3	jen,kre	cia	djeta		dejni		owe	owe
+2057	r		4.7.3	cia,kre	jen						loan,lend,rent,interest
+595	r		4.7.3		jrn	jurna		jerna		deserve	earn
+2318	r		4.7.3	cia,tew,jen	kre	kredi					credit
+1052	r		4.7.3		plr	prali		prali		gain	profit
+584	r		4.7.3	sol	pra	prati		jdima		cost	price
+2433	r		4.7.3	pra	sol	petci					pay
+2058	t		4.7.4		474						Government
+468	r		4.7.4	gul	fyn	lilfa		flalu		law	obligation
+587	p		4.7.4		zina	poldi		jecta		polity	nation,citizen
+594	p		4.7.4		jimi	narmi		jenmi		army	army
+318	r		4.7.4		vei	cteki		cteki		tax	tax
+1549	r		4.7.4,4.7.1		kei	tsime		zekri		crime	crime
+0						*-----		-----			
+1						*-----		-----			
+2						*-----		-----			
+3						*-----		-----			
+4						*bordo		-----			
+5						*brihe		-----			
+6						*bruci		-----			
+7						*bucto		-----			
+8						*cabli		-----			
+9						*catra		-----			
+10						*cimpe		-----			
+11						*ckafe		-----			
+12						*dalra		-----			
+13						*farsa/i/o		-----			
+14						*fluro		-----			
+15						*fraki		-----			
+16						*glopa		-----			
+17						*gorla		-----			
+18						*gumbo		-----			
+19						*lansa		-----			
+20						*larka		-----			
+21						*makri		-----			
+22						*manga		-----			
+23						*mirdo		-----			
+24						*negvo		-----			
+25						*norga/i/o		-----			
+26						*nukle		-----			
+27						*nurgui		-----			
+28						*panhi		-----			
+29						*parka		-----			
+30						*patmi		-----			
+31						*perla		-----			
+32						*piplo		-----			
+33						*polka/i/o		-----			
+34						*porto		-----			
+35						*pozvo		-----			
+36						*rinda/i/o		-----			
+37						*rorpeu		-----			
+38						*sakhi		-----			
+39						*satni		-----			
+40						*sekre		-----			
+41						*suske		-----			
+42						*svera/i/o		-----			
+43						*talna/i/o		-----			
+44						*troti		-----			
+45						*volta		-----			
+46						-----		-----			
+47						-----		-----			
+57						pandi		-----			
+58						pesro		-----			
+59						pesta		-----			
+61						rubli		-----			
+62						rulpi		-----			
+63						setci2		-----			
+67						*voidru		bacru		utter	
+68						*banhane		badna		banana	
+75						*bulbi		balji		bulb	
+79						*nurbia		bancu		is beyond	
+80						*curmao		bandu	1	defend	
+81						*curmaokamda		bandu	2	defend	
+82						-----		banfi		amphibian	
+94						*barcu		barja		bar	
+97						*purclamao		basna		emphasize	
+98						*noipli		basti		replace	
+101						-----		bavmi		barley	
+102						-----		baxso		Malay-Indonesian	
+104						-----		bemro		North American	
+106						-----		bengo		Bengali	
+107						*notsitsui		benji	2	send	
+109						*sunho		bersa		son	
+110						*nordi		berti		north	
+114						*huirvei		betri		tragedy	
+116						*cmatro		bidju		bead	
+118						*bitce		bikla		whip	
+119						*folrultoi		bilga	2	obliged	
+120						*nurfolrui		bilga	1	obliged	
+121						*malveo		bilma	2	ill	
+122						*nurdje		bilma	3	ill	
+125						-----		bindo		Indonesian	
+128						*birju		birje		beer	
+136						*bloku		bliku		block	
+137						*botsu		bloti		boat	
+141						-----		boxfo		sheet	
+144						-----		bratu		hail	
+145						-----		brazo		Brazilian	
+147						*katpua		bridi		predicate	
+150						-----		brito		British	
+151						-----		broda		predicate var 1	
+152						-----		brode		predicate var 2	
+153						-----		brodi		predicate var 3	
+154						-----		brodo		predicate var 4	
+155						-----		brodu		predicate var 5	
+156						*brudi		bruna		brother	
+157						-----		budjo		Buddhist	
+160						*pundo		bunda		pound	
+161						*brona		bunre		brown	
+163						*socycou		burna		embarrassed	
+164						*samkeo		cabna	2	concurrent	
+166						*patce		cabra		apparatus	
+167						*horto		cacra		hour	
+171						*konce		calku		shell	
+172						*vijgoi		canci		vanish	
+173						*norkao		cando	1	idle	
+174						*nurkaoflo		cando	2	idle	
+182						*intestini		canti	2	gut	
+185						*karti		carce		cart	
+191						*pucto		catke		push	
+194						*mormao		catra		kill	
+195						nu condi		caxno		shallow	
+196						*tamreo		cecla	1	launcher	
+197						*zbutamreo		cecla	2	launcher	
+199						*munce		cecmu		community	
+200						*hiskeo		cedra		era	
+201						*laacke		cedra		era	
+202						*telkeo		cedra		era	
+203						-----		cenba		vary	
+204						*gadyflo		censa		holy	
+205						*sento		censa		holy	
+206						*centi		centi		.01	
+207						-----		cerda		heir	
+211						*sacmao		cfari		happen	
+213						tsero2		cfila		flaw	
+214						-----		cfine		wedge	
+215						-----		cfipu		confusing	
+217						-----		cicna		cyan	
+219						*tuedji		cidni		knee	
+220						*hidro		cidro		hydrogen	
+222						-----		cigla		gland	
+225						*klimao		ciksi		explain	
+226						*rezlii		cilce		wild	
+227						*cetlo		cilmo		moist	
+231						*nurska		cimde		dimension	
+232						rarkeo		cimni		infinite	
+236						-----		cinje		wrinkle	
+237						*sekta		cinki		insect	
+243						-----		cinza		pliers	
+250						*sisto		ciste		system	
+253						*hisri		citri		history	
+254						*ninpai		citsi		season	
+258						-----		ckabu		rubber	
+261						*bedpu		ckana		bed	
+263						-----		ckasu		ridicule	
+267						*kunci		ckini		related	
+270						*pansu		ckunu		conifer	
+272						*langa		clani		long	
+273						*clesi		claxu		without	
+274						-----		clika		mossy	
+275						*pasko2		clira	2	early	
+276						*tsepao		clira	1	early	
+277						*foacka		clite		polite	
+278						*clegoi		cliva	3	leave	
+279						*godzi2		cliva	1	leave	
+280						*sacgoi		cliva	2	leave	
+281						-----		clupa		loop	
+282						numsensi		cmaci		mathematics	
+284						*monca		cmana		mountain	
+285						-----		cmavo		structure word	
+289						*punkra		cmoni		moan	
+295						*pubmo		cnisa		lead	
+296						*nilca1		cnita		beneath	
+297						*cetcea		cokcu		soak up	
+301						*tovnea		cpana		upon	
+302						-----		cpare		climb	
+303						*begco		cpedu		ask	
+304						-----		cpina		pungent	
+305						*radjo		cradi		radio	
+307						*curta		creka		shirt	
+308						blusa1		creka		shirt	
+309						*frutoa		crepu		harvest	
+310						-----		cribe		bear	
+311						-----		crida		demon	
+313						*cibra		cripu		bridge	
+315						*cimfui		critu		autumn	
+316						-----		ctaru		tide	
+319						-----		ctile		petroleum	
+320						*cedzu		ctino		shadow	
+322						*rande		cukla		round	
+325						*blicu		cumki		possible	
+326						*selsai		cumla		humble	
+327						-----		cunmi		millet	
+328						canse1		cunso		random	
+330						*proju		cupra		produce	
+333						punfo1		curve		pure	
+341						-----		dadjo		Taoist	
+345						*ramgu		damri		drum	
+347						*nabretpi		danfu	2	answer	
+351						*fu skapypuo		danre		pressure	
+352						*danse		dansu		dance	
+353						*cmanuryreo		danti	2	projectile	
+354						*nu tamreo		danti	3	projectile	
+355						*nuryreo		danti	1	projectile	
+357						*kafcue		dapma		curse	
+359						*targo		darlu		argue	
+361						*druria		darsi		audacity	
+363						*packe		daski		pocket	
+364						*respli		dasni		wear	
+365						*hutri		daspo		destroy	
+366						-----		dasri		ribbon	
+367						-----		datka		duck	
+368						fekto2		datni		data	
+369						*decti		decti		.1	
+370						*dedjo		degji	1	finger	
+371						djoto		degji	2	finger	
+373						*galno		dekpu		gallon	
+374						*dekto		dekto		10	
+375						-----		delno		candela	
+376						-----		dembi		bean	
+378						*mronei		denmi		dense	
+381						*ctimoa		derxi		heap	
+382						*kuksiu		desku	2	shake	
+383						siltu2		desku	1	shake	
+384						*delsaa		detri		date	
+385						*krostimao		dicra	1	interrupt	
+386						*stimao		dicra	1	interrupt	
+389						*cikli		dikni	2	regular	
+390						*herzi		dikni	3	regular	
+391						rilri1		dikni	1	regular	
+392						brato2		dilcu		quotient	
+394						*normuvfui		dimna		fate	
+395						*nurbai		dinju	1	building	
+396						balci1		dinju	2	building	
+399						nu kreni		dirce		radiate	
+401						*nilca2		dizlo		low	
+403						nu denli		djedi		full day	
+405						*rinje		djine		ring	
+409						*dotca/i/o		dotco		German	
+410						*stafikco		draci		drama	
+412						*notbi		drata		other	
+414						-----		dugri		logarithm	
+415						*moutsu		dukse		excess	
+416						*bufpo		dukti		opposite	
+418						*salcea		dunja	1	freeze	
+419						saldi2		dunja	2	freeze	
+420						*minpuu		dunku		anguish	
+423						*paslinkui		dzena		elder	
+424						-----		dzipo		Antarctican	
+425						*duvri		facki		discover	
+430						*torpalkui		famti		aunt or uncle	
+431						-----		fancu		function	
+432						*notgui		fange		alien	
+433						*fando		fanmo		end	
+434						-----		fanri		factory	
+435						*kakliu		fanta	2	prevent	
+436						*norveicko		fanta	3	prevent	
+437						*pakstimao		fanta	1	prevent	
+438						-----		fanva		translate	
+439						*nurkoucko		fanza	2	annoy	
+440						*pozplu		fanza	1	annoy	
+441						*pozfa		fapro		oppose	
+442						*felda		farlu		fall	
+443						*dirco		farna		direction	
+446						fekto1		fatci		fact	
+447						*fanve		fatne		reverse	
+450						-----		femti		1E-15	
+451						*nartymao		fendi	1	divide	
+452						*parmao		fendi	2	divide	
+455						*frelo		fenki		crazy	
+458						*-----		fepni		cent	
+459						-----		fepri		lung	
+463						*fighe		figre		fig	
+464						-----		filso		Palestinian	
+466						tekto2		finti	2	compose	
+469						-----		flani		flute	
+470						*kroli		flecu		flow	
+474						-----		fonmo		foam	
+477						*frasa/i/o		fraso		French	
+478						*ponda		frati		react	
+479						*tsenordri		fraxu		forgive	
+481						*frika/i/o		friko		African	
+483						-----		frinu		fraction	
+485						-----		frumu		frown	
+486						*kopca		fukpi		copy	
+488						*gudcae		funca	2	luck	
+489						*zalcae		funca	3	luck	
+490						canse2		funca	1	luck	
+493						*daspa		fuzme		responsible	
+494						kuvga1		gacri		cover	
+495						kuvga2		gacri	2	cover	
+496						-----		gadri		article	
+497						*cejmao		galfi		modify	
+500						*klogu		ganlo		closed	
+506						*likvao		gapci	2	gas	
+507						*vapro		gapci	1	gas	
+513						-----		gento		Argentinian	
+516						*takrulsei		gerna		grammar	
+518						*gigdo		gigdo		1E9	
+521						setci1		girzu	2	group	
+522						-----		gismu		root word	
+523						*hatro		glare		hot	
+524						*hapci		gleki		happy	
+526						*gleca/i/o		glico		English	
+528						-----		gocti		1E-24	
+529						-----		gotro		1E24	
+531						*gramo		grake		gram	
+532						*polji		grana	2	cane	
+535						*gresa		grasu		grease	
+544						-----		gunma		jointly	
+545						rolgu1		gunro		roll	
+546						-----		gunse		goose	
+549						-----		guska		scrape	
+552						-----		gutci		cubit	
+553						-----		gutra		womb	
+554						*melhone		guzme	2	melon	
+558						-----		jakne		rocket	
+559						*nurcko		jalge		result	
+560						-----		jalna		starch	
+561						-----		jalra		cockroach	
+565						*ganbardji		janco		shoulder	
+566						*muoblo		janli		collide	
+569						-----		jarbu		suburb	
+570						*vizlei		jarco		show	
+571						*vizmao		jarco		show	
+575						*rulni		javni		rule	
+577						*cmafru		jbari		berry	
+579						*jetmao		jbera		borrow	
+581						*hardu		jdari		firm	
+583						*cmacea		jdika		decrease	
+589						-----		jegvo			
+592						tcaku1		jenca		shock	
+593						-----		jendu		axle	
+596						*jangoi		jersi	1	chase	
+597						*pranyprigoi		jersi	2	chase	
+598						*prigoi		jersi	3	chase	
+599						-----		jerxo		Algerian	
+600						*penta		jesni	2	needle	
+602						-----		jetce		jet	
+604						-----		jgalu		claw	
+607						*nanda		jgena		knot	
+608						*genhe		jgina		gene	
+609						*pu selrispe		jgira		pride	
+610						-----		jgita		guitar	
+611						*snire		jibni		near	
+612						*fu perpli		jibri		job	
+613						*tuakle		jibri		job	
+614						*misduo		jicla		stir	
+615						basni1		jicmu		basic	
+616						-----		jijnu		intuit	
+619						-----		jilka		alkali	
+620						-----		jilra		jealous	
+622						*saadja		jimpe	1	understand	
+623						*siodja		jimpe	2	understand	
+631						*cuthou		jinto		well	
+633						*nu livdai		jinzi	2	innate	
+634						-----		jinzi	1	innate	
+635						-----		jipci		chicken	
+636						*bekfao		jipno	3	tip	
+637						*penta		jipno	2	tip	
+638						*petfao		jipno	1	tip	
+639						*horno		jirna		horn	
+640						-----		jisra		juice	
+642						*troli		jitro	1	control	
+644						-----		jivbu		weave	
+646						*kinkaa		jmaji		gather	
+647						-----		jmifa		shoal	
+648						*sumduo		jmina		add	
+649						*tenmao		jmina		add	
+651						-----		jordo		Jordanian	
+654						*sitnamci		judri		address	
+655						*steti		jufra		sentence	
+656						-----		jukni			
+658						*netre		julne		net	
+660						*-----		jungo	1	Chinese	
+661						*junga/i/o		jungo	2	Chinese	
+664						*nu skatio		junta		weight	
+665						*bakteri		jurme		bacteria	
+666						-----		jursa		severe	
+667						*speci		jutsi		species	
+668						-----		juxre		clumsy	
+672						-----		kadno		Canadian	
+676						*celna		kajna		shelf	
+679						*ctuda		kalci		feces	
+681						-----		kalsa		chaotic	
+683						*vrejuo		kamju		column	
+685						*kumtu		kampu		common	
+687						*konte		kancu		count	
+688						-----		kandi		dim	
+689						-----		kanji		calculate	
+694						-----		kanxe		conjunction	
+695						*kambi		karbi		compare	
+698						*kusti		kargu		costly	
+699						*kalra		karli		collar	
+700						*nuzveo		karni		journal	
+702						*janjua		kavbu	1	capture	
+703						*notkei		kecti		pity	
+704						*pleci		kelci		play	
+705						-----		kelvo		kelvin	
+706						-----		kenra		cancer	
+707						-----		kensa		outer space	
+708						*herfa		kerfa		hair	
+709						*sorgu		kerlo		ear	
+710						-----		ketco		South American	
+711						*holdu		kevna		cavity	
+713						*?????		kijno		oxygen	
+714						*kilto		kilto		1000	
+716						-----		kisto		Pakistani	
+718						*metkra		klaku		weep	
+719						*godzi1		klama	1	come	
+720						kamla1		klama	2	come	
+721						muvdo2		klama	4	come	
+722						traci2		klama	3	come	
+723						*canli		klani		amount	
+726						*cloro		kliru		chlorine	
+727						*kleni		kliti		clay	
+729						*nurjiu		kluza	1	loose	
+730						blusa2		kluza	2	loose	
+731						*kolhe		kobli		cabbage	
+732						-----		kojna		corner	
+735						-----		konju		cone	
+740						-----		kramu		acre	
+748						*krisitali		krili		crystal	
+751						-----		kruca		intersect	
+754						-----		kubli		cube	
+755						-----		kucli		curious	
+756						*komfu		kufra		comfort	
+757						dilko1		kukte		delicious	
+758						*kultu		kulnu		culture	
+760						*camle		kumte		camel	
+762						*niryrarveo		kunti		empty	
+763						*kurjao		kurfa	1	square	
+769						*lupsu		labno		wolf	
+770						*cpula		lacpu		pull	
+771						*kaokri		lacri		depend	
+778						*proteini		lanbi		protein	
+781						-----		lanli		analyze	
+783						*metveo		lante		can	
+787						-----		lasna		fasten	
+789						*romni		latmo		Latin	
+790						-----		latna		lotus	
+791						-----		lazni		lazy	
+792						tokna1		lebna		gain	
+793						*lenzo		lenjo		lens	
+795						*tsefui		lerci		late	
+797						-----		libjo		Libyan	
+798						*fregoi		lidne	2	lead	
+799						*neafre		lidne	1	lead	
+800						*pasgoi		lidne	3	lead	
+802						*lidji		lijda		religion	
+805						*linkoa		linji	2	line	
+810						-----		liste		list	
+811						-----		litce		liter	
+812						*flidu		litki		liquid	
+813						*godzi		litru	3	travel	
+814						kamla2		litru	2	travel	
+815						traci1		litru	1	travel	
+817						-----		livla		fuel	
+819						logla		lojbo		Lojbanic	
+821						-----		lorxu		fox	
+822						-----		lubno		Lebanese	
+823						-----		lujvo		affix compound	
+825						*refcle		lunbe		bare	
+826						*lunra		lunra		lunar	
+827						*flicea		lunsa		condense	
+828						-----		mabla		bloody	
+829						*mamla		mabru		mammal	
+830						-----		macnu		manual	
+831						*kalroa		makcu	2	mature	
+832						*rapcu		makcu	1	mature	
+833						madji		makfa		magic	
+834						*magne		maksi		magnet	
+837						*lidfia		manci	1	wonder	
+838						*reible		manci	2	wonder	
+839						punfo1		manfo	1	uniform	
+840						rilri2		manfo	2	uniform	
+842						-----		manri		reference	
+843						*cnicmamao		mansa		satisfy	
+847						*?????		mapti	2	fit	
+848						*fomsao		mapti	1	fit	
+849						*harko		marbi		shelter	
+850						*tcabou		marce		vehicle	
+851						*kakrui		marde	1	morals	
+852						*zavkao		marde	2	morals	
+853						*?????		margu		mercury	
+856						-----		marna		hemp	
+860						*tciro		matci	1	mat	
+865						-----		mavji		oats	
+867						*hedfre		mebri		brow	
+868						*megdo		megdo		1E6	
+869						-----		mekso		MEX	
+871						-----		meljo		Malaysian	
+873						*sorme		mensi		sister	
+875						*merka/i/o		merko		American	
+877						-----		mexno		Mexican	
+880						*fu smisri		mifra		code	
+882						*mikti		mikri		1E-6	
+883						*milti		milti		.001	
+890						*krefansui		minra		reflect	
+893						-----		mirli		deer	
+895						-----		misro		Egyptian	
+896						*metro		mitre		meter	
+899						spali2		mlana		side	
+901						*nurmou		mleca		less	
+902						-----		mledi		mold	
+903						*lunfoa		mluni		satellite	
+904						*ckepea		mokca	3	point	
+905						*corkeo		mokca	2	point	
+906						*nurlia		mokca	1	point	
+909						-----		molro		mole	
+911						-----		morko		Moroccan	
+912						forma2		morna		pattern	
+914						-----		mosra		friction	
+915						-----		mraji		rye	
+918						-----		mucti		immaterial	
+922						-----		munje		universe	
+924						-----		murse		glimmering	
+925						*kurti		murta		curtain	
+926						-----		muslo		Islamic	
+927						*mutce		mutce		extreme	
+928						*muvmao		muvdu	2	move	
+929						muvdo1		muvdu	1	move	
+930						-----		muzga		museum	
+931						*nable		nabmi		problem	
+932						*mendi		nakni		male	
+935						*breba		nanba		bread	
+940						*nanti		nanvi		1E-9	
+943						*norsti		natfe		contradict	
+944						*fragui		natmi		nation	
+945						*?????		navni		neon	
+950						*nenri		nenri		in	
+953						*niklo		nikle		nickel	
+954						-----		nilce		furniture	
+955						-----		nimre		citrus	
+957						*nervi		nirna		nerve	
+959						-----		nivji		knit	
+961						*gaabra		nobli	1	noble	
+962						*ganpoi		nobli	2	noble	
+963						*corlerci		notci	2	message	
+964						*drimao		notci	1	message	
+965						-----		nukni		magenta	
+966						*drucue		nupre	1	promise	
+967						*norduocue		nupre	2	promise	
+968						*farlai		nurma	1	rural	
+969						*farlaicli		nurma	2	rural	
+973						*parti		pagbu		part	
+975						*djudi		pajni		judge	
+976						*mutzalkao		palci		evil	
+977						*pantu		palku		pants	
+978						*trali		palne		tray	
+982						-----		pandi		punctuate	
+983						*penja		panje		sponge	
+984						*kaptrigru		panka	2	park	
+985						*publai		panka	1	park	
+986						-----		panlo		slice	
+990						*nu maafra		panzi	1	offspring	
+991						*sundea		panzi	2	offspring	
+992						*tciha		panzi	3	offspring	
+994						brato1		parbi		ratio	
+998						*ketli		patxu	2	pot	
+999						*patpe		patxu	1	pot	
+1002						*versa		pemci		poem	
+1006						*jmite		penmi		meet	
+1009						*persa		perli		pear	
+1011						-----		petso		1E15	
+1013						*pikti		picti		1E-12	
+1015						*poirbeo		pikci		beg	
+1025						*nu vikcue		pinka		comment	
+1028						*hompi		pinxe		drink	
+1029						*?????		pipno		piano	
+1033						tekto1		platu	2	plan	
+1034						*petci		pleji		pay	
+1035						-----		plibu		pubic	
+1036						*telfoa		plini		planet	
+1037						*valti		plipe		leap	
+1041						-----		pluja		complicated	
+1042						fu pluci		pluka	2	pleasant	
+1046						-----		polno		Polynesian	
+1047						*ponja/i/o		ponjo		Japanese	
+1051						-----		porto		Portuguese	
+1053						*cluva		prami		love	
+1054						*purfe		prane		perfect	
+1057						*kenti		preti		question	
+1063						*spori		pruni	1	elastic	
+1067						*polsi		pulji		police	
+1068						-----		pulni		pulley	
+1071						*pasko1		purci		past	
+1074						*razpli		racli		sane	
+1075						-----		ractu		rabbit	
+1076						-----		radno		radian	
+1077						-----		rafsi		affix	
+1079						-----		rakso		Iraqi	
+1080						*fatru		raktu		trouble	
+1081						*bromou		ralci	2	delicate	
+1082						dilko2		ralci	1	delicate	
+1085						*norgaucue		randa		yield	
+1086						*livpae		rango		organ	
+1087						*nu praduo		ranji	1	continue	
+1088						*nu selpramao		ranji	2	continue	
+1089						-----		ranmi		myth	
+1090						-----		ransu		bronze	
+1093						-----		ranxi		irony	
+1094						-----		rapli		repeat	
+1095						*nornurmao		rarna	2	natural	
+1096						*nu livdai		rarna	3	natural	
+1097						*stokai		rarna	4	natural	
+1100						-----		ratni		atom	
+1103						*humni		remna		human	
+1105						*stofaubei		renvi	3	survive	
+1106						*stomou		renvi	2	survive	
+1107						stolo2		renvi	1	survive	
+1108						-----		respa		reptile	
+1110						*tasgu		rigni		disgusting	
+1111						*?????		rijno		silver	
+1113						*clifaosoa		rimni		rhyme	
+1117						*jmitaa		rinsa		greet	
+1118						*nurpio		rirci		rare	
+1119						*maafra		rirni	2	parent	
+1120						*penre		rirni	1	parent	
+1125						*fomvei		ritli	2	rite	
+1126						*tepvei		ritli	1	rite	
+1127						*darsto		rivbi	1	avoid	
+1128						*kovgoi		rivbi	2	avoid	
+1130						*?????		romge		chrome	
+1131						-----		ropno		European	
+1132						*maafra		rorci		procreate	
+1137						*flicea		runme		melt	
+1139						-----		rupnu		dollar	
+1140						rusko		rusko		Russian	
+1141						*nurmao		rutni		artifact	
+1142						*srodou		sabji		provide	
+1143						*kabni		sabnu		cabin	
+1144						*metca		sacki		match	
+1145						-----		saclu		decimal	
+1146						-----		sadjo		Saudi	
+1147						*makcpu		sakci		suck	
+1150						*cmikeo		salci	2	celebrate	
+1151						*grarisdou		salci	1	celebrate	
+1152						*haicke		salci	3	celebrate	
+1154						-----		salta		salad	
+1155						-----		samcu		cassava	
+1162						-----		sanso		sauce	
+1163						*sanla		santa		umbrella	
+1166						-----		sarlu		spiral	
+1167						*harmo		sarxe		harmonious	
+1169						*numfeo		satci	1	exact	
+1170						*purfeo		satci	2	exact	
+1172						*claflo		savru	2	noise	
+1173						cladu2		savru	1	noise	
+1176						spali1		sefta		surface	
+1177						*celhu		selci		cell	
+1179						-----		semto		Semitic	
+1182						-----		senta		layer	
+1186						*nensea		setca		insert	
+1187						*selji		sevzi		self	
+1190						*sofha		sfofa		sofa	
+1191						-----		sfubu		dive	
+1193						*hadcme		sicni		coin	
+1195						*helba		sidju		help	
+1196						*sagro		sigja	1	cigar	
+1205						*durduo		simxu		mutual	
+1208						-----		sinso		sine	
+1211						*liacli		sirji		straight	
+1212						-----		sirxo		Syrian	
+1213						*duvrai		sisku		seek	
+1215						*kredi		sitna		cite	
+1218						-----		skami		computer	
+1221						*tcutaa		skicu		describe	
+1224						*korce		skori		cord	
+1225						*skaca/i/o		skoto		Scottish	
+1226						-----		skuro		groove	
+1227						*hispao		slabu	3	familiar	
+1228						*nurcnu		slabu	2	familiar	
+1230						-----		slaka		syllable	
+1231						*sadna		slami	1	acid	
+1232						*sarcti		slami	2	acid	
+1233						*rolfoa		slanu	2	cylinder	
+1234						rolgu2		slanu	1	cylinder	
+1236						-----		slasi		plastic	
+1237						saldi1		sligu		solid	
+1238						siltu1		slilu		oscillate	
+1239						*sulfo		sliri		sulfur	
+1240						-----		slovo		Slavic	
+1242						-----		sluni		onion	
+1243						*cmarau		smacu		mouse	
+1244						*cankri		smadi		guess	
+1247						*hozda		smoka		sock	
+1249						nu sanpa		smuni		meaning	
+1251						*surdi		snanu		south	
+1255						-----		snuji		sandwich	
+1256						*curca		snura		secure	
+1257						canse3		snuti		accidental	
+1258						no nu modvi		snuti		accidental	
+1259						-----		sobde		soya	
+1260						*nadro		sodna		sodium	
+1261						-----		sodva		soda	
+1262						-----		softo		Soviet	
+1263						*?????		solji		gold	
+1265						*sizduo		sombo		sow	
+1268						-----		sorgu		sorghum	
+1270						fu stari		spaji	1	surprise	
+1271						tcaku2		spaji	2	surprise	
+1274						*spana/i/o		spano		Spanish	
+1275						*herba		spati		plant	
+1278						*hospi		spita		hospital	
+1280						*zbuma		spoja		explode	
+1282						*spetu		sputu		spit	
+1283						*vreti		sraji		vertical	
+1285						-----		sralo		Australian	
+1286						*perti		srana		pertain	
+1288						tsero1		srera		err	
+1289						-----		srito		Sanskrit	
+1290						*tratcupeo		sruma		assume	
+1291						*rinje		sruri		surround	
+1293						*ciirhebpai		stagi		vegetable	
+1294						-----		staku		ceramic	
+1296						*staga		stani		stalk	
+1299						*livkanmo		stati		talent	
+1300						-----		steba		frustration	
+1302						*hedbongu		stedu	3	head	
+1303						*hedto		stedu	1	head	
+1304						*tosku		stedu	2	head	
+1305						*sluko		stela		lock	
+1306						-----		stero		steradian	
+1310						*cersi		stizu		chair	
+1311						*norcea		stodi	2	constant	
+1312						*saltai		stodi	1	constant	
+1314						fu ganli		stura		structure	
+1315						truke2		stura		structure	
+1317						*fu rarstemao		sucta		abstract	
+1318						*drani		sudga		dry	
+1319						-----		sufti		hoof	
+1322						*sutsae		sumne		smell	
+1323						-----		sumti		argument	
+1324						-----		sunga		garlic	
+1326						-----		surla		relax	
+1329						-----		tabra		trumpet	
+1330						*bivfoa		tadji	2	method	
+1331						*drufoa		tadji	1	method	
+1334						-----		talsa		challenge	
+1336						*pudja		tamji		thumb	
+1337						*ferpalkui		tamne	2	cousin	
+1338						*forpalkui		tamne	3	cousin	
+1339						*terpalkui		tamne	1	cousin	
+1342						-----		tanjo		tangent	
+1343						*tabko		tanko		tobacco	
+1344						-----		tanru		phrase compound	
+1347						*kadta		tapla		tile	
+1348						-----		tarbi		embryo	
+1350						-----		tarla		tar	
+1351						forma1		tarmi		shape	
+1353						-----		taske		thirst	
+1363						*dupma		tcica		deceive	
+1364						*ridle		tcidu		read	
+1365						*hotsaa		tcika		time of day	
+1366						*citlu		tcila		detail	
+1368						*furckosei		tcini	1	situation	
+1369						*nurpra		tcini	2	situation	
+1370						-----		tcita		label	
+1372						-----		tenfa		exponential	
+1373						-----		tengu		texture	
+1376						-----		terto		1E12	
+1377						*?????		tigni		perform	
+1380						*kojduo		tinbe		obey	
+1381						*stino		tinci		tin	
+1383						*hirti		tirna		hear	
+1384						*ferno		tirse		iron	
+1386						*kalflomao		tisna	3	fill	
+1387						*kromao		tisna	2	fill	
+1391						*detra		tixnu		daughter	
+1393						-----		toldi		butterfly	
+1394						*punfysoa		tonga		tone	
+1397						*maksi		traji	1	best	
+1398						*minmi		traji	2	best	
+1400						-----		trati		taut	
+1407						*forli		tsali		strong	
+1409						*fu gusdou		tsapi		seasoning	
+1414						*tulpa/i		tujli		tulip	
+1416						*brusoe		tunba	2	sibling	
+1417						*nerpalkui		tunba	3	sibling	
+1418						*sibli		tunba	1	sibling	
+1420						*snalo		tunlo		swallow	
+1421						-----		tunta		poke	
+1425						*gunlai		tutra		territory	
+1429						*vatlu		vamji		value	
+1431						-----		vanbi		environment	
+1432						*pasnai		vanci		evening	
+1433						*vinjo		vanju		wine	
+1437						-----		venfu		revenge	
+1438						*dotfui		vensa		spring	
+1439						*nilboi		verba		child	
+1441						-----		vidni		video	
+1442						-----		vidru		virus	
+1444						-----		vikmi		excrete	
+1445						*nu cuicli		viknu		viscous	
+1446						*muvmao		vimcu		delete	
+1447						tokna2		vimcu		delete	
+1449						*fletcabou		vinji		airplane	
+1450						-----		vipsi		deputy	
+1452						*vizka		viska		see	
+1453						*nuryrii		vitci		irregular	
+1454						*fu donhapcke		vitke	4	attend	
+1455						*gesko		vitke	1	attend	
+1456						*haasto		vitke	2	attend	
+1457						*vizkaa		vitke	3	attend	
+1458						*rarkeo		vitno		permanent	
+1459						konbi2		vlagi		vulva	
+1461						-----		vlina		alternation	
+1462						*porli		vlipa		powerful	
+1464						volsi		voksa		voice	
+1466						-----		vraga		lever	
+1469						-----		vrici		assorted	
+1470						*gudkao		vrude		virtue	
+1472						-----		vukro		Ukrainian	
+1473						*sitlii		xabju	1	dwell	
+1474						*spalii		xabju	2	dwell	
+1475						-----		xadba		half	
+1477						-----		xagji		be hungry	
+1478						-----		xagri		reed	
+1480						-----		xaksu		use up	
+1481						-----		xalbo		levity	
+1482						*vincti		xalka		alcohol	
+1483						*panki		xalni		panic	
+1486						-----		xampo		ampere	
+1488						*hanco		xance		hand	
+1489						*nervo		xanka		nervous	
+1490						*nu tcupeo		xanri		imaginary	
+1491						-----		xanto		elephant	
+1494						*drupozfa		xarnu		stubborn	
+1495						-----		xasli		donkey	
+1496						-----		xasne		sweat	
+1498						-----		xatsi		1E-18	
+1499						-----		xazdo		Asiatic	
+1501						-----		xebro		Hebrew	
+1502						*hekto		xecto		100	
+1505						*helna/i/o		xelso		Greek	
+1507						*keidri		xenru		regret	
+1508						-----		xexso		1E18	
+1509						*hinda/i/o		xindo		Hindi	
+1511						*horma		xirma		horse	
+1513						-----		xispo		Hispanic	
+1515						*juicko		xlura		influence	
+1516						*hotle		xotli		hotel	
+1517						-----		xrabo		Arabic	
+1519						-----		xriso		Christian	
+1520						-----		xruba		buckwheat	
+1521						-----		xruki		turkey	
+1523						*fandou		xruti	1	return	
+1524						*fangoi		xruti	2	return	
+1525						*fansui		xruti	3	return	
+1526						*kemdi		xukmi		chemical	
+1528						-----		xurdo		Urdu	
+1529						*djacue		xusra	3	assert	
+1530						*folcue		xusra	1	assert	
+1531						*tracue		xusra	2	assert	
+1532						*smupi		xutla		smooth	
+1533						-----		zabna		favorable	
+1537						*marte		zarci		market	
+1539						*nurstomou		zasni		temporary	
+1543						balci2		zbasu	2	build	
+1545						basni2		zbepi		pedestal	
+1546						*hasfa		zdani	1	nest	
+1551						-----		zepti		1E-21	
+1552						-----		zetro		1E21	
+1556						zinko		zinki		zinc	
+1557						*purpu		zirpu		purple	
+1558						*ralspo		zivle		invest	
+1560						*tomki		zmiku		automatic	
+1562						*misme		zumri		maize	
+1563						*zafkaofio		zungi		guilt	
+1565						-----		zunti		interfere	
+1567						*hijra		zvati		at	

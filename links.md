@@ -1,0 +1,1 @@
+https://mw.lojban.org/papri/lojban_Wordlists
